@@ -17,6 +17,16 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Nazi Leaders Tried at Nuremberg. Justice or Revenge?</title>
+      <description>The Nuremberg trials were international criminal trials held by France, the Soviet Union, the United Kingdom, and the United States against leaders of defeated Nazi Germany for plotting and carrying out invasions of several countries across Europe and committing atrocities against their citizens in the Second World War. 
+Between 1939 and 1945, Nazi Germany invaded many countries across Europe, inf</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/nuremberg-trials-20261128.mp3" type="audio/mpeg" length="1394688"/>
+      <guid isPermaLink="false">sportscrime-nuremberg-trials-20261128</guid>
+      <pubDate>Sat, 28 Nov 2026 19:57:43 GMT</pubDate>
+      <itunes:duration>87</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>JFK Won the Presidency. Then Died in Dallas.</title>
       <description>On Friday, November 22, 1963, John F. Kennedy, the 35th president of the United States, was assassinated while riding in a presidential motorcade through Dallas, Texas. Kennedy was in the vehicle with First Lady Jacqueline Kennedy, Texas governor John Connally, and Connally's wife Nellie, when he was fatally shot from the nearby Texas School Book Depository by Lee Harvey Oswald, a former U.S. Mari</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/assassination-of-john-f-kennedy-20261128.mp3" type="audio/mpeg" length="1836288"/>
