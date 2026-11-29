@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>This Spacecraft Is Orbiting Mercury After 8 Years in Space</title>
+      <description>BepiColombo is a joint mission of the European Space Agency (ESA) and the Japan Aerospace Exploration Agency (JAXA) to the planet Mercury. The mission comprises two orbiters: the Mercury Planetary Orbiter (MPO), built and operated by ESA, and Mio (Mercury Magnetospheric Orbiter, MMO), built and operated by JAXA. Together the satellites will perform a comprehensive study of Mercury, including chara</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/bepicolombo-20261129.mp3" type="audio/mpeg" length="1339008"/>
+      <guid isPermaLink="false">space-bepicolombo-20261129</guid>
+      <pubDate>Sun, 29 Nov 2026 17:27:59 GMT</pubDate>
+      <itunes:duration>84</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>This Astronaut Commands the Moon Return Mission in 2026</title>
       <description>Randolph "Randy" James Bresnik (born September 11, 1967) is an American retired officer in the United States Marine Corps and an active NASA astronaut. A Marine aviator by trade, Bresnik was selected as a member of NASA Astronaut Group 19 in May 2004. He first launched to space on STS-129, then served as flight engineer for Expedition 52, and as ISS commander for Expedition 53. In June 2026, he wa</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/randolph-bresnik-20261129.mp3" type="audio/mpeg" length="1076736"/>
