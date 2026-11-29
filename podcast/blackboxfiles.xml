@@ -17,6 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>159 Dead. Pilots Ignored Every Warning</title>
+      <description>American Airlines Flight 965 was a regularly scheduled flight from Miami International Airport in Miami, Florida, to Alfonso Bonilla Aragón International Airport in Cali, Colombia. On December 20, 1995, the Boeing 757-200 flying this route (registration N651AA) crashed into a mountain in Buga, Colombia, around 9:40 pm local time killing 151 of the 155 passengers and all 8 crew members.
+The Colombi</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/american-airlines-flight-965-20261129.mp3" type="audio/mpeg" length="1012608"/>
+      <guid isPermaLink="false">aviation-american-airlines-flight-965-20261129</guid>
+      <pubDate>Sun, 29 Nov 2026 01:32:41 GMT</pubDate>
+      <itunes:duration>63</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>47 Dead. They Shut Down The Wrong Engine.</title>
       <description>The Kegworth air disaster occurred when British Midland Airways Flight 092, a Boeing 737-400, crashed onto the motorway embankment between the M1 motorway and A453 road near Kegworth, Leicestershire, England, while attempting to make an emergency landing at East Midlands Airport on 8 January 1989.
 The aircraft was on a scheduled flight from London Heathrow Airport to Belfast International Airport.</description>
