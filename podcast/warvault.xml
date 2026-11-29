@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Sarajevo 1,425 Days. 13,952 Dead. Longest Siege Ever.</title>
+      <description>The siege of Sarajevo (Serbo-Croatian: Опсада Сарајева, romanized: Opsada Sarajeva) was a prolonged military blockade of Sarajevo, the capital of the Republic of Bosnia and Herzegovina, during the ethnically charged Bosnian War. The city was initially besieged by the Yugoslav People's Army, before they were replaced by elements of the newly-formed Army of Republika Srpska. Lasting from 5 April 199</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/siege-of-sarajevo-20261129.mp3" type="audio/mpeg" length="1510272"/>
+      <guid isPermaLink="false">warvault-siege-of-sarajevo-20261129</guid>
+      <pubDate>Sun, 29 Nov 2026 17:54:27 GMT</pubDate>
+      <itunes:duration>94</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>60,000 Forced West. Thousands Never Arrived.</title>
       <description>The Trail of Tears was the forced displacement and ethnic cleansing of about 60,000 Native Americans of the "Five Civilized Tribes", including their black slaves, between 1830 and 1850 by the United States government.
 As part of Indian removal, members of the Cherokee, Muscogee, Seminole, Chickasaw, and Choctaw nations were forcibly removed from their ancestral homelands in the Southeastern United</description>
