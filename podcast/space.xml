@@ -17,6 +17,16 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>He Trained to Record Jazz in Space. 73 Seconds Later.</title>
+      <description>Ronald Erwin McNair (October 21, 1950 – January 28, 1986) was an American NASA astronaut and physicist. He died at the age of 35 during the launch of the Space Shuttle Challenger on mission STS-51-L, in which he was serving as one of three mission specialists in a crew of seven.
+Prior to the Challenger disaster, McNair flew as a mission specialist on STS-41-B aboard Challenger from February 3 to 1</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/ronald-mcnair-20261129.mp3" type="audio/mpeg" length="1500672"/>
+      <guid isPermaLink="false">space-ronald-mcnair-20261129</guid>
+      <pubDate>Sun, 29 Nov 2026 01:29:43 GMT</pubDate>
+      <itunes:duration>94</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>This Rover Shouldn't Work. It Traveled 330 Feet on Mars</title>
       <description>Mars Pathfinder was an American robotic spacecraft that landed a base station with a roving probe on Mars in 1997. It consisted of a lander, renamed the Carl Sagan Memorial Station, and a lightweight, 10.6 kg (23 lb) wheeled robotic Mars rover named Sojourner, the first rover to operate outside the Earth–Moon system. The mission terminated in 1998.
 Launched on December 4, 1996, by NASA aboard a De</description>
