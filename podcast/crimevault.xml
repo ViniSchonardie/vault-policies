@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Beauty Queen Killer: 8 Dead in 6 Weeks Across America</title>
+      <description>Christopher Bernard Wilder (March 13, 1945 – April 13, 1984), also known as the Beauty Queen Killer and the Snapshot Killer, was an Australian-American serial killer who abducted at least twelve young women and girls, killing eight of them during a six-week, cross-country crime spree in the United States in early 1984. Having committed numerous rapes and sexual assaults in Australia and the United</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/christopher-wilder-20261129.mp3" type="audio/mpeg" length="1141632"/>
+      <guid isPermaLink="false">crime-christopher-wilder-20261129</guid>
+      <pubDate>Sun, 29 Nov 2026 01:12:15 GMT</pubDate>
+      <itunes:duration>71</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Freeway Killer: 21 Confessions. Only 14 Convicted.</title>
       <description>William George Bonin, also called the Freeway Killer and the Freeway Strangler, was an American serial killer and sex offender. Bonin attacked numerous boys and men between 1968 and 1980, in southern California, and briefly, Vietnam. He was convicted of 14 murders, but confessed to 21, and is a suspect in additional cases.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/william-bonin-20261128.mp3" type="audio/mpeg" length="1333248"/>
