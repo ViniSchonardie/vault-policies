@@ -17,6 +17,16 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Donald Trump Won the Presidency. Then Lost It All.</title>
+      <description>Donald John Trump (born June 14, 1946) is an American politician, media personality, and businessman who is the 47th president of the United States. A member of the Republican Party, he served as the 45th president from 2017 to 2021.
+Born into a wealthy New York City family, Trump graduated from the University of Pennsylvania in 1968 with a bachelor's degree in economics. He became the president o</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/donald-trump-20261130.mp3" type="audio/mpeg" length="1284480"/>
+      <guid isPermaLink="false">sportscrime-donald-trump-20261130</guid>
+      <pubDate>Mon, 30 Nov 2026 01:58:43 GMT</pubDate>
+      <itunes:duration>80</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Caffeine: The Drug That Changed Everything</title>
       <description>Caffeine is a central nervous system (CNS) stimulant of the methylxanthine class and is the most commonly consumed psychoactive drug globally. It is mainly used for its eugeroic (wakefulness promoting), ergogenic (physical performance-enhancing), or nootropic (cognitive-enhancing) properties (particularly in workplace settings); it is also used recreationally, often in social settings. Caffeine ac</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/caffeine-20261129.mp3" type="audio/mpeg" length="1162368"/>
