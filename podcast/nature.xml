@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Humans. The Only Species That Rewrites Its Own DNA.</title>
+      <description>Humans (Homo sapiens, meaning 'thinking man' or 'wise man') are the most abundant and widespread species of primates, characterized by bipedalism, minimal body hair, and large, complex brains enabling the development of advanced technology, culture, and language. Humans are highly social beings and tend to live in complex social structures composed of many cooperating and competing groups, from fa</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/human-20261130.mp3" type="audio/mpeg" length="1506816"/>
+      <guid isPermaLink="false">nature-human-20261130</guid>
+      <pubDate>Mon, 30 Nov 2026 01:22:35 GMT</pubDate>
+      <itunes:duration>94</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Oceanic Whitetip Shark: 98% Gone in 60 Years</title>
       <description>The oceanic whitetip shark (Carcharhinus longimanus) is a large requiem shark inhabiting the pelagic zone of tropical and warm temperate seas. It has a stocky body and iconic elongated rounded fins, with white tips. The species is typically solitary, though they may gather in large numbers at food concentrations. Bony fish and cephalopods are the main components of its diet and females give live b</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/oceanic-whitetip-shark-20261129.mp3" type="audio/mpeg" length="1659648"/>
