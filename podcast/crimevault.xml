@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>33 Victims. The Killer Clown Buried Them Under His House.</title>
+      <description>John Wayne Gacy was an American serial killer and sex offender who raped, tortured and murdered at least thirty-three young men and boys between 1972 and 1978 in Norwood Park Township, a suburb of Chicago, Illinois. He became known as the "Killer Clown" due to his public performances as a clown prior to the discovery of his crimes.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/john-wayne-gacy-20261130.mp3" type="audio/mpeg" length="1152768"/>
+      <guid isPermaLink="false">crime-john-wayne-gacy-20261130</guid>
+      <pubDate>Mon, 30 Nov 2026 13:19:10 GMT</pubDate>
+      <itunes:duration>72</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Ted Bundy Killed 36 People. Police Almost Missed Him.</title>
       <description>Theodore Robert Bundy was an American serial killer who kidnapped, raped and murdered dozens of young women and girls throughout 1974, 1975, and 1978. His modus operandi typically consisted of convincing his target that he was in need of assistance or duping them into believing he was an authority figure. He would then lure his victim to his vehicle, at which point he would bludgeon them unconscio</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/ted-bundy-20261130.mp3" type="audio/mpeg" length="1226496"/>
