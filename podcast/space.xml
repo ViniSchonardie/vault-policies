@@ -17,6 +17,16 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>This Crew Just Broke Apollo's 52-Year Distance Record</title>
+      <description>Artemis II (April 1–11, 2026) was a crewed flyby of the Moon. It was the first crewed flight beyond low Earth orbit since Apollo 17 in 1972, the first crewed flight of the NASA-led Artemis program, the first crewed flight of the Space Launch System (SLS), and the first crewed flight of the Orion spacecraft, named Integrity by the four-person crew.
+The mission was a test flight supporting the Artem</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/artemis-ii-20261130.mp3" type="audio/mpeg" length="1334016"/>
+      <guid isPermaLink="false">space-artemis-ii-20261130</guid>
+      <pubDate>Mon, 30 Nov 2026 01:31:01 GMT</pubDate>
+      <itunes:duration>83</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>This Spacecraft Is Orbiting Mercury After 8 Years in Space</title>
       <description>BepiColombo is a joint mission of the European Space Agency (ESA) and the Japan Aerospace Exploration Agency (JAXA) to the planet Mercury. The mission comprises two orbiters: the Mercury Planetary Orbiter (MPO), built and operated by ESA, and Mio (Mercury Magnetospheric Orbiter, MMO), built and operated by JAXA. Together the satellites will perform a comprehensive study of Mercury, including chara</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/bepicolombo-20261129.mp3" type="audio/mpeg" length="1339008"/>
