@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Jack the Ripper: 5 Women. 71 Days. Never Caught.</title>
+      <description>Jack the Ripper was an unidentified serial killer active in and around the impoverished Whitechapel district of London, England, in 1888. In both criminal case files and the contemporaneous journalistic accounts, the killer was also called the Whitechapel Murderer and Leather Apron.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/jack-the-ripper-20261130.mp3" type="audio/mpeg" length="1354752"/>
+      <guid isPermaLink="false">crime-jack-the-ripper-20261130</guid>
+      <pubDate>Mon, 30 Nov 2026 18:13:10 GMT</pubDate>
+      <itunes:duration>85</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>33 Victims. The Killer Clown Buried Them Under His House.</title>
       <description>John Wayne Gacy was an American serial killer and sex offender who raped, tortured and murdered at least thirty-three young men and boys between 1972 and 1978 in Norwood Park Township, a suburb of Chicago, Illinois. He became known as the "Killer Clown" due to his public performances as a clown prior to the discovery of his crimes.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/john-wayne-gacy-20261130.mp3" type="audio/mpeg" length="1152768"/>
