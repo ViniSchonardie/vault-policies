@@ -17,6 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Green River Killer: 49 Women. DNA Changed Everything.</title>
+      <description>Gary Leon Ridgway (born February 18, 1949), known as the Green River Killer or the Green River Strangler, is an American serial killer who was convicted of murdering forty-nine women between 1982 and 1998 in the northwestern United States. At the time of his arrest in 2001, he was believed to be the most prolific serial killer in United States history, according to confirmed murders.
+Most of Ridgw</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/gary-ridgway-20261201.mp3" type="audio/mpeg" length="1191936"/>
+      <guid isPermaLink="false">crime-gary-ridgway-20261201</guid>
+      <pubDate>Tue, 01 Dec 2026 13:23:17 GMT</pubDate>
+      <itunes:duration>74</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Billy the Kid: Outlaw Gunslinger Shot Dead at 21</title>
       <description>Henry McCarty, alias William H. Bonney, better known as Billy the Kid, was an American outlaw and gunfighter of the Old West who was linked to nine murders. He was solely responsible for four of them, and he may have played a role in five, alongside other men. He is also noted for his involvement in New Mexico's Lincoln County War.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/billy-the-kid-20261201.mp3" type="audio/mpeg" length="1217280"/>
