@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Grey Wolf. Hunts Prey Twice Its Size.</title>
+      <description>The wolf (Canis lupus; pl.: wolves), also known as the grey wolf or gray wolf, is a canine native to Eurasia and North America. More than thirty subspecies of Canis lupus have been recognized, including the dog and dingo, though grey wolves, as popularly understood, include only naturally occurring wild subspecies. The wolf is the largest wild extant member of the family Canidae, and is further di</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/wolf-20261201.mp3" type="audio/mpeg" length="1522944"/>
+      <guid isPermaLink="false">nature-wolf-20261201</guid>
+      <pubDate>Tue, 01 Dec 2026 17:26:44 GMT</pubDate>
+      <itunes:duration>95</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Orca: The Ocean's Perfect Apex Predator.</title>
       <description>The orca (Orcinus orca), or killer whale, is a toothed whale and the largest member of the oceanic dolphin family. The only extant species in the genus Orcinus, it is recognizable by its distinct pigmentation; being mostly black on top, white on the bottom and having recognizable white eye patches. A cosmopolitan species, it inhabits a wide range of marine environments, from Arctic to Antarctic re</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/orca-20261201.mp3" type="audio/mpeg" length="1015296"/>
