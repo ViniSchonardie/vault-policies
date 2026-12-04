@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Andrei Chikatilo: 52 Victims. 12 Years. Never Caught Until Confession.</title>
+      <description>Andrei Romanovich Chikatilo was a Ukrainian-born Soviet serial killer nicknamed "the Butcher of Rostov", "the Rostov Ripper", and "the Red Ripper" who sexually assaulted, murdered, and mutilated at least fifty-two women and children between 1978 and 1990 in the Russian SFSR, the Ukrainian SSR, and the Uzbek SSR.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/andri-chikatilo-20261204.mp3" type="audio/mpeg" length="1329408"/>
+      <guid isPermaLink="false">crime-andri-chikatilo-20261204</guid>
+      <pubDate>Fri, 04 Dec 2026 18:11:09 GMT</pubDate>
+      <itunes:duration>83</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>She Escaped. He Confessed. Then Shot Himself.</title>
       <description>Richard Marc Edward Evonitz (July 29, 1963 – June 27, 2002) was an American serial killer, kidnapper, and rapist responsible for the murders of at least three teenage girls in Spotsylvania County, Virginia, and the abduction of Kara Robinson in Lexington County, South Carolina. He has been suspected in other murders and confessed additional crimes to his sister shortly before his suicide.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/richard-evonitz-20261204.mp3" type="audio/mpeg" length="1204992"/>
