@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>She Escaped. He Confessed. Then Shot Himself.</title>
+      <description>Richard Marc Edward Evonitz (July 29, 1963 – June 27, 2002) was an American serial killer, kidnapper, and rapist responsible for the murders of at least three teenage girls in Spotsylvania County, Virginia, and the abduction of Kara Robinson in Lexington County, South Carolina. He has been suspected in other murders and confessed additional crimes to his sister shortly before his suicide.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/richard-evonitz-20261204.mp3" type="audio/mpeg" length="1204992"/>
+      <guid isPermaLink="false">crime-richard-evonitz-20261204</guid>
+      <pubDate>Fri, 04 Dec 2026 13:17:57 GMT</pubDate>
+      <itunes:duration>75</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Three Boys Killed. Three Men Freed After 18 Years.</title>
       <description>The West Memphis Three are three freed men convicted as teenagers of the 1993 murders of three boys in West Memphis, Arkansas, United States. Damien Echols was sentenced to death, Jessie Misskelley Jr. to life imprisonment plus two 20-year sentences, and Jason Baldwin to life imprisonment. During the trial, the prosecution asserted that the juveniles killed the children as part of a Satanic ritual</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/west-memphis-three-20261204.mp3" type="audio/mpeg" length="1143168"/>
