@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Gilles de Rais: Joan of Arc's Commander Murdered Children</title>
+      <description>Gilles de Rais, Baron de Rais was a French knight and lord who possessed extensive estates in Brittany, Anjou and Poitou. He served as one of the captains in the French royal army during the Hundred Years' War, notably taking part in the same military campaigns as Joan of Arc in 1429, up until the failed siege of Paris. He is chiefly known for his conviction on charges of raping and murdering nume</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/gilles-de-rais-20261205.mp3" type="audio/mpeg" length="1322112"/>
+      <guid isPermaLink="false">crime-gilles-de-rais-20261205</guid>
+      <pubDate>Sat, 05 Dec 2026 01:11:58 GMT</pubDate>
+      <itunes:duration>83</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Andrei Chikatilo: 52 Victims. 12 Years. Never Caught Until Confession.</title>
       <description>Andrei Romanovich Chikatilo was a Ukrainian-born Soviet serial killer nicknamed "the Butcher of Rostov", "the Rostov Ripper", and "the Red Ripper" who sexually assaulted, murdered, and mutilated at least fifty-two women and children between 1978 and 1990 in the Russian SFSR, the Ukrainian SSR, and the Uzbek SSR.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/andri-chikatilo-20261204.mp3" type="audio/mpeg" length="1329408"/>
