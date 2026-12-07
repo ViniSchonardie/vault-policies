@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Leopard: The Ghost That Hunts Alone.</title>
+      <description>The leopard (Panthera pardus) is one of the five extant cat species in the genus Panthera. It has a pale yellowish to dark golden fur with dark spots grouped in rosettes. Its body is slender and muscular, reaching a length of 92–183 cm (36–72 in; 3.02–6.00 ft) with a 66–102 cm (26–40 in; 2.17–3.35 ft) long tail and a shoulder height of 60–70 cm (24–28 in; 2.0–2.3 ft). Males typically weigh 30.9–72</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/leopard-20261207.mp3" type="audio/mpeg" length="1281792"/>
+      <guid isPermaLink="false">nature-leopard-20261207</guid>
+      <pubDate>Mon, 07 Dec 2026 17:21:27 GMT</pubDate>
+      <itunes:duration>80</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Moose: The 1,500-Pound Deer That Hunts Predators.</title>
       <description>The moose or elk (Alces alces) is the world's tallest, largest and heaviest extant species of deer and the only extant species in the genus Alces. It is also the tallest, and the second-largest, land animal in North America, falling short only to the American bison in body mass. Most adult male moose have broad, palmate ("open-hand shaped") antlers; most other members of the deer family have point</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/moose-20261207.mp3" type="audio/mpeg" length="1132416"/>
