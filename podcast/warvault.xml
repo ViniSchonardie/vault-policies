@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Pol Pot: Scholar Who Built Year Zero</title>
+      <description>Pol Pot, trained in Paris and schooled among Cambodia's privileged, built a regime responsible for the deaths of an estimated 1.5–2 million Cambodians through executions, malnutrition, and disease.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/pol-pot-20261208.mp3" type="audio/mpeg" length="1173504"/>
+      <guid isPermaLink="false">warvault-pol-pot-20261208</guid>
+      <pubDate>Tue, 08 Dec 2026 13:52:34 GMT</pubDate>
+      <itunes:duration>73</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Gulf War: Why Iraq's Invasion Failed</title>
       <description>Gulf War: Iraq invaded Kuwait over debt and oil disputes on August 2, 1990, but a 42-nation coalition formed, launched aerial bombardment for five weeks, and liberated Kuwait in a 100-hour ground offensive that reshaped military doctrine.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/gulf-war-20261208.mp3" type="audio/mpeg" length="1300224"/>
