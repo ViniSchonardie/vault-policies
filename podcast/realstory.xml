@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Isaac Newton's Secret Faith: Why He Hid His Beliefs</title>
+      <description>Isaac Newton privately rejected the Trinity and refused ordination, risking his career to conceal unorthodox Christian beliefs from the Church of England.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/isaac-newton-20261208.mp3" type="audio/mpeg" length="1097472"/>
+      <guid isPermaLink="false">realstory-isaac-newton-20261208</guid>
+      <pubDate>Tue, 08 Dec 2026 14:47:36 GMT</pubDate>
+      <itunes:duration>69</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Mary I: Why She Never Had an Heir</title>
       <description>Mary I married Philip II of Spain to secure a Catholic heir and reverse the English Reformation, but remained childless throughout her reign, leaving her reforms vulnerable to reversal.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/mary-i-20261208.mp3" type="audio/mpeg" length="866688"/>
