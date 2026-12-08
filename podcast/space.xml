@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Kalpana Chawla: How Foam Doomed Columbia</title>
+      <description>On February 1, 2003, insulating foam broke off Space Shuttle Columbia's external tank during liftoff, striking the left wing. When Columbia began re-entry, hot gases entered the damaged wing, causing the shuttle to disintegrate and killing all seven crew members including astronaut Kalpana Chawla.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/kalpana-chawla-20261208.mp3" type="audio/mpeg" length="856320"/>
+      <guid isPermaLink="false">space-kalpana-chawla-20261208</guid>
+      <pubDate>Tue, 08 Dec 2026 13:28:53 GMT</pubDate>
+      <itunes:duration>54</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Voyager 2 visited four planets using rare alignment</title>
       <description>Voyager 2 visited Jupiter, Saturn, Uranus, and Neptune in a single trajectory, then crossed into interstellar space in 2018, transmitting the first direct measurements of conditions beyond the Sun's heliosphere.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/voyager-2-20261208.mp3" type="audio/mpeg" length="869376"/>
