@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Wolverine: glutton reputation explained</title>
+      <description>Wolverine earned centuries of glutton names across Europe and North America, but the reputation stems from linguistic accident and misread adaptation to Arctic food scarcity.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/wolverine-20261208.mp3" type="audio/mpeg" length="1024512"/>
+      <guid isPermaLink="false">nature-wolverine-20261208</guid>
+      <pubDate>Tue, 08 Dec 2026 17:19:09 GMT</pubDate>
+      <itunes:duration>64</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Sperm Whale: Largest Brain, Loudest Click, 2,250-Metre Dive</title>
       <description>The sperm whale dives to 2,250 metres hunting in total darkness, using the largest brain on Earth and clicks reaching 236 decibels—the loudest animal calls underwater—to echolocate and find prey where almost nothing else survives.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/sperm-whale-20261208.mp3" type="audio/mpeg" length="872832"/>
