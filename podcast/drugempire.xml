@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Paul Castellano: FBI Bugs and the Killing</title>
+      <description>Paul Castellano's Staten Island mansion held FBI listening devices that exposed his crime empire, but his insulting absence from his underboss's funeral triggered the chain of events that ended with his murder.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/paul-castellano-20261208.mp3" type="audio/mpeg" length="867840"/>
+      <guid isPermaLink="false">drugempire-paul-castellano-20261208</guid>
+      <pubDate>Tue, 08 Dec 2026 19:40:33 GMT</pubDate>
+      <itunes:duration>54</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Meyer Lansky: The Modest Estate After Fifty Years</title>
       <description>Meyer Lansky—the FBI hunted him for decades expecting to find billions. When investigators finally accounted for his wealth, the legendary fortune had never existed.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/meyer-lansky-20261208.mp3" type="audio/mpeg" length="1079424"/>
