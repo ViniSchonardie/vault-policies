@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Mary I: Why She Never Had an Heir</title>
+      <description>Mary I married Philip II of Spain to secure a Catholic heir and reverse the English Reformation, but remained childless throughout her reign, leaving her reforms vulnerable to reversal.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/mary-i-20261208.mp3" type="audio/mpeg" length="866688"/>
+      <guid isPermaLink="false">realstory-mary-i-20261208</guid>
+      <pubDate>Tue, 08 Dec 2026 01:47:10 GMT</pubDate>
+      <itunes:duration>54</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>John Adams: The Lawyer Who Defended the Enemy</title>
       <description>John Adams (October 30, 1735 – July 4, 1826) was a Founding Father and the second president of the United States from 1797 to 1801. Before his presidency, he was a leader of the American Revolution that achieved independence from Great Britain. During the latter part of the Revolutionary War and in the early years of the new nation, he served the Continental Congress of the United States as a seni</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/john-adams-20261207.mp3" type="audio/mpeg" length="1093248"/>
