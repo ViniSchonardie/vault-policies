@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Woolly Mammoth: How Scientists Decoded a 4,000-Year-Old Mystery</title>
+      <description>In 1796, Georges Cuvier identified woolly mammoth remains not as modern elephants transported to the Arctic, but as an entirely new species that had gone extinct.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/mammoth-20261208.mp3" type="audio/mpeg" length="1118976"/>
+      <guid isPermaLink="false">prehistoric-mammoth-20261208</guid>
+      <pubDate>Tue, 08 Dec 2026 12:26:32 GMT</pubDate>
+      <itunes:duration>70</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Triceratops: Seventeen Species Named, Two Confirmed Real</title>
       <description>Triceratops: seventeen species were named from fossil skulls that looked different, until paleontologists confirmed only two valid species were separated by time and rock layers, not skull shape alone.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/triceratops-20261208.mp3" type="audio/mpeg" length="950016"/>
