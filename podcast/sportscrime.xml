@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Lance Armstrong: Seven Tour Titles Stripped</title>
+      <description>Lance Armstrong won seven consecutive Tour de France titles from 1999 to 2005, but a 2012 USADA investigation found he led a systematic doping program and all titles were stripped.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/lance-armstrong-20261208.mp3" type="audio/mpeg" length="902400"/>
+      <guid isPermaLink="false">sportscrime-lance-armstrong-20261208</guid>
+      <pubDate>Tue, 08 Dec 2026 01:56:35 GMT</pubDate>
+      <itunes:duration>56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Robin Givens Played Darlene. Then Mike Tyson.</title>
       <description>Robin Givens (born November 27, 1964) is an American actress and director. Givens played Darlene Merriman in the ABC sitcom Head of the Class in 1986, and remained on the series for its five year duration. Her marriage to boxer Mike Tyson in 1988 drew considerable media attention, as did their divorce. She later went on to become a spokesperson for the National Domestic Violence Hotline for severa</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/robin-givens-20261207.mp3" type="audio/mpeg" length="1088256"/>
