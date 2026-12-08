@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Michel Platini: Banned from Football, Later Acquitted</title>
+      <description>Michel Platini, three-time Ballon d'Or winner and UEFA president, was banned from football in 2015 over ethics violations, then acquitted of fraud charges in 2022 and confirmed on appeal in 2025.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/michel-platini-20261208.mp3" type="audio/mpeg" length="813312"/>
+      <guid isPermaLink="false">sportscrime-michel-platini-20261208</guid>
+      <pubDate>Tue, 08 Dec 2026 19:57:15 GMT</pubDate>
+      <itunes:duration>51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Enhanced Games: Doping Made Official</title>
       <description>Enhanced Games permitted performance-enhancing drugs without testing at its May 2026 Las Vegas event; only 38 athletes competed, organizers' antitrust suit was dismissed, and all major sports bodies opposed it.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/enhanced-games-20261208.mp3" type="audio/mpeg" length="923520"/>
