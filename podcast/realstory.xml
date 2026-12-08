@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Edward Snowden: Why He Leaked NSA Surveillance</title>
+      <description>Edward Snowden revealed thousands of classified NSA documents after the director of national intelligence falsely testified to Congress about bulk surveillance in March 2013, triggering a court ruling that the program was illegal.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/edward-snowden-20261208.mp3" type="audio/mpeg" length="1036032"/>
+      <guid isPermaLink="false">realstory-edward-snowden-20261208</guid>
+      <pubDate>Tue, 08 Dec 2026 18:51:21 GMT</pubDate>
+      <itunes:duration>65</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Isaac Newton's Secret Faith: Why He Hid His Beliefs</title>
       <description>Isaac Newton privately rejected the Trinity and refused ordination, risking his career to conceal unorthodox Christian beliefs from the Church of England.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/isaac-newton-20261208.mp3" type="audio/mpeg" length="1097472"/>
