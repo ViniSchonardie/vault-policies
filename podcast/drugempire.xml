@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Meyer Lansky: The Modest Estate After Fifty Years</title>
+      <description>Meyer Lansky—the FBI hunted him for decades expecting to find billions. When investigators finally accounted for his wealth, the legendary fortune had never existed.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/meyer-lansky-20261208.mp3" type="audio/mpeg" length="1079424"/>
+      <guid isPermaLink="false">drugempire-meyer-lansky-20261208</guid>
+      <pubDate>Tue, 08 Dec 2026 15:40:26 GMT</pubDate>
+      <itunes:duration>67</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Tax Evasion Took Down Capone—Not Violence</title>
       <description>Tax Evasion Took Down Capone: Federal prosecutors convicted him in 1931 not for murder or racketeering, but for income tax evasion—a strategy that broke his reign but left the Outfit itself intact.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/chicago-outfit-20261208.mp3" type="audio/mpeg" length="906240"/>
