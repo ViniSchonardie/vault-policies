@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Falcon 9: First orbital booster to land and refly</title>
+      <description>SpaceX's Falcon 9 became the first orbital-class rocket booster to land vertically and refly, transforming launch economics by recovering and reusing hardware that was previously discarded.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/falcon-9-20261208.mp3" type="audio/mpeg" length="896640"/>
+      <guid isPermaLink="false">space-falcon-9-20261208</guid>
+      <pubDate>Tue, 08 Dec 2026 17:27:50 GMT</pubDate>
+      <itunes:duration>56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Kalpana Chawla: How Foam Doomed Columbia</title>
       <description>On February 1, 2003, insulating foam broke off Space Shuttle Columbia's external tank during liftoff, striking the left wing. When Columbia began re-entry, hot gases entered the damaged wing, causing the shuttle to disintegrate and killing all seven crew members including astronaut Kalpana Chawla.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/kalpana-chawla-20261208.mp3" type="audio/mpeg" length="856320"/>
