@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Enhanced Games: Doping Made Official</title>
+      <description>Enhanced Games permitted performance-enhancing drugs without testing at its May 2026 Las Vegas event; only 38 athletes competed, organizers' antitrust suit was dismissed, and all major sports bodies opposed it.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/enhanced-games-20261208.mp3" type="audio/mpeg" length="923520"/>
+      <guid isPermaLink="false">sportscrime-enhanced-games-20261208</guid>
+      <pubDate>Tue, 08 Dec 2026 15:55:17 GMT</pubDate>
+      <itunes:duration>58</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Lance Armstrong: Seven Tour Titles Stripped</title>
       <description>Lance Armstrong won seven consecutive Tour de France titles from 1999 to 2005, but a 2012 USADA investigation found he led a systematic doping program and all titles were stripped.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/lance-armstrong-20261208.mp3" type="audio/mpeg" length="902400"/>
