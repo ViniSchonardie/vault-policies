@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Thomas Silverstein killed officer Merle Clutts at Marion</title>
+      <description>Thomas Silverstein stabbed corrections officer Merle Clutts to death at USP Marion in 1983, an event that inspired the design of ADX Florence and changed how federal authorities confine dangerous inmates.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/thomas-silverstein-20261208.mp3" type="audio/mpeg" length="1078656"/>
+      <guid isPermaLink="false">crime-thomas-silverstein-20261208</guid>
+      <pubDate>Tue, 08 Dec 2026 18:10:18 GMT</pubDate>
+      <itunes:duration>67</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Christopher Wilder: Photographer Who Killed Eight Women in 1984</title>
       <description>Christopher Wilder used fake modeling photography sessions to lure and abduct at least twelve women across sixteen states in 1984, killing eight before police confronted him in New Hampshire.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/christopher-wilder-20261208.mp3" type="audio/mpeg" length="1139712"/>
