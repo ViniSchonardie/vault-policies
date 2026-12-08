@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Gulf War: Why Iraq's Invasion Failed</title>
+      <description>Gulf War: Iraq invaded Kuwait over debt and oil disputes on August 2, 1990, but a 42-nation coalition formed, launched aerial bombardment for five weeks, and liberated Kuwait in a 100-hour ground offensive that reshaped military doctrine.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/gulf-war-20261208.mp3" type="audio/mpeg" length="1300224"/>
+      <guid isPermaLink="false">warvault-gulf-war-20261208</guid>
+      <pubDate>Tue, 08 Dec 2026 01:51:13 GMT</pubDate>
+      <itunes:duration>81</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>353 Planes. One Morning. America Entered the War.</title>
       <description>On December 7, 1941, the Empire of Japan launched a surprise military strike on the United States Pacific Fleet at its naval base at Pearl Harbor on Oahu, Hawaii Territory. At the time, the US was a neutral country in World War II. The air raid on Pearl Harbor, which was launched from aircraft carriers, prompted the US to declare war on Japan the next day. The Japanese military leadership referred</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/attack-on-pearl-harbor-20261207.mp3" type="audio/mpeg" length="1161600"/>
