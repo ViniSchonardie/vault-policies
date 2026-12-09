@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Alfred Dreyfus: A pardon was not an exoneration</title>
+      <description>The 1899 pardon freed Alfred Dreyfus after the Rennes retrial, but France’s Court of Cassation did not annul his conviction until 1906.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/alfred-dreyfus-20261209.mp3" type="audio/mpeg" length="686208"/>
+      <guid isPermaLink="false">trials-alfred-dreyfus-20261209</guid>
+      <pubDate>Wed, 09 Dec 2026 01:42:09 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2 Million Murdered. Then Only 4 Executed.</title>
       <description>Einsatzgruppen (German: [ˈaɪnzatsˌɡʁʊpm̩], lit. 'deployment groups'; also 'task forces') were Schutzstaffel (SS) paramilitary death squads of Nazi Germany that were responsible for mass murder, primarily by shooting, during World War II (1939–1945) in German-occupied Europe. The Einsatzgruppen had an integral role in the implementation of the so-called "Final Solution to the Jewish question" (Die </description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/einsatzgruppen-20261207.mp3" type="audio/mpeg" length="1433088"/>
