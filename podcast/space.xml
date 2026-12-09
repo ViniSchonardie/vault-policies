@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Apollo 9: The spacecraft that couldn’t bring its crew home</title>
+      <description>Apollo 9 tested the Spider lunar module by separating and redocking in Earth orbit before later crews repeated the procedure near the Moon.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/apollo-9-20261209.mp3" type="audio/mpeg" length="679680"/>
+      <guid isPermaLink="false">space-apollo-9-20261209</guid>
+      <pubDate>Wed, 09 Dec 2026 01:25:18 GMT</pubDate>
+      <itunes:duration>42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Falcon 9: First orbital booster to land and refly</title>
       <description>SpaceX's Falcon 9 became the first orbital-class rocket booster to land vertically and refly, transforming launch economics by recovering and reusing hardware that was previously discarded.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/falcon-9-20261208.mp3" type="audio/mpeg" length="896640"/>
