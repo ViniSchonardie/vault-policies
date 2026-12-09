@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Swissair 111: Fire Spread Through Flammable Cabin Materials</title>
+      <description>On 2 September 1998, Swissair Flight 111 detected smoke and diverted to Halifax, but a fire spread through flammable materials in the aircraft structure, disabling cockpit power and forcing a crash into the Atlantic off Nova Scotia, killing all 215 passengers and 14 crew members on board.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/swissair-flight-111-20261209.mp3" type="audio/mpeg" length="827904"/>
+      <guid isPermaLink="false">aviation-swissair-flight-111-20261209</guid>
+      <pubDate>Wed, 09 Dec 2026 14:37:39 GMT</pubDate>
+      <itunes:duration>52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Aloha Flight 243: The tiny cracks behind the torn roof</title>
       <description>Investigators traced the Aloha Flight 243 fuselage rupture to a failed skin joint, linked fatigue cracks, and an inspection program that missed the damage.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/aloha-airlines-flight-243-20261209.mp3" type="audio/mpeg" length="705408"/>
