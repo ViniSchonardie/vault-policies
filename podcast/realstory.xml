@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Augustus Gave Up the Consulship but Kept the Power</title>
+      <description>Augustus stopped running for consul, but military command and powers granted by the Senate let him keep ruling Rome.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/augustus-20261209.mp3" type="audio/mpeg" length="654720"/>
+      <guid isPermaLink="false">realstory-augustus-20261209</guid>
+      <pubDate>Wed, 09 Dec 2026 18:45:25 GMT</pubDate>
+      <itunes:duration>41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Marcus Aurelius Chose His Son. Historians Still Debate Why.</title>
       <description>Marcus Aurelius, the Stoic philosopher-emperor, passed the empire to his biological son Commodus in 180, ending the Five Good Emperors era. Whether philosophy, duty, or family loyalty determined his choice remains debated by historians.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/marcus-aurelius-20261209.mp3" type="audio/mpeg" length="963072"/>
