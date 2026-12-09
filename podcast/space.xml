@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Perseverance found organic carbon in Mars rock</title>
+      <description>Perseverance detected organic carbon in Martian rock Cheyava Falls, but its instruments cannot distinguish whether ancient life or non-biological chemistry created the molecules.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/perseverance-rover-20261209.mp3" type="audio/mpeg" length="885888"/>
+      <guid isPermaLink="false">space-perseverance-rover-20261209</guid>
+      <pubDate>Wed, 09 Dec 2026 17:32:35 GMT</pubDate>
+      <itunes:duration>55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Curiosity Mars rover, still operating 14 years past its deadline</title>
       <description>Curiosity was built for two years on Mars but has operated more than a decade, powered by plutonium decay, and found organic carbon in ancient mudstone whose origin remains unknown.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/curiosity-rover-20261209.mp3" type="audio/mpeg" length="945408"/>
