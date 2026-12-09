@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Curiosity Mars rover, still operating 14 years past its deadline</title>
+      <description>Curiosity was built for two years on Mars but has operated more than a decade, powered by plutonium decay, and found organic carbon in ancient mudstone whose origin remains unknown.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/curiosity-rover-20261209.mp3" type="audio/mpeg" length="945408"/>
+      <guid isPermaLink="false">space-curiosity-rover-20261209</guid>
+      <pubDate>Wed, 09 Dec 2026 13:37:30 GMT</pubDate>
+      <itunes:duration>59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Apollo 9: The spacecraft that couldn’t bring its crew home</title>
       <description>Apollo 9 tested the Spider lunar module by separating and redocking in Earth orbit before later crews repeated the procedure near the Moon.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/apollo-9-20261209.mp3" type="audio/mpeg" length="679680"/>
