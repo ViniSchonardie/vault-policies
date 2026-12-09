@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Neanderthal DNA proved we interbred</title>
+      <description>Neanderthal DNA from fossils revealed interbreeding with modern humans, overturning replacement theory and showing assimilation shaped human ancestry.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/neanderthal-20261209.mp3" type="audio/mpeg" length="980736"/>
+      <guid isPermaLink="false">prehistoric-neanderthal-20261209</guid>
+      <pubDate>Wed, 09 Dec 2026 17:24:58 GMT</pubDate>
+      <itunes:duration>61</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Holocene extinction: species vanish 100 to 1,000 times faster</title>
       <description>Holocene extinction rates are 100 to 1,000 times higher than natural background rates, driven by habitat destruction, overhunting, climate change, and resource consumption across all continents.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/holocene-extinction-20261209.mp3" type="audio/mpeg" length="847872"/>
