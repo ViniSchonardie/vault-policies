@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Marie Curie: The car that brought X-rays to the front</title>
+      <description>Marie Curie equipped vehicles with X-ray machines and generators so World War I surgeons could access imaging closer to the fighting.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/marie-curie-20261209.mp3" type="audio/mpeg" length="709248"/>
+      <guid isPermaLink="false">realstory-marie-curie-20261209</guid>
+      <pubDate>Wed, 09 Dec 2026 01:45:01 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Edward Snowden: Why He Leaked NSA Surveillance</title>
       <description>Edward Snowden revealed thousands of classified NSA documents after the director of national intelligence falsely testified to Congress about bulk surveillance in March 2013, triggering a court ruling that the program was illegal.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/edward-snowden-20261208.mp3" type="audio/mpeg" length="1036032"/>
