@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Charles Ng: Stolen Vise Exposed Serial Killers</title>
+      <description>Charles Ng was convicted of eleven murders after a stolen vise led police to a mountain cabin torture chamber where bone fragments from at least eleven victims were discovered.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/charles-ng-20261209.mp3" type="audio/mpeg" length="853248"/>
+      <guid isPermaLink="false">crime-charles-ng-20261209</guid>
+      <pubDate>Wed, 09 Dec 2026 13:20:23 GMT</pubDate>
+      <itunes:duration>53</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Boston Strangler: What the DNA proved in one case</title>
       <description>A 2013 DNA comparison linked Albert DeSalvo to evidence in Mary Sullivan’s murder, not to every killing attributed to the Boston Strangler.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/boston-strangler-20261209.mp3" type="audio/mpeg" length="650880"/>
