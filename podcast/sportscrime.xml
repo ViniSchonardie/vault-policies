@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Reggie Bush: Why the Heisman Trust gave his trophy back</title>
+      <description>The Heisman Trust restored Reggie Bush’s 2005 award in 2024, fourteen years after he voluntarily forfeited it.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/reggie-bush-20261209.mp3" type="audio/mpeg" length="746112"/>
+      <guid isPermaLink="false">sportscrime-reggie-bush-20261209</guid>
+      <pubDate>Wed, 09 Dec 2026 01:55:57 GMT</pubDate>
+      <itunes:duration>47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Michel Platini: Banned from Football, Later Acquitted</title>
       <description>Michel Platini, three-time Ballon d'Or winner and UEFA president, was banned from football in 2015 over ethics violations, then acquitted of fraud charges in 2022 and confirmed on appeal in 2025.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/michel-platini-20261208.mp3" type="audio/mpeg" length="813312"/>
