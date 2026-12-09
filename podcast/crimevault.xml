@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Boston Strangler: What the DNA proved in one case</title>
+      <description>A 2013 DNA comparison linked Albert DeSalvo to evidence in Mary Sullivan’s murder, not to every killing attributed to the Boston Strangler.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/boston-strangler-20261209.mp3" type="audio/mpeg" length="650880"/>
+      <guid isPermaLink="false">crime-boston-strangler-20261209</guid>
+      <pubDate>Wed, 09 Dec 2026 01:07:51 GMT</pubDate>
+      <itunes:duration>41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Thomas Silverstein killed officer Merle Clutts at Marion</title>
       <description>Thomas Silverstein stabbed corrections officer Merle Clutts to death at USP Marion in 1983, an event that inspired the design of ADX Florence and changed how federal authorities confine dangerous inmates.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/thomas-silverstein-20261208.mp3" type="audio/mpeg" length="1078656"/>
