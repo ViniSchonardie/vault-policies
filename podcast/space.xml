@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Michael Collins Orbited the Moon Alone While Apollo 11 Landed</title>
+      <description>Michael Collins flew the Apollo 11 command module Columbia around the Moon in 1969 while Neil Armstrong and Buzz Aldrin landed, and was recognized with his crewmates.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/michael-collins-20261210.mp3" type="audio/mpeg" length="823296"/>
+      <guid isPermaLink="false">space-michael-collins-20261210</guid>
+      <pubDate>Thu, 10 Dec 2026 13:32:39 GMT</pubDate>
+      <itunes:duration>51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>How the Space Race Turned Cold War Missiles Into a Moon Landing</title>
       <description>A short history of how the Cold War missile rivalry between the US and USSR led to Sputnik, Gagarin, Apollo 11 and eventual cooperation in orbit.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/space-race-20261210.mp3" type="audio/mpeg" length="864384"/>
