@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Stalingrad: Hitler Forbade a Breakout and the 6th Army Was Lost</title>
+      <description>Hitler refused to let the encircled German 6th Army break out of Stalingrad in 1942, and the army surrendered in February 1943.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/battle-of-stalingrad-20261210.mp3" type="audio/mpeg" length="852864"/>
+      <guid isPermaLink="false">warvault-battle-of-stalingrad-20261210</guid>
+      <pubDate>Thu, 10 Dec 2026 01:55:02 GMT</pubDate>
+      <itunes:duration>53</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Himmler: The Bureaucrat Who Built the Holocaust</title>
       <description>Heinrich Himmler transformed a 290-man SS unit into the Nazi regime's killing apparatus by applying meticulous administration, racial vetting, and delegated authority to orchestrate the Holocaust and Generalplan Ost.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/heinrich-himmler-20261209.mp3" type="audio/mpeg" length="1290240"/>
