@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>How the Space Race Turned Cold War Missiles Into a Moon Landing</title>
+      <description>A short history of how the Cold War missile rivalry between the US and USSR led to Sputnik, Gagarin, Apollo 11 and eventual cooperation in orbit.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/space-race-20261210.mp3" type="audio/mpeg" length="864384"/>
+      <guid isPermaLink="false">space-space-race-20261210</guid>
+      <pubDate>Thu, 10 Dec 2026 01:34:02 GMT</pubDate>
+      <itunes:duration>54</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Perseverance found organic carbon in Mars rock</title>
       <description>Perseverance detected organic carbon in Martian rock Cheyava Falls, but its instruments cannot distinguish whether ancient life or non-biological chemistry created the molecules.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/perseverance-rover-20261209.mp3" type="audio/mpeg" length="885888"/>
