@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Apollo 10 Came Within Nine Miles of the Moon and Didn’t Land</title>
+      <description>NASA sent Apollo 10’s lunar module within about nine miles of the Moon to test a landing approach without touching down.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/apollo-10-20261210.mp3" type="audio/mpeg" length="677760"/>
+      <guid isPermaLink="false">space-apollo-10-20261210</guid>
+      <pubDate>Thu, 10 Dec 2026 17:29:05 GMT</pubDate>
+      <itunes:duration>42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Michael Collins Orbited the Moon Alone While Apollo 11 Landed</title>
       <description>Michael Collins flew the Apollo 11 command module Columbia around the Moon in 1969 while Neil Armstrong and Buzz Aldrin landed, and was recognized with his crewmates.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/michael-collins-20261210.mp3" type="audio/mpeg" length="823296"/>
