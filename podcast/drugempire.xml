@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>John Gotti’s Own Underboss Took the Stand Against Him</title>
+      <description>Sammy Gravano heard recordings that implicated both men and agreed to testify against John Gotti. A jury convicted Gotti in 1992.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/john-gotti-20261210.mp3" type="audio/mpeg" length="711168"/>
+      <guid isPermaLink="false">drugempire-john-gotti-20261210</guid>
+      <pubDate>Thu, 10 Dec 2026 19:38:56 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Carlo Gambino's 1930s Larceny Case Ended With $1,000 Restitution</title>
       <description>Carlo Gambino's 1930s Massachusetts larceny charge, a missed court date and a $1,000 restitution that ended the case, set against his twenty-two months in prison.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/carlo-gambino-20261210.mp3" type="audio/mpeg" length="745728"/>
