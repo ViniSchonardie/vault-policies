@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Ray Lewis: Obstruction Plea in 2000, Then a Super Bowl Title</title>
+      <description>Linebacker Ray Lewis pleaded guilty to obstruction of justice in 2000, and the following season he was named Defensive Player of the Year and won Super Bowl XXXV with the Ravens.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/ray-lewis-20261210.mp3" type="audio/mpeg" length="756480"/>
+      <guid isPermaLink="false">sportscrime-ray-lewis-20261210</guid>
+      <pubDate>Thu, 10 Dec 2026 01:57:50 GMT</pubDate>
+      <itunes:duration>47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Oscar Pistorius: Prosthetic Blades Ruled Legal</title>
       <description>Oscar Pistorius's carbon-fiber prosthetics were banned by the IAAF in 2008 based on biomechanics tests, but the Court of Arbitration for Sport overturned the ruling after finding the testing incomplete.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/oscar-pistorius-20261209.mp3" type="audio/mpeg" length="774912"/>
