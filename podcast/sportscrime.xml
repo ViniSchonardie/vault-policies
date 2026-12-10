@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Shoeless Joe Jackson Was Acquitted. Baseball Still Banned Him.</title>
+      <description>A jury acquitted Shoeless Joe Jackson in 1921, but the baseball commissioner kept him out; MLB changed the ineligibility rule in 2025.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/shoeless-joe-jackson-20261210.mp3" type="audio/mpeg" length="737664"/>
+      <guid isPermaLink="false">sportscrime-shoeless-joe-jackson-20261210</guid>
+      <pubDate>Thu, 10 Dec 2026 19:54:54 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Ray Lewis: Obstruction Plea in 2000, Then a Super Bowl Title</title>
       <description>Linebacker Ray Lewis pleaded guilty to obstruction of justice in 2000, and the following season he was named Defensive Player of the Year and won Super Bowl XXXV with the Ravens.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/ray-lewis-20261210.mp3" type="audio/mpeg" length="756480"/>
