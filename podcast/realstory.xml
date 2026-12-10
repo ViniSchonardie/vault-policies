@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Poe’s Rue Morgue Mystery: The Clue No Witness Understood</title>
+      <description>In Poe’s The Murders in the Rue Morgue, witnesses disagree about a voice’s language, leading Dupin to question whether it was human.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/edgar-allan-poe-20261210.mp3" type="audio/mpeg" length="697728"/>
+      <guid isPermaLink="false">realstory-edgar-allan-poe-20261210</guid>
+      <pubDate>Thu, 10 Dec 2026 18:48:19 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Augustus Gave Up the Consulship but Kept the Power</title>
       <description>Augustus stopped running for consul, but military command and powers granted by the Senate let him keep ruling Rome.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/augustus-20261209.mp3" type="audio/mpeg" length="654720"/>
