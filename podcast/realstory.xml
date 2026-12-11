@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Laozi: The Author Who May Never Have Existed</title>
+      <description>Tradition names Laozi as author of the Tao Te Ching, but modern scholarship questions the biography and the single authorship. Images are traditional artistic depictions, not portraits from life.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/laozi-20261211.mp3" type="audio/mpeg" length="619776"/>
+      <guid isPermaLink="false">realstory-laozi-20261211</guid>
+      <pubDate>Fri, 11 Dec 2026 18:45:58 GMT</pubDate>
+      <itunes:duration>39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Monument Dickens Refused</title>
       <description>Dickens's will asked friends to build him no monument, and rested his claim to remembrance on his published works. Museums honour him anyway.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/charles-dickens-20261211.mp3" type="audio/mpeg" length="642048"/>
