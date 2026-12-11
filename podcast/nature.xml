@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Why a Snow Leopard Wraps Its Tail Around Its Face</title>
+      <description>A snow leopard uses its long tail to balance on rocky slopes and its thick fur to cover its face when it sleeps.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/snow-leopard-20261211.mp3" type="audio/mpeg" length="661632"/>
+      <guid isPermaLink="false">nature-snow-leopard-20261211</guid>
+      <pubDate>Fri, 11 Dec 2026 01:25:10 GMT</pubDate>
+      <itunes:duration>41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Dogs Crossed Open Sea to Reach Ancient Australia</title>
       <description>Dingoes reached Australia between 8,300 and 3,348 years ago—two separate lines of evidence from genome sequencing and direct fossil dating. They crossed over 50 kilometres of open ocean with human voyagers, then dispersed continent-wide through Indigenous Australian networks in roughly 70 years, isolated from other dog lineages.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/dingo-20261209.mp3" type="audio/mpeg" length="816768"/>
