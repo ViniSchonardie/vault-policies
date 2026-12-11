@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Lion Air 610: The Software Pilots Were Never Told About</title>
+      <description>Investigators found Lion Air Flight 610's 737 MAX 8 was affected by MCAS, a function omitted from pilot documentation, along with a miscalibrated sensor. Based on one reference article.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/lion-air-flight-610-crash-20261211.mp3" type="audio/mpeg" length="701568"/>
+      <guid isPermaLink="false">aviation-lion-air-flight-610-crash-20261211</guid>
+      <pubDate>Fri, 11 Dec 2026 18:35:15 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Radar That Couldn't See Wind: Delta 191</title>
       <description>In 1985, Delta Flight 191 met a microburst near Dallas/Fort Worth. The NTSB cited the crew's decision to fly through a thunderstorm, along with missing training and wind shear hazard information, and found that aircraft radar of the time could not detect wind changes.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/delta-air-lines-flight-191-20261211.mp3" type="audio/mpeg" length="606720"/>
