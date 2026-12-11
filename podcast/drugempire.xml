@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>The Prison Killing Before Joe Valachi Became a Witness</title>
+      <description>Joe Valachi killed an inmate he believed was a hitman sent by Vito Genovese, then became a government witness. This short follows Genovese's 1959 conviction and 1969 death in prison, using one reference source. Archive photos are labeled by date.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/vito-genovese-20261211.mp3" type="audio/mpeg" length="685824"/>
+      <guid isPermaLink="false">drugempire-vito-genovese-20261211</guid>
+      <pubDate>Fri, 11 Dec 2026 15:36:51 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The First New York Mafia Boss to Testify</title>
       <description>An acting Lucchese boss became the first boss of a New York family to testify against the Mafia. The source dates Victor Amuso's arrest to 1991 but gives no date for the testimony. Surveillance photos, mugshots and charts are undated archive context, not proof of any single event.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/lucchese-crime-family-20261211.mp3" type="audio/mpeg" length="653568"/>
