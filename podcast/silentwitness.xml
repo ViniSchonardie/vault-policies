@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>How Oscar Wilde Went From Accuser to Defendant</title>
+      <description>Oscar Wilde withdrew his libel prosecution of the Marquess of Queensberry. In separate criminal proceedings, an initial jury deadlocked and a retrial convicted Wilde.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/oscar-wilde-20261211.mp3" type="audio/mpeg" length="759936"/>
+      <guid isPermaLink="false">trials-oscar-wilde-20261211</guid>
+      <pubDate>Fri, 11 Dec 2026 01:48:04 GMT</pubDate>
+      <itunes:duration>47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Socrates Was Found Guilty. He Proposed Free Meals.</title>
       <description>In Plato’s Apology, Socrates proposes a civic honor after conviction, then offers a fine; the jury chooses death instead.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/the-death-of-socrates-20261210.mp3" type="audio/mpeg" length="704256"/>
