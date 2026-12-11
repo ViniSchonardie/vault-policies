@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Laika's Fourth Orbit: What the Record Says</title>
+      <description>Laika, a Moscow stray, orbited Earth aboard Sputnik 2 in 1957. Her true cause and time of death were not made public until 2002; the overheating cause is described as possible.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/laika-20261211.mp3" type="audio/mpeg" length="648576"/>
+      <guid isPermaLink="false">space-laika-20261211</guid>
+      <pubDate>Fri, 11 Dec 2026 13:37:03 GMT</pubDate>
+      <itunes:duration>41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Grounded Astronaut Who Reached the Moon</title>
       <description>Alan Shepard made the first American spaceflight in 1961, was grounded by an inner-ear disease in 1963, then walked on the Moon in 1971.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/alan-shepard-20261211.mp3" type="audio/mpeg" length="652032"/>
