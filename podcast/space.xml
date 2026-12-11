@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>The Apollo 7 Crew Watched Their Own Spacecraft Being Built</title>
+      <description>After the Apollo 1 fire, the Apollo 7 crew spent long periods monitoring construction of their spacecraft. This Short follows the pause in crewed flight, the October 1968 mission, and its result.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/apollo-7-20261211.mp3" type="audio/mpeg" length="793344"/>
+      <guid isPermaLink="false">space-apollo-7-20261211</guid>
+      <pubDate>Fri, 11 Dec 2026 17:27:57 GMT</pubDate>
+      <itunes:duration>50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Laika's Fourth Orbit: What the Record Says</title>
       <description>Laika, a Moscow stray, orbited Earth aboard Sputnik 2 in 1957. Her true cause and time of death were not made public until 2002; the overheating cause is described as possible.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/laika-20261211.mp3" type="audio/mpeg" length="648576"/>
