@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Delta 1141 and the Cockpit Recorder Law</title>
+      <description>On August 31, 1988, Delta Flight 1141 crashed on takeoff at Dallas Fort Worth. Investigators found the flaps and slats were not configured and the takeoff warning system malfunctioned. The broadcast of the cockpit tapes was followed by a law restricting release of recordings.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/delta-air-lines-flight-1141-20261211.mp3" type="audio/mpeg" length="710784"/>
+      <guid isPermaLink="false">aviation-delta-air-lines-flight-1141-20261211</guid>
+      <pubDate>Fri, 11 Dec 2026 01:35:33 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Colgan Flight 3407: Why the Stall Warning Wasn’t the Cause</title>
       <description>The NTSB distinguished the stall warning on Colgan Flight 3407 from the crew response and monitoring failures that investigators found.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/colgan-air-flight-3407-20261210.mp3" type="audio/mpeg" length="767616"/>
