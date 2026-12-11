@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Is the Cassowary Really the World's Most Dangerous Bird?</title>
+      <description>The cassowary is often called the world's most dangerous bird, but recorded statistics point elsewhere. What the source says about its reputation, habits and the ostrich.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/cassowary-20261211.mp3" type="audio/mpeg" length="551424"/>
+      <guid isPermaLink="false">nature-cassowary-20261211</guid>
+      <pubDate>Fri, 11 Dec 2026 12:26:43 GMT</pubDate>
+      <itunes:duration>34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Why a Snow Leopard Wraps Its Tail Around Its Face</title>
       <description>A snow leopard uses its long tail to balance on rocky slopes and its thick fur to cover its face when it sleeps.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/snow-leopard-20261211.mp3" type="audio/mpeg" length="661632"/>
