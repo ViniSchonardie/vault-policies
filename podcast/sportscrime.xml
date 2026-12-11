@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Acquitted in Court, Banned for Life: The Black Sox Ruling</title>
+      <description>Eight White Sox players were acquitted in 1921, yet Commissioner Kenesaw Mountain Landis banned them permanently. This Short follows the ruling and its 2025 reversal, using one reference source.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/black-sox-scandal-20261211.mp3" type="audio/mpeg" length="622464"/>
+      <guid isPermaLink="false">sportscrime-black-sox-scandal-20261211</guid>
+      <pubDate>Fri, 11 Dec 2026 19:55:15 GMT</pubDate>
+      <itunes:duration>39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The 1994 Baton Attack on Nancy Kerrigan's Landing Knee</title>
       <description>On January 6, 1994, Nancy Kerrigan was struck on her landing knee with a police baton by an attacker hired by Jeff Gillooly, ex-husband of rival Tonya Harding. Kerrigan recovered quickly, won Olympic silver in 1994, and Harding was later permanently banned from competitive figure skating.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/nancy-kerrigan-20261211.mp3" type="audio/mpeg" length="612864"/>
