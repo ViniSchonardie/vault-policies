@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Megalodon: A Real Tooth Isn’t a Blueprint for the Whole Shark</title>
+      <description>Megalodon’s fossil teeth are real, but museum jaw displays and full-body estimates depend on reconstruction.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/megalodon-20261211.mp3" type="audio/mpeg" length="748800"/>
+      <guid isPermaLink="false">prehistoric-megalodon-20261211</guid>
+      <pubDate>Fri, 11 Dec 2026 01:29:11 GMT</pubDate>
+      <itunes:duration>47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Cro-Magnon DNA: Europe's First Modern Humans Split Into Survivors and Dead Ends</title>
       <description>Ancient DNA shows that the first modern humans in Europe, often called Cro-Magnons, included lineages that left little or no later ancestry and others that did.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/cro-magnon-20261210.mp3" type="audio/mpeg" length="909696"/>
