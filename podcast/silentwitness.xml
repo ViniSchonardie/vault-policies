@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Increase Mather: The Witchcraft Book That Never Cites Calvin</title>
+      <description>Increase Mather's 1684 book Remarkable Providences cites Reformation theologians and a witch-hunting manual author, but not John Calvin. The source calls this curious and gives no reason.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/increase-mather-20261211.mp3" type="audio/mpeg" length="635904"/>
+      <guid isPermaLink="false">trials-increase-mather-20261211</guid>
+      <pubDate>Fri, 11 Dec 2026 16:44:13 GMT</pubDate>
+      <itunes:duration>40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>How Oscar Wilde Went From Accuser to Defendant</title>
       <description>Oscar Wilde withdrew his libel prosecution of the Marquess of Queensberry. In separate criminal proceedings, an initial jury deadlocked and a retrial convicted Wilde.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/oscar-wilde-20261211.mp3" type="audio/mpeg" length="759936"/>
