@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Memos Claiming Geneva Did Not Apply</title>
+      <description>Documented decisions and aftermath: Justice Department memos, the 2004 photographs, who was prosecuted, and the 2006 Supreme Court ruling. Archive images are 2003 Army CID photos, shown without graphic detail. No causal link between the memos and the abuses is claimed.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/abu-ghraib-torture-and-prisoner-abuse-20261211.mp3" type="audio/mpeg" length="793344"/>
+      <guid isPermaLink="false">warvault-abu-ghraib-torture-and-prisoner-abuse-20261211</guid>
+      <pubDate>Fri, 11 Dec 2026 01:54:26 GMT</pubDate>
+      <itunes:duration>50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Stalingrad: Hitler Forbade a Breakout and the 6th Army Was Lost</title>
       <description>Hitler refused to let the encircled German 6th Army break out of Stalingrad in 1942, and the army surrendered in February 1943.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/battle-of-stalingrad-20261210.mp3" type="audio/mpeg" length="852864"/>
