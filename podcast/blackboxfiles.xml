@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Radar That Couldn't See Wind: Delta 191</title>
+      <description>In 1985, Delta Flight 191 met a microburst near Dallas/Fort Worth. The NTSB cited the crew's decision to fly through a thunderstorm, along with missing training and wind shear hazard information, and found that aircraft radar of the time could not detect wind changes.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/delta-air-lines-flight-191-20261211.mp3" type="audio/mpeg" length="606720"/>
+      <guid isPermaLink="false">aviation-delta-air-lines-flight-191-20261211</guid>
+      <pubDate>Fri, 11 Dec 2026 14:34:26 GMT</pubDate>
+      <itunes:duration>38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Delta 1141 and the Cockpit Recorder Law</title>
       <description>On August 31, 1988, Delta Flight 1141 crashed on takeoff at Dallas Fort Worth. Investigators found the flaps and slats were not configured and the takeoff warning system malfunctioned. The broadcast of the cockpit tapes was followed by a law restricting release of recordings.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/delta-air-lines-flight-1141-20261211.mp3" type="audio/mpeg" length="710784"/>
