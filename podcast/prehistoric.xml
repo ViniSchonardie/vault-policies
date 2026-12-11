@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>The Famous Brachiosaurus Isn't the Real One</title>
+      <description>Most popular Brachiosaurus pictures are based on Giraffatitan from Tanzania, not the Colorado fossils. Photos show the real Colorado holotype bones; the O'Hare mount is a cast with reconstructed missing parts. Size figures are estimates.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/brachiosaurus-20261211.mp3" type="audio/mpeg" length="683904"/>
+      <guid isPermaLink="false">prehistoric-brachiosaurus-20261211</guid>
+      <pubDate>Fri, 11 Dec 2026 17:22:17 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Disputed Feather Behind Archaeopteryx</title>
       <description>Archaeopteryx was named from a single feather in 1861. A 2019 laser-imaging report concluded it came from another dinosaur, and a 2020 challenge called that unlikely. The identity remains debated.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/archaeopteryx-20261211.mp3" type="audio/mpeg" length="634368"/>
