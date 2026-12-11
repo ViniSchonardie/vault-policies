@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Official Story of Rommel's Death</title>
+      <description>A 1944 newspaper blamed Rommel's death on strafing injuries in Normandy. Sources describe a forced choice after the 20 July plot, and a legacy some authors call a myth.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/erwin-rommel-20261211.mp3" type="audio/mpeg" length="620544"/>
+      <guid isPermaLink="false">warvault-erwin-rommel-20261211</guid>
+      <pubDate>Fri, 11 Dec 2026 13:50:36 GMT</pubDate>
+      <itunes:duration>39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Memos Claiming Geneva Did Not Apply</title>
       <description>Documented decisions and aftermath: Justice Department memos, the 2004 photographs, who was prosecuted, and the 2006 Supreme Court ruling. Archive images are 2003 Army CID photos, shown without graphic detail. No causal link between the memos and the abuses is claimed.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/abu-ghraib-torture-and-prisoner-abuse-20261211.mp3" type="audio/mpeg" length="793344"/>
