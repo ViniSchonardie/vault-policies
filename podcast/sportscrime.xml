@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>The 1994 Baton Attack on Nancy Kerrigan's Landing Knee</title>
+      <description>On January 6, 1994, Nancy Kerrigan was struck on her landing knee with a police baton by an attacker hired by Jeff Gillooly, ex-husband of rival Tonya Harding. Kerrigan recovered quickly, won Olympic silver in 1994, and Harding was later permanently banned from competitive figure skating.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/nancy-kerrigan-20261211.mp3" type="audio/mpeg" length="612864"/>
+      <guid isPermaLink="false">sportscrime-nancy-kerrigan-20261211</guid>
+      <pubDate>Fri, 11 Dec 2026 15:53:21 GMT</pubDate>
+      <itunes:duration>38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The NFL Season Pacman Jones Lost</title>
       <description>Adam "Pacman" Jones was suspended for the entire 2007 NFL season, then traded, released and rebuilt his career in Cincinnati.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/adam-jones-american-football-20261211.mp3" type="audio/mpeg" length="566784"/>
