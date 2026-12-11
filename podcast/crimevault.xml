@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Belle Gunness: Ads, a 1908 Fire and an Unconfirmed Fate</title>
+      <description>Belle Gunness is thought to have killed at least fourteen people, most of them men enticed by personal ads to a rural Indiana property. She seemingly died in a 1908 fire, but her actual fate is unconfirmed. Archive postcards are dated 1908 and serve as context only.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/belle-gunness-20261211.mp3" type="audio/mpeg" length="657408"/>
+      <guid isPermaLink="false">crime-belle-gunness-20261211</guid>
+      <pubDate>Fri, 11 Dec 2026 18:09:12 GMT</pubDate>
+      <itunes:duration>41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Confessions Investigators Doubted</title>
       <description>Peter Manuel was convicted in 1958 of seven murders in Lanarkshire and hanged. Weeks before his execution he confessed to three more, but investigators questioned each claim. Source: reference text only.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/peter-manuel-20261211.mp3" type="audio/mpeg" length="736896"/>
