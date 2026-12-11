@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Wreckage Pakistan Held After the bin Laden Raid</title>
+      <description>During the May 2011 raid on bin Laden's compound, one helicopter crashed. Pakistan held the wreckage for over two weeks. Here is what the sources say, and what was denied.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/killing-of-osama-bin-laden-20261211.mp3" type="audio/mpeg" length="694272"/>
+      <guid isPermaLink="false">warvault-killing-of-osama-bin-laden-20261211</guid>
+      <pubDate>Fri, 11 Dec 2026 17:52:25 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Official Story of Rommel's Death</title>
       <description>A 1944 newspaper blamed Rommel's death on strafing injuries in Normandy. Sources describe a forced choice after the 20 July plot, and a legacy some authors call a myth.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/erwin-rommel-20261211.mp3" type="audio/mpeg" length="620544"/>
