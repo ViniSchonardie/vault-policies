@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Nearly 70 Murders Claimed, Then Withdrawn</title>
+      <description>After his 1995 arrest in Kentucky, Glen Edward Rogers told police he had committed nearly 70 murders, then recanted. What the record shows: two convictions, other suspicions, and his 2025 execution.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/glen-edward-rogers-20261211.mp3" type="audio/mpeg" length="764928"/>
+      <guid isPermaLink="false">crime-glen-edward-rogers-20261211</guid>
+      <pubDate>Fri, 11 Dec 2026 01:14:30 GMT</pubDate>
+      <itunes:duration>48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Charles Ng: Stolen Vise Exposed Serial Killers</title>
       <description>Charles Ng was convicted of eleven murders after a stolen vise led police to a mountain cabin torture chamber where bone fragments from at least eleven victims were discovered.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/charles-ng-20261209.mp3" type="audio/mpeg" length="853248"/>
