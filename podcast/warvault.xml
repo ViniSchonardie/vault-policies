@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Yom Kippur War: The Air Cover Warning Egypt's General Lost</title>
+      <description>On 14 October 1973, General Shazly opposed an eastward advance without air cover and was overruled. This Short follows what the excerpts say happened next, without claiming the overruling caused it.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/yom-kippur-war-20261212.mp3" type="audio/mpeg" length="716928"/>
+      <guid isPermaLink="false">warvault-yom-kippur-war-20261212</guid>
+      <pubDate>Sat, 12 Dec 2026 01:53:09 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Wreckage Pakistan Held After the bin Laden Raid</title>
       <description>During the May 2011 raid on bin Laden's compound, one helicopter crashed. Pakistan held the wreckage for over two weeks. Here is what the sources say, and what was denied.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/killing-of-osama-bin-laden-20261211.mp3" type="audio/mpeg" length="694272"/>
