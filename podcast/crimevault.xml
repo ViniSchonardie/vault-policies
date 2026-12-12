@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Tamara Samsonova's Diary Entry: A Claim, Not a Verdict</title>
+      <description>Police found a diary linked to Tamara Samsonova, arrested in July 2015. One entry claims she killed her tenant. This Short covers what the diary says, the 14 murders under investigation, and her psychiatric status as of the cited source.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/tamara-samsonova-20261212.mp3" type="audio/mpeg" length="632448"/>
+      <guid isPermaLink="false">crime-tamara-samsonova-20261212</guid>
+      <pubDate>Sat, 12 Dec 2026 18:07:54 GMT</pubDate>
+      <itunes:duration>40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Sam Sheppard: Coroner Admitted No Murder Weapon Was Found</title>
       <description>Sam Sheppard's 1966 retrial: the coroner admitted no murder weapon was found, and the jury returned not guilty after the Supreme Court cited a carnival atmosphere at the first trial.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/sam-sheppard-20261212.mp3" type="audio/mpeg" length="708864"/>
