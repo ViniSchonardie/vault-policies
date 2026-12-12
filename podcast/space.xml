@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>New Horizons: Fastest Launch From Earth, Then First at Pluto</title>
+      <description>New Horizons launched in January 2006 at about 16.26 km/s relative to the Sun, was the fastest human-made object launched from Earth by average speed relative to Earth, and in 2015 became the first spacecraft to explore Pluto.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/new-horizons-20261212.mp3" type="audio/mpeg" length="683136"/>
+      <guid isPermaLink="false">space-new-horizons-20261212</guid>
+      <pubDate>Sat, 12 Dec 2026 13:29:27 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Apollo 15: The Feather That Kept Up With a Hammer</title>
       <description>Dave Scott dropped a hammer and feather on the Moon during Apollo 15, showing what happens to falling objects without appreciable air resistance.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/apollo-15-20261212.mp3" type="audio/mpeg" length="736128"/>
