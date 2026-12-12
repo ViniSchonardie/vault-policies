@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>The Trash Can Signals That Rocked Baseball</title>
+      <description>How Houston used a camera feed and banging sounds to relay pitch types, what MLB's 2020 investigation confirmed, and the sanctions it issued.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/houston-astros-sign-stealing-scandal-20261212.mp3" type="audio/mpeg" length="704640"/>
+      <guid isPermaLink="false">sportscrime-houston-astros-sign-stealing-scandal-20261212</guid>
+      <pubDate>Sat, 12 Dec 2026 19:54:36 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Joe Paterno: NCAA Vacated Penn State Wins From 1998–2011</title>
       <description>Joe Paterno became the most victorious coach in NCAA FBS history, then lost his job in 2011. The NCAA later vacated Penn State's 1998–2011 wins. A Freeh investigation and a family-commissioned critique disagree about his role.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/joe-paterno-20261212.mp3" type="audio/mpeg" length="805248"/>
