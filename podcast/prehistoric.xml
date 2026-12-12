@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Mastodon Teeth: The Ridged Molars That Set It Apart From Elephants</title>
+      <description>Mastodon molars have sharp zygodont ridges unlike those of elephants. Size figures are estimates; images are replicas or illustrations unless noted. Source: reference article on the mastodon.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/mastodon-20261212.mp3" type="audio/mpeg" length="628608"/>
+      <guid isPermaLink="false">prehistoric-mastodon-20261212</guid>
+      <pubDate>Sat, 12 Dec 2026 12:26:50 GMT</pubDate>
+      <itunes:duration>39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Homo heidelbergensis: The Mauer Jawbone That Named a Species</title>
       <description>How the Mauer 1 jawbone named Homo heidelbergensis in 1908, why the species stayed disputed, and how Chris Stringer revived it in 1983. Photos are museum originals, casts or replicas as labelled in captions. Sources: reference-1.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/homo-heidelbergensis-20261212.mp3" type="audio/mpeg" length="694656"/>
