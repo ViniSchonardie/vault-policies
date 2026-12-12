@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Homo heidelbergensis: The Mauer Jawbone That Named a Species</title>
+      <description>How the Mauer 1 jawbone named Homo heidelbergensis in 1908, why the species stayed disputed, and how Chris Stringer revived it in 1983. Photos are museum originals, casts or replicas as labelled in captions. Sources: reference-1.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/homo-heidelbergensis-20261212.mp3" type="audio/mpeg" length="694656"/>
+      <guid isPermaLink="false">prehistoric-homo-heidelbergensis-20261212</guid>
+      <pubDate>Sat, 12 Dec 2026 01:26:25 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Famous Brachiosaurus Isn't the Real One</title>
       <description>Most popular Brachiosaurus pictures are based on Giraffatitan from Tanzania, not the Colorado fossils. Photos show the real Colorado holotype bones; the O'Hare mount is a cast with reconstructed missing parts. Size figures are estimates.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/brachiosaurus-20261211.mp3" type="audio/mpeg" length="683904"/>
