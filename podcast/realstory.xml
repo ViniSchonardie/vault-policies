@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Al Capone Convicted After His Own Tax Admissions Were Used</title>
+      <description>Al Capone's admissions about income and unpaid taxes, made in failed talks to pay, were admitted as evidence. He was convicted in 1931 and sentenced to eleven years.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/al-capone-20261212.mp3" type="audio/mpeg" length="616320"/>
+      <guid isPermaLink="false">realstory-al-capone-20261212</guid>
+      <pubDate>Sat, 12 Dec 2026 14:46:33 GMT</pubDate>
+      <itunes:duration>39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The King Who Refused a Constitutional Monarchy</title>
       <description>A captive Charles I turned down his captors' demand for a constitutional monarchy. What followed in 1647 to 1649, and what his own beliefs suggest about why.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/charles-i-of-england-20261212.mp3" type="audio/mpeg" length="789888"/>
