@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Apollo 16: Engine Problem Delayed the Moon Landing Six Hours</title>
+      <description>Apollo 16's main engine problem delayed the April 1972 Moon landing by six hours while NASA managers contemplated an abort. They decided it could be overcome, allowed the landing and brought the crew home a day early.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/apollo-16-20261212.mp3" type="audio/mpeg" length="670080"/>
+      <guid isPermaLink="false">space-apollo-16-20261212</guid>
+      <pubDate>Sat, 12 Dec 2026 17:25:21 GMT</pubDate>
+      <itunes:duration>42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>New Horizons: Fastest Launch From Earth, Then First at Pluto</title>
       <description>New Horizons launched in January 2006 at about 16.26 km/s relative to the Sun, was the fastest human-made object launched from Earth by average speed relative to Earth, and in 2015 became the first spacecraft to explore Pluto.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/new-horizons-20261212.mp3" type="audio/mpeg" length="683136"/>
