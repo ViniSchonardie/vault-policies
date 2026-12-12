@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Sam Sheppard: Coroner Admitted No Murder Weapon Was Found</title>
+      <description>Sam Sheppard's 1966 retrial: the coroner admitted no murder weapon was found, and the jury returned not guilty after the Supreme Court cited a carnival atmosphere at the first trial.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/sam-sheppard-20261212.mp3" type="audio/mpeg" length="708864"/>
+      <guid isPermaLink="false">crime-sam-sheppard-20261212</guid>
+      <pubDate>Sat, 12 Dec 2026 13:14:59 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Herbert Mullin: The Sanity Verdict That Split His Murder Counts</title>
       <description>Herbert Mullin admitted his crimes, so his 1973 Santa Cruz County trial turned on legal sanity. The jury's verdict split the counts into first-degree and second-degree murder, and he was sentenced to life.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/herbert-mullin-20261212.mp3" type="audio/mpeg" length="794112"/>
