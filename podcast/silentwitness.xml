@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Ghostly Evidence Behind the Salem Witch Trials</title>
+      <description>In 1692, Massachusetts courts accepted spectral evidence, and the accused paid the price. Here is how that evidence worked, who doubted it, and how the convictions were later annulled.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/salem-witch-trials-20261212.mp3" type="audio/mpeg" length="768000"/>
+      <guid isPermaLink="false">trials-salem-witch-trials-20261212</guid>
+      <pubDate>Sat, 12 Dec 2026 01:47:01 GMT</pubDate>
+      <itunes:duration>48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Charles I: Why He Refused to Enter a Plea</title>
       <description>At his January 1649 trial, Charles I disputed the court’s authority. It treated his refusal to plead as a guilty plea but heard witnesses before reaching a verdict.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/trial-of-charles-i-20261211.mp3" type="audio/mpeg" length="626304"/>
