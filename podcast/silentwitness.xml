@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Joan of Arc: How Her Mother Helped Overturn the Verdict</title>
+      <description>Joan’s family sought a formal review. Isabelle Romée spoke when the retrial opened, and the court invalidated the original conviction in 1456.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/rehabilitation-trial-of-joan-of-arc-20261212.mp3" type="audio/mpeg" length="724224"/>
+      <guid isPermaLink="false">trials-rehabilitation-trial-of-joan-of-arc-20261212</guid>
+      <pubDate>Sat, 12 Dec 2026 20:41:07 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Trial Where Beilis Was Barely Mentioned</title>
       <description>In the 1913 Kiev trial of Menahem Mendel Beilis, the courtroom focus shifted to Vera Cheberyak. Researchers believe she and criminals from her home were the true perpetrators, but the question remains unresolved.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/beilis-affair-20261212.mp3" type="audio/mpeg" length="729984"/>
