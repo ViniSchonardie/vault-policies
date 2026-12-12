@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Manuel Noriega: Indicted in Florida, Then Tried in the US</title>
+      <description>Manuel Noriega, Panama's military ruler, was a valued CIA source before Florida grand juries indicted him in 1988. This Short follows the indictment, the 1989 election annulment, and his later conviction in Miami.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/manuel-noriega-20261212.mp3" type="audio/mpeg" length="728448"/>
+      <guid isPermaLink="false">drugempire-manuel-noriega-20261212</guid>
+      <pubDate>Sat, 12 Dec 2026 15:34:28 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Joseph Pistone's Donnie Brasco Work Led to 200+ Indictments</title>
       <description>FBI agent Joseph D. Pistone worked undercover as Donnie Brasco from 1976 to 1981. His evidence led to over 200 indictments and helped change FBI thinking on undercover work. The book and film are separate sources from the case record.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/joseph-d-pistone-20261212.mp3" type="audio/mpeg" length="704640"/>
