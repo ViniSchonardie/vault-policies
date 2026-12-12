@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Apollo 15: The Feather That Kept Up With a Hammer</title>
+      <description>Dave Scott dropped a hammer and feather on the Moon during Apollo 15, showing what happens to falling objects without appreciable air resistance.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/apollo-15-20261212.mp3" type="audio/mpeg" length="736128"/>
+      <guid isPermaLink="false">space-apollo-15-20261212</guid>
+      <pubDate>Sat, 12 Dec 2026 01:32:20 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Apollo 7 Crew Watched Their Own Spacecraft Being Built</title>
       <description>After the Apollo 1 fire, the Apollo 7 crew spent long periods monitoring construction of their spacecraft. This Short follows the pause in crewed flight, the October 1968 mission, and its result.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/apollo-7-20261211.mp3" type="audio/mpeg" length="793344"/>
