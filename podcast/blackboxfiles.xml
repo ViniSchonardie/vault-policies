@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>EgyptAir 990: Two Reports, One Disputed Elevator Theory</title>
+      <description>After EgyptAir Flight 990 crashed off Nantucket in 1999, Egyptian and American investigators reached different conclusions. Here is what each report says and what remains undetermined.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/egyptair-flight-990-20261212.mp3" type="audio/mpeg" length="761856"/>
+      <guid isPermaLink="false">aviation-egyptair-flight-990-20261212</guid>
+      <pubDate>Sat, 12 Dec 2026 01:34:37 GMT</pubDate>
+      <itunes:duration>48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Lion Air 610: The Software Pilots Were Never Told About</title>
       <description>Investigators found Lion Air Flight 610's 737 MAX 8 was affected by MCAS, a function omitted from pilot documentation, along with a miscalibrated sensor. Based on one reference article.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/lion-air-flight-610-crash-20261211.mp3" type="audio/mpeg" length="701568"/>
