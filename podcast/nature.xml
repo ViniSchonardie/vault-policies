@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Brown bear paws and hump muscles built for digging</title>
+      <description>A brown bear digs into a hillside with paws up to 21 cm wide and hump muscles unique among bears, yet most of its diet comes from plants.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/brown-bear-20261212.mp3" type="audio/mpeg" length="523776"/>
+      <guid isPermaLink="false">nature-brown-bear-20261212</guid>
+      <pubDate>Sat, 12 Dec 2026 01:24:00 GMT</pubDate>
+      <itunes:duration>33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Skull That Revealed a New Ape</title>
       <description>A museum skull classified as a juvenile chimpanzee led to the bonobo's recognition. Today the species is Endangered and its numbers are uncertain.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/bonobo-20261211.mp3" type="audio/mpeg" length="821376"/>
