@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Trial Where Beilis Was Barely Mentioned</title>
+      <description>In the 1913 Kiev trial of Menahem Mendel Beilis, the courtroom focus shifted to Vera Cheberyak. Researchers believe she and criminals from her home were the true perpetrators, but the question remains unresolved.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/beilis-affair-20261212.mp3" type="audio/mpeg" length="729984"/>
+      <guid isPermaLink="false">trials-beilis-affair-20261212</guid>
+      <pubDate>Sat, 12 Dec 2026 16:42:09 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Ghostly Evidence Behind the Salem Witch Trials</title>
       <description>In 1692, Massachusetts courts accepted spectral evidence, and the accused paid the price. Here is how that evidence worked, who doubted it, and how the convictions were later annulled.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/salem-witch-trials-20261212.mp3" type="audio/mpeg" length="768000"/>
