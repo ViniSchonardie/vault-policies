@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Sauropods: The 1699 Tooth Nobody Recognized as a Giant Reptile</title>
+      <description>The first sauropod fossil described by science was a single tooth in 1699, and it was not recognized as a giant reptile. Images are modern illustrations, reconstructions or museum mounts, not the original fossils.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/sauropoda-20261212.mp3" type="audio/mpeg" length="650112"/>
+      <guid isPermaLink="false">prehistoric-sauropoda-20261212</guid>
+      <pubDate>Sat, 12 Dec 2026 17:19:30 GMT</pubDate>
+      <itunes:duration>41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Mastodon Teeth: The Ridged Molars That Set It Apart From Elephants</title>
       <description>Mastodon molars have sharp zygodont ridges unlike those of elephants. Size figures are estimates; images are replicas or illustrations unless noted. Source: reference article on the mastodon.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/mastodon-20261212.mp3" type="audio/mpeg" length="628608"/>
