@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Iraq War: The Two False Claims Behind the 2003 Invasion</title>
+      <description>The Iraq War's primary rationale centered on two false claims: weapons of mass destruction and Saddam Hussein supporting al-Qaeda. This Short follows the documented aftermath: the toppled government, the power vacuum, the sectarian civil war, the 2007 surge and the 2011 withdrawal. Images are archival and labeled with their own dates.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/iraq-war-20261212.mp3" type="audio/mpeg" length="781824"/>
+      <guid isPermaLink="false">warvault-iraq-war-20261212</guid>
+      <pubDate>Sat, 12 Dec 2026 17:51:31 GMT</pubDate>
+      <itunes:duration>49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Patton's Guess Before the Bulge Meeting: Three Contingency Orders</title>
       <description>In December 1944, Patton guessed the purpose of Eisenhower's meeting near Verdun and ordered three contingency plans while his Third Army was fighting near Saarbrücken.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/george-s-patton-20261212.mp3" type="audio/mpeg" length="724224"/>
