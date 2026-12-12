@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Erebus: Pilot Error or a Hidden Change?</title>
+      <description>Two inquiries into the 1979 Mount Erebus crash named different primary causes. This Short sets out what each found, with attribution.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/air-new-zealand-flight-901-20261212.mp3" type="audio/mpeg" length="805248"/>
+      <guid isPermaLink="false">aviation-air-new-zealand-flight-901-20261212</guid>
+      <pubDate>Sat, 12 Dec 2026 14:31:17 GMT</pubDate>
+      <itunes:duration>50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>EgyptAir 990: Two Reports, One Disputed Elevator Theory</title>
       <description>After EgyptAir Flight 990 crashed off Nantucket in 1999, Egyptian and American investigators reached different conclusions. Here is what each report says and what remains undetermined.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/egyptair-flight-990-20261212.mp3" type="audio/mpeg" length="761856"/>
