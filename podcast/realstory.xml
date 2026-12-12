@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Who Saved Anne Frank's Notebooks?</title>
+      <description>In July 1945, Miep Gies gave Otto Frank the notebooks she and Bep Voskuijl had kept safe. A short look at how Anne Frank's private writing survived and came to be published.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/anne-frank-20261212.mp3" type="audio/mpeg" length="573696"/>
+      <guid isPermaLink="false">realstory-anne-frank-20261212</guid>
+      <pubDate>Sat, 12 Dec 2026 18:46:06 GMT</pubDate>
+      <itunes:duration>36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Al Capone Convicted After His Own Tax Admissions Were Used</title>
       <description>Al Capone's admissions about income and unpaid taxes, made in failed talks to pay, were admitted as evidence. He was convicted in 1931 and sentenced to eleven years.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/al-capone-20261212.mp3" type="audio/mpeg" length="616320"/>
