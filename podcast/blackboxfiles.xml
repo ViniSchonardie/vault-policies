@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Northwest Flight 255: The Silent Takeoff Warning Investigators Found</title>
+      <description>The NTSB found Northwest Flight 255's takeoff warning never sounded. This short covers the probable cause, the contributing power loss, and what investigators learned about pilot reactions to the alert.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/northwest-airlines-flight-255-20261212.mp3" type="audio/mpeg" length="718848"/>
+      <guid isPermaLink="false">aviation-northwest-airlines-flight-255-20261212</guid>
+      <pubDate>Sat, 12 Dec 2026 18:35:40 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Erebus: Pilot Error or a Hidden Change?</title>
       <description>Two inquiries into the 1979 Mount Erebus crash named different primary causes. This Short sets out what each found, with attribution.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/air-new-zealand-flight-901-20261212.mp3" type="audio/mpeg" length="805248"/>
