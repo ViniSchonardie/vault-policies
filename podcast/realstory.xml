@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The King Who Refused a Constitutional Monarchy</title>
+      <description>A captive Charles I turned down his captors' demand for a constitutional monarchy. What followed in 1647 to 1649, and what his own beliefs suggest about why.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/charles-i-of-england-20261212.mp3" type="audio/mpeg" length="789888"/>
+      <guid isPermaLink="false">realstory-charles-i-of-england-20261212</guid>
+      <pubDate>Sat, 12 Dec 2026 01:49:52 GMT</pubDate>
+      <itunes:duration>49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Laozi: The Author Who May Never Have Existed</title>
       <description>Tradition names Laozi as author of the Tao Te Ching, but modern scholarship questions the biography and the single authorship. Images are traditional artistic depictions, not portraits from life.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/laozi-20261211.mp3" type="audio/mpeg" length="619776"/>
