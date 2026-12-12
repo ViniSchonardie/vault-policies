@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Kamila Valieva: Olympic Sample, Four-Year Ban, Records Kept</title>
+      <description>A positive trimetazidine sample, a 2024 Court of Arbitration for Sport ruling, a four-year ban backdated to 25 December 2021, and the world records that remain listed.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/kamila-valieva-20261212.mp3" type="audio/mpeg" length="679296"/>
+      <guid isPermaLink="false">sportscrime-kamila-valieva-20261212</guid>
+      <pubDate>Sat, 12 Dec 2026 01:55:43 GMT</pubDate>
+      <itunes:duration>42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Acquitted in Court, Banned for Life: The Black Sox Ruling</title>
       <description>Eight White Sox players were acquitted in 1921, yet Commissioner Kenesaw Mountain Landis banned them permanently. This Short follows the ruling and its 2025 reversal, using one reference source.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/black-sox-scandal-20261211.mp3" type="audio/mpeg" length="622464"/>
