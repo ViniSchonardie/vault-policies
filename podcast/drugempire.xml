@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Joseph Pistone's Donnie Brasco Work Led to 200+ Indictments</title>
+      <description>FBI agent Joseph D. Pistone worked undercover as Donnie Brasco from 1976 to 1981. His evidence led to over 200 indictments and helped change FBI thinking on undercover work. The book and film are separate sources from the case record.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/joseph-d-pistone-20261212.mp3" type="audio/mpeg" length="704640"/>
+      <guid isPermaLink="false">drugempire-joseph-d-pistone-20261212</guid>
+      <pubDate>Sat, 12 Dec 2026 01:36:21 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>When Arrests Splintered Mexico's Cartels</title>
       <description>Mexico's 2006 militarized campaign targeted cartel leaders. The record describes cartels splintering into smaller, more violent factions as arrests and killings continued. Based on a single reference source.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/mexican-drug-war-20261211.mp3" type="audio/mpeg" length="816768"/>
