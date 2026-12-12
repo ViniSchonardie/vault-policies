@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Peregrine Falcon Stoop: Why It Hits Prey With Just One Wing</title>
+      <description>The peregrine falcon's hunting stoop is a high-speed dive that ends with a strike on one wing of its prey. Small nostril tubercles are theorized to help it breathe during the dive.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/peregrine-falcon-20261212.mp3" type="audio/mpeg" length="598656"/>
+      <guid isPermaLink="false">nature-peregrine-falcon-20261212</guid>
+      <pubDate>Sat, 12 Dec 2026 12:24:43 GMT</pubDate>
+      <itunes:duration>37</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Brown bear paws and hump muscles built for digging</title>
       <description>A brown bear digs into a hillside with paws up to 21 cm wide and hump muscles unique among bears, yet most of its diet comes from plants.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/brown-bear-20261212.mp3" type="audio/mpeg" length="523776"/>
