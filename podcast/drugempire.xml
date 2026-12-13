@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Lucky Luciano's 30-50 Year Sentence Commuted in 1946</title>
+      <description>Lucky Luciano was convicted in 1936 and sentenced to thirty to fifty years. In 1946 the sentence was commuted on condition of deportation, for what the source calls alleged wartime cooperation with the Navy.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/lucky-luciano-20261213.mp3" type="audio/mpeg" length="739200"/>
+      <guid isPermaLink="false">drugempire-lucky-luciano-20261213</guid>
+      <pubDate>Sun, 13 Dec 2026 15:34:48 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Griselda Blanco: How Two Prison Sentences Overlapped</title>
       <description>Griselda Blanco’s federal cocaine conviction and Florida murder plea were separate cases. The Florida sentence ran concurrently.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/griselda-blanco-20261213.mp3" type="audio/mpeg" length="739968"/>
