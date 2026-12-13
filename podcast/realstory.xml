@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Watergate: Nixon's Tapes, the Firing and the Smoking Gun</title>
+      <description>After the 1972 Watergate break-in, Nixon's Oval Office tapes became the center of a constitutional crisis, from a partly erased recording to the Smoking Gun tape.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/watergate-scandal-20261213.mp3" type="audio/mpeg" length="744576"/>
+      <guid isPermaLink="false">realstory-watergate-scandal-20261213</guid>
+      <pubDate>Sun, 13 Dec 2026 14:46:57 GMT</pubDate>
+      <itunes:duration>47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Standard Oil Was Broken Into 34 Pieces. Then Came the First Billionaire.</title>
       <description>In 1911 the Supreme Court ordered Standard Oil dismantled. In 1916 its founder became the first US billionaire. The sources do not say one caused the other.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/john-d-rockefeller-20261213.mp3" type="audio/mpeg" length="806784"/>
