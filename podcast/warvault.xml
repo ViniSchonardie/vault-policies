@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Nanjing Massacre: The 'Kill All Captives' Order and Its Toll</title>
+      <description>A short, non-graphic look at the documented 'kill all captives' order, the commanders' inaction, and the differing death-toll estimates.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/nanjing-massacre-20261213.mp3" type="audio/mpeg" length="812544"/>
+      <guid isPermaLink="false">warvault-nanjing-massacre-20261213</guid>
+      <pubDate>Sun, 13 Dec 2026 13:51:19 GMT</pubDate>
+      <itunes:duration>51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Nuremberg Trials: Show Trial vs Summary Executions Debate</title>
       <description>The Allies disagreed on how to punish Nazi leaders: the Soviets proposed a show trial and the British summary executions. In mid-1945 four powers agreed to a joint tribunal at Nuremberg. It tried 22 leaders and six organizations between 1945 and 1946.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/nuremberg-trials-20261213.mp3" type="audio/mpeg" length="856704"/>
