@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Fred Haise Was Set to Boost Skylab, but the Mission Was Canceled</title>
+      <description>Fred Haise was assigned to command STS-2A, a planned Space Shuttle mission to boost Skylab. Shuttle delays and faster orbital decay ended it. Which hurt that plan more?</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/fred-haise-20261213.mp3" type="audio/mpeg" length="647040"/>
+      <guid isPermaLink="false">space-fred-haise-20261213</guid>
+      <pubDate>Sun, 13 Dec 2026 17:26:10 GMT</pubDate>
+      <itunes:duration>40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Kessler syndrome: When Orbital Debris Collisions Cascade</title>
       <description>Kessler syndrome is a scenario where debris in low Earth orbit becomes dense enough that collisions cascade. In 2009 Kessler wrote that modeling indicated the debris environment had already become unstable. Images are computer-generated plots, not photos.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/kessler-syndrome-20261213.mp3" type="audio/mpeg" length="785664"/>
