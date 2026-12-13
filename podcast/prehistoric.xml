@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Gigantopithecus: Known From Teeth Found in a Hong Kong Drugstore</title>
+      <description>Gigantopithecus was first identified from two molars in a Hong Kong drugstore. Few remains survive, so its size is highly speculative.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/gigantopithecus-20261213.mp3" type="audio/mpeg" length="713472"/>
+      <guid isPermaLink="false">prehistoric-gigantopithecus-20261213</guid>
+      <pubDate>Sun, 13 Dec 2026 12:27:34 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Ankylosaurus: The Armored Giant With No Complete Skeleton</title>
       <description>Ankylosaurus is a famous armored dinosaur, but no complete skeleton has been found. This Short separates the real type specimen from the reconstruction and shows where size estimates disagree.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/ankylosaurus-20261213.mp3" type="audio/mpeg" length="827136"/>
