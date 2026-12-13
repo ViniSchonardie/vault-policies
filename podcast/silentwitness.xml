@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Magdeburg Attack: 'Rampage' Label, Then a Life Sentence</title>
+      <description>On 20 December 2024 an SUV hit a crowd at Magdeburg's Christmas market. The Federal Prosecutor General classified it as a rampage, and the driver was sentenced to life on 26 June 2026. The sources give no reasoning for the classification.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/2024-magdeburg-car-attack-20261213.mp3" type="audio/mpeg" length="738048"/>
+      <guid isPermaLink="false">trials-2024-magdeburg-car-attack-20261213</guid>
+      <pubDate>Sun, 13 Dec 2026 16:42:10 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Germaine Berton: The Acquittal Her Lawyer Cited</title>
       <description>Henry Torrès asked the jury at Berton’s 1923 trial to treat her as a previous jury had treated Raoul Villain. Berton was acquitted.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/germaine-berton-20261213.mp3" type="audio/mpeg" length="738816"/>
