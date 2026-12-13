@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Ramstein 1988: The Pierced Heart</title>
+      <description>On 28 August 1988, Italian display jets collided at Ramstein Air Base. The source also records serious shortcomings in the emergency response.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/ramstein-air-show-disaster-20261213.mp3" type="audio/mpeg" length="726912"/>
+      <guid isPermaLink="false">aviation-ramstein-air-show-disaster-20261213</guid>
+      <pubDate>Sun, 13 Dec 2026 18:35:04 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Extortion 17: Afghanistan's Deadliest US Loss</title>
       <description>On 6 August 2011 a Chinook with the call sign Extortion 17 was shot down in Wardak province. What the sources report, and where official and individual accounts differ. Photos are archive context: a 2004 Chinook at Bagram and a 2011 funeral honor for one crew member.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/2011-chinook-shootdown-in-afghanistan-20261213.mp3" type="audio/mpeg" length="676992"/>
