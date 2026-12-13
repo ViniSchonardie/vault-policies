@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Kessler syndrome: When Orbital Debris Collisions Cascade</title>
+      <description>Kessler syndrome is a scenario where debris in low Earth orbit becomes dense enough that collisions cascade. In 2009 Kessler wrote that modeling indicated the debris environment had already become unstable. Images are computer-generated plots, not photos.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/kessler-syndrome-20261213.mp3" type="audio/mpeg" length="785664"/>
+      <guid isPermaLink="false">space-kessler-syndrome-20261213</guid>
+      <pubDate>Sun, 13 Dec 2026 13:29:07 GMT</pubDate>
+      <itunes:duration>49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Vostok 1: Gagarin's Capsule Hung On By Wires In Reentry</title>
       <description>On 12 April 1961, Vostok 1 carried Yuri Gagarin on the first human orbital flight. During reentry the equipment module stayed attached to the descent module by a bundle of wires until they broke. The orbit also differed from plan. Source: reference excerpts on Vostok 1.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/vostok-1-20261213.mp3" type="audio/mpeg" length="805632"/>
