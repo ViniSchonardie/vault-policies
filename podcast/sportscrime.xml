@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Jimmy Snuka Indicted for 1983 Death, Never Stood Trial</title>
+      <description>Wrestler Jimmy Snuka was indicted in 2015 over the May 1983 death of Nancy Argentino. He pleaded not guilty, was found unfit for trial in 2016, and the charges were dismissed in January 2017. Photos are context only.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/jimmy-snuka-20261213.mp3" type="audio/mpeg" length="782976"/>
+      <guid isPermaLink="false">sportscrime-jimmy-snuka-20261213</guid>
+      <pubDate>Sun, 13 Dec 2026 15:53:19 GMT</pubDate>
+      <itunes:duration>49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Penn State's Victories Were Revoked</title>
       <description>The NCAA imposed sanctions on Penn State football as a result of the Jerry Sandusky scandal, including a $60 million fine, a postseason ban and revoked victories from 1998 to 2011.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/penn-state-child-sex-abuse-scandal-20261213.mp3" type="audio/mpeg" length="817536"/>
