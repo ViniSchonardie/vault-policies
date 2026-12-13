@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Griselda Blanco: How Two Prison Sentences Overlapped</title>
+      <description>Griselda Blanco’s federal cocaine conviction and Florida murder plea were separate cases. The Florida sentence ran concurrently.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/griselda-blanco-20261213.mp3" type="audio/mpeg" length="739968"/>
+      <guid isPermaLink="false">drugempire-griselda-blanco-20261213</guid>
+      <pubDate>Sun, 13 Dec 2026 01:37:29 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Albert Anastasia: The $50,000 Mafia Membership Genovese Used</title>
       <description>According to the source, Vito Genovese cited Albert Anastasia's $50,000 membership sales and his reputation as an unstable killer to win allies. Anastasia pleaded guilty to tax evasion in 1955 and was murdered in 1957.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/albert-anastasia-20261212.mp3" type="audio/mpeg" length="739584"/>
