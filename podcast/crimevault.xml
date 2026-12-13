@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Salvatore Riina Was Sentenced to Life While Still a Fugitive</title>
+      <description>Salvatore Riina was sentenced to life in absentia while a fugitive, captured in 1993 after 23 years, and held under Article 41-bis until his death in 2017. Based on one reference source.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/salvatore-riina-20261213.mp3" type="audio/mpeg" length="750336"/>
+      <guid isPermaLink="false">crime-salvatore-riina-20261213</guid>
+      <pubDate>Sun, 13 Dec 2026 13:14:48 GMT</pubDate>
+      <itunes:duration>47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Stephen Flemmi: FBI Informant Whose Crimes Embarrassed the Bureau</title>
       <description>Stephen Flemmi became a top echelon FBI informant in 1975, but his own criminal activities proved a public relations nightmare for the bureau. He later pleaded guilty under RICO in return for a life sentence.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/stephen-flemmi-20261213.mp3" type="audio/mpeg" length="716928"/>
