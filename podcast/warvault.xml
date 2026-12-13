@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Nuremberg Trials: Show Trial vs Summary Executions Debate</title>
+      <description>The Allies disagreed on how to punish Nazi leaders: the Soviets proposed a show trial and the British summary executions. In mid-1945 four powers agreed to a joint tribunal at Nuremberg. It tried 22 leaders and six organizations between 1945 and 1946.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/nuremberg-trials-20261213.mp3" type="audio/mpeg" length="856704"/>
+      <guid isPermaLink="false">warvault-nuremberg-trials-20261213</guid>
+      <pubDate>Sun, 13 Dec 2026 01:53:31 GMT</pubDate>
+      <itunes:duration>54</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Iraq War: The Two False Claims Behind the 2003 Invasion</title>
       <description>The Iraq War's primary rationale centered on two false claims: weapons of mass destruction and Saddam Hussein supporting al-Qaeda. This Short follows the documented aftermath: the toppled government, the power vacuum, the sectarian civil war, the 2007 surge and the 2011 withdrawal. Images are archival and labeled with their own dates.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/iraq-war-20261212.mp3" type="audio/mpeg" length="781824"/>
