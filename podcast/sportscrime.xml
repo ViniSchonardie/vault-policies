@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Penn State's Victories Were Revoked</title>
+      <description>The NCAA imposed sanctions on Penn State football as a result of the Jerry Sandusky scandal, including a $60 million fine, a postseason ban and revoked victories from 1998 to 2011.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/penn-state-child-sex-abuse-scandal-20261213.mp3" type="audio/mpeg" length="817536"/>
+      <guid isPermaLink="false">sportscrime-penn-state-child-sex-abuse-scandal-20261213</guid>
+      <pubDate>Sun, 13 Dec 2026 01:55:43 GMT</pubDate>
+      <itunes:duration>51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Trash Can Signals That Rocked Baseball</title>
       <description>How Houston used a camera feed and banging sounds to relay pitch types, what MLB's 2020 investigation confirmed, and the sanctions it issued.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/houston-astros-sign-stealing-scandal-20261212.mp3" type="audio/mpeg" length="704640"/>
