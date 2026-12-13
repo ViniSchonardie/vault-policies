@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>The Giant Claws Once Mistaken for a Turtle</title>
+      <description>Claw bones from the Gobi led to a turtle-like reading in 1954. Relatives later changed the picture. Sizes and claw use remain debated. Images show relatives and restorations, not Therizinosaurus fossils.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/therizinosaurus-20261213.mp3" type="audio/mpeg" length="736512"/>
+      <guid isPermaLink="false">prehistoric-therizinosaurus-20261213</guid>
+      <pubDate>Sun, 13 Dec 2026 17:19:53 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Gigantopithecus: Known From Teeth Found in a Hong Kong Drugstore</title>
       <description>Gigantopithecus was first identified from two molars in a Hong Kong drugstore. Few remains survive, so its size is highly speculative.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/gigantopithecus-20261213.mp3" type="audio/mpeg" length="713472"/>
