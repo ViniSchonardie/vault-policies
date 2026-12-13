@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>The Colossal Squid's Hidden Tentacles</title>
+      <description>The colossal squid hides its tentacles in life, has hooks and the largest documented eyes, and is known partly from beaks found in sperm whale stomachs. Observation and interpretation are separated.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/colossal-squid-20261213.mp3" type="audio/mpeg" length="655488"/>
+      <guid isPermaLink="false">nature-colossal-squid-20261213</guid>
+      <pubDate>Sun, 13 Dec 2026 17:18:23 GMT</pubDate>
+      <itunes:duration>41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Blue-Ringed Octopus Flashes 50–60 Rings in Under a Third of a Second</title>
       <description>When provoked, a blue-ringed octopus turns bright yellow and flashes each of its 50–60 blue rings within a third of a second as a warning display. Sources: reference-1 excerpts only.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/blue-ringed-octopus-20261213.mp3" type="audio/mpeg" length="652032"/>
