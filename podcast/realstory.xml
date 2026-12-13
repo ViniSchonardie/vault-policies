@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Standard Oil Was Broken Into 34 Pieces. Then Came the First Billionaire.</title>
+      <description>In 1911 the Supreme Court ordered Standard Oil dismantled. In 1916 its founder became the first US billionaire. The sources do not say one caused the other.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/john-d-rockefeller-20261213.mp3" type="audio/mpeg" length="806784"/>
+      <guid isPermaLink="false">realstory-john-d-rockefeller-20261213</guid>
+      <pubDate>Sun, 13 Dec 2026 01:50:36 GMT</pubDate>
+      <itunes:duration>50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Who Saved Anne Frank's Notebooks?</title>
       <description>In July 1945, Miep Gies gave Otto Frank the notebooks she and Bep Voskuijl had kept safe. A short look at how Anne Frank's private writing survived and came to be published.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/anne-frank-20261212.mp3" type="audio/mpeg" length="573696"/>
