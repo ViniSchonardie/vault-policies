@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Stephen Flemmi: FBI Informant Whose Crimes Embarrassed the Bureau</title>
+      <description>Stephen Flemmi became a top echelon FBI informant in 1975, but his own criminal activities proved a public relations nightmare for the bureau. He later pleaded guilty under RICO in return for a life sentence.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/stephen-flemmi-20261213.mp3" type="audio/mpeg" length="716928"/>
+      <guid isPermaLink="false">crime-stephen-flemmi-20261213</guid>
+      <pubDate>Sun, 13 Dec 2026 01:15:23 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Tamara Samsonova's Diary Entry: A Claim, Not a Verdict</title>
       <description>Police found a diary linked to Tamara Samsonova, arrested in July 2015. One entry claims she killed her tenant. This Short covers what the diary says, the 14 murders under investigation, and her psychiatric status as of the cited source.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/tamara-samsonova-20261212.mp3" type="audio/mpeg" length="632448"/>
