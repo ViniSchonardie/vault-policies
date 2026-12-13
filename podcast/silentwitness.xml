@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Germaine Berton: The Acquittal Her Lawyer Cited</title>
+      <description>Henry Torrès asked the jury at Berton’s 1923 trial to treat her as a previous jury had treated Raoul Villain. Berton was acquitted.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/germaine-berton-20261213.mp3" type="audio/mpeg" length="738816"/>
+      <guid isPermaLink="false">trials-germaine-berton-20261213</guid>
+      <pubDate>Sun, 13 Dec 2026 01:47:43 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Joan of Arc: How Her Mother Helped Overturn the Verdict</title>
       <description>Joan’s family sought a formal review. Isabelle Romée spoke when the retrial opened, and the court invalidated the original conviction in 1456.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/rehabilitation-trial-of-joan-of-arc-20261212.mp3" type="audio/mpeg" length="724224"/>
