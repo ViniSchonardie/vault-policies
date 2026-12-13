@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Saltwater crocodile swam 590 km along the coast in 25 days</title>
+      <description>Satellite tags on Australian saltwater crocodiles recorded long coastal swims. The source also describes current-riding as a behaviour that conserves energy and notes that tagged crocodiles paused in sheltered bays until the current changed direction.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/saltwater-crocodile-20261213.mp3" type="audio/mpeg" length="659712"/>
+      <guid isPermaLink="false">nature-saltwater-crocodile-20261213</guid>
+      <pubDate>Sun, 13 Dec 2026 01:24:27 GMT</pubDate>
+      <itunes:duration>41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Leopard Seal: The Locking Molars That Sieve Krill</title>
       <description>A look at the leopard seal, an Antarctic apex predator whose sharp carnivore teeth sit alongside molars that lock together to sieve krill, plus its lung-collapsing dives. Source: reference article on the species.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/leopard-seal-20261212.mp3" type="audio/mpeg" length="547968"/>
