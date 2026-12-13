@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Radar Screen With No Altitude: Charkhi Dadri, 1996</title>
+      <description>On 12 November 1996, Saudia Flight 763 and Kazakhstan Airlines Flight 1907 collided over Charkhi Dadri, killing all 349 aboard. The report found the Kazakh crew failed to maintain altitude, and noted the airport radar did not show altitude. Images marked as illustrations are not photographs of the event.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/charkhi-dadri-mid-air-collision-20261213.mp3" type="audio/mpeg" length="813696"/>
+      <guid isPermaLink="false">aviation-charkhi-dadri-mid-air-collision-20261213</guid>
+      <pubDate>Sun, 13 Dec 2026 01:35:11 GMT</pubDate>
+      <itunes:duration>51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Northwest Flight 255: The Silent Takeoff Warning Investigators Found</title>
       <description>The NTSB found Northwest Flight 255's takeoff warning never sounded. This short covers the probable cause, the contributing power loss, and what investigators learned about pilot reactions to the alert.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/northwest-airlines-flight-255-20261212.mp3" type="audio/mpeg" length="718848"/>
