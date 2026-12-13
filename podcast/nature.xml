@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Blue-Ringed Octopus Flashes 50–60 Rings in Under a Third of a Second</title>
+      <description>When provoked, a blue-ringed octopus turns bright yellow and flashes each of its 50–60 blue rings within a third of a second as a warning display. Sources: reference-1 excerpts only.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/blue-ringed-octopus-20261213.mp3" type="audio/mpeg" length="652032"/>
+      <guid isPermaLink="false">nature-blue-ringed-octopus-20261213</guid>
+      <pubDate>Sun, 13 Dec 2026 12:25:43 GMT</pubDate>
+      <itunes:duration>41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Saltwater crocodile swam 590 km along the coast in 25 days</title>
       <description>Satellite tags on Australian saltwater crocodiles recorded long coastal swims. The source also describes current-riding as a behaviour that conserves energy and notes that tagged crocodiles paused in sheltered bays until the current changed direction.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/saltwater-crocodile-20261213.mp3" type="audio/mpeg" length="659712"/>
