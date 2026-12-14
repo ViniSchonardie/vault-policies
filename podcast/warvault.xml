@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Battle of the Bulge: St. Vith Delayed Germany's Timetable</title>
+      <description>German planners wanted St. Vith by 6 p.m. on 17 December 1944. The sources show a delay, then an evacuation order.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/battle-of-the-bulge-20261214.mp3" type="audio/mpeg" length="660096"/>
+      <guid isPermaLink="false">warvault-battle-of-the-bulge-20261214</guid>
+      <pubDate>Mon, 14 Dec 2026 17:51:46 GMT</pubDate>
+      <itunes:duration>41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Battle of Midway: Yamamoto's Scattered Fleet Met a U.S. Ambush</title>
       <description>At Midway on 4–7 June 1942, Japan's plan depended on precise timing but spread its forces widely. U.S. code breakers had determined the date and location, and all four Japanese fleet carriers present were sunk. This Short states what the sources say and does not explain how the code breaking worked.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/battle-of-midway-20261214.mp3" type="audio/mpeg" length="715008"/>
