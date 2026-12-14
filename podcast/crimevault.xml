@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Fritz Haarmann: The Letter That Led to a Second Grans Trial</title>
+      <description>A letter dated 5 February 1925, written by Fritz Haarmann to the father of Hans Grans, claimed Grans did not know about the killings. Per the cited source it led to a second trial for Grans. The Short covers what the letter is, what it does not establish, and Haarmann's official fate.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/fritz-haarmann-20261214.mp3" type="audio/mpeg" length="686208"/>
+      <guid isPermaLink="false">crime-fritz-haarmann-20261214</guid>
+      <pubDate>Mon, 14 Dec 2026 13:18:44 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Carl Panzram: 21 Confessed Murders, Only 5 Corroborated</title>
       <description>Carl Panzram confessed to twenty-one murders, but only five could be corroborated. This Short separates what he confessed, what is suspected and what is documented, ending with his 1930 execution at Leavenworth.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/carl-panzram-20261214.mp3" type="audio/mpeg" length="754944"/>
