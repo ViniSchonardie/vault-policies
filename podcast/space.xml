@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Falcon Heavy's First Launch Carried Starman in a Tesla Roadster</title>
+      <description>Falcon Heavy's first launch on February 6, 2018 carried a Tesla Roadster and a mannequin named Starman as a dummy payload. The source gives no reason for the choice, and later launches included all three boosters returning and the STP-2 mission.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/falcon-heavy-20261214.mp3" type="audio/mpeg" length="768768"/>
+      <guid isPermaLink="false">space-falcon-heavy-20261214</guid>
+      <pubDate>Mon, 14 Dec 2026 01:35:50 GMT</pubDate>
+      <itunes:duration>48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Fred Haise Was Set to Boost Skylab, but the Mission Was Canceled</title>
       <description>Fred Haise was assigned to command STS-2A, a planned Space Shuttle mission to boost Skylab. Shuttle delays and faster orbital decay ended it. Which hurt that plan more?</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/fred-haise-20261213.mp3" type="audio/mpeg" length="647040"/>
