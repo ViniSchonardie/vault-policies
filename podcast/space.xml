@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Parker Solar Probe Survived Its 6.16 Million Km Pass by the Sun</title>
+      <description>On December 24, 2024, NASA's Parker Solar Probe made its closest approach to the Sun, 6.16 million km from the surface. It was out of contact at the time, and a beacon signal on December 26 showed it had survived the corona.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/parker-solar-probe-20261214.mp3" type="audio/mpeg" length="840576"/>
+      <guid isPermaLink="false">space-parker-solar-probe-20261214</guid>
+      <pubDate>Mon, 14 Dec 2026 17:27:35 GMT</pubDate>
+      <itunes:duration>53</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Christa McAuliffe: Picked From 11,000 for NASA's Teacher in Space</title>
       <description>How Concord High School teacher Christa McAuliffe was selected for NASA's Teacher in Space Project, what she planned for STS-51-L, and how she is remembered.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/christa-mcauliffe-20261214.mp3" type="audio/mpeg" length="741504"/>
