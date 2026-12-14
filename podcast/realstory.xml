@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Paul the Apostle: Only 7 of His 14 Letters Are Undisputed</title>
+      <description>Fourteen New Testament books have traditionally been attributed to Paul, but scholars regard only seven as undisputed. A look at what the sources say about him and which letters are contested. Paintings shown are later artistic depictions.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/paul-the-apostle-20261214.mp3" type="audio/mpeg" length="687744"/>
+      <guid isPermaLink="false">realstory-paul-the-apostle-20261214</guid>
+      <pubDate>Mon, 14 Dec 2026 14:57:42 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Mark Twain's White Suit: What the Sources Say About When</title>
       <description>What one reference source says about when Mark Twain wore white suits, including an 1882 dated photograph and a later encyclopedia note. Images are portraits for context and are not offered as proof of the suit.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/mark-twain-20261214.mp3" type="audio/mpeg" length="742656"/>
