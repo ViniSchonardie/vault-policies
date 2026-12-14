@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Assigned Runway 22, Used Runway 26</title>
+      <description>Comair Flight 5191 was assigned Runway 22 at Blue Grass Airport but took off from the too-short Runway 26 on August 27, 2006. This covers the NTSB probable cause, the contributing factors it listed, other findings and the FAA response. It is based on a single reference text.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/comair-flight-5191-20261214.mp3" type="audio/mpeg" length="678528"/>
+      <guid isPermaLink="false">aviation-comair-flight-5191-20261214</guid>
+      <pubDate>Mon, 14 Dec 2026 14:36:01 GMT</pubDate>
+      <itunes:duration>42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Air Transat 236: The Jet That Flew Again</title>
       <description>Air Transat’s powerless emergency landing in 2001 and a Toronto landing in 2016 were both made by the same aircraft, C-GITS.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/air-transat-flight-236-20261214.mp3" type="audio/mpeg" length="746112"/>
