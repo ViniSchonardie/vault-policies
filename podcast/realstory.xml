@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Martin Luther's Works Were One Fifth of German Printing</title>
+      <description>Between 1500 and 1530, Luther's works made up one fifth of all materials printed in Germany. He wrote in German, was excommunicated in 1521, and published a German Bible in 1534. Based on a biographical reference article.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/martin-luther-20261214.mp3" type="audio/mpeg" length="731904"/>
+      <guid isPermaLink="false">realstory-martin-luther-20261214</guid>
+      <pubDate>Mon, 14 Dec 2026 18:49:11 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Paul the Apostle: Only 7 of His 14 Letters Are Undisputed</title>
       <description>Fourteen New Testament books have traditionally been attributed to Paul, but scholars regard only seven as undisputed. A look at what the sources say about him and which letters are contested. Paintings shown are later artistic depictions.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/paul-the-apostle-20261214.mp3" type="audio/mpeg" length="687744"/>
