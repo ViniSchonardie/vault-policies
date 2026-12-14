@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Daniel Conahan: The Disputed Witness Before His 2026 Execution</title>
+      <description>Daniel Conahan, dubbed the Hog Trail Killer, was linked by witnesses in 1996. This Short covers the escaped witness, the disputed star witness Stanley Burden, the one murder conviction and his September 10, 2026 execution. Allegations are attributed as allegations.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/daniel-conahan-20261214.mp3" type="audio/mpeg" length="808704"/>
+      <guid isPermaLink="false">crime-daniel-conahan-20261214</guid>
+      <pubDate>Mon, 14 Dec 2026 18:09:22 GMT</pubDate>
+      <itunes:duration>51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Fritz Haarmann: The Letter That Led to a Second Grans Trial</title>
       <description>A letter dated 5 February 1925, written by Fritz Haarmann to the father of Hans Grans, claimed Grans did not know about the killings. Per the cited source it led to a second trial for Grans. The Short covers what the letter is, what it does not establish, and Haarmann's official fate.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/fritz-haarmann-20261214.mp3" type="audio/mpeg" length="686208"/>
