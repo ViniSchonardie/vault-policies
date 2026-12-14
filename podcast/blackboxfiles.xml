@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Air Transat 236: The Jet That Flew Again</title>
+      <description>Air Transat’s powerless emergency landing in 2001 and a Toronto landing in 2016 were both made by the same aircraft, C-GITS.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/air-transat-flight-236-20261214.mp3" type="audio/mpeg" length="746112"/>
+      <guid isPermaLink="false">aviation-air-transat-flight-236-20261214</guid>
+      <pubDate>Mon, 14 Dec 2026 01:38:07 GMT</pubDate>
+      <itunes:duration>47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Ramstein 1988: The Pierced Heart</title>
       <description>On 28 August 1988, Italian display jets collided at Ramstein Air Base. The source also records serious shortcomings in the emergency response.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/ramstein-air-show-disaster-20261213.mp3" type="audio/mpeg" length="726912"/>
