@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Cameron Todd Willingham: Arson Evidence vs. 2009 Expert</title>
+      <description>Cameron Todd Willingham was convicted of murder over a 1991 Corsicana, Texas fire and executed in 2004. Investigators read char patterns as arson; a 2009 expert hired by the Texas Forensic Science Commission found those claims doubtful. The Corsicana Fire Department disputes that report. Images are prison-unit photos, not the scene.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/cameron-todd-willingham-20261214.mp3" type="audio/mpeg" length="852480"/>
+      <guid isPermaLink="false">trials-cameron-todd-willingham-20261214</guid>
+      <pubDate>Mon, 14 Dec 2026 01:50:14 GMT</pubDate>
+      <itunes:duration>53</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Dreyfus Affair: The Letter Picquart Thought Matched</title>
       <description>Georges Picquart compared Esterhazy’s handwriting to the bordereau attributed to Alfred Dreyfus. His superiors initially kept the cases separate.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/georges-picquarts-investigations-of-the-dreyfus-affair-20261213.mp3" type="audio/mpeg" length="663936"/>
