@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Black Mamba: Why the Black Is Inside Its Mouth</title>
+      <description>The black mamba's body is grey to dark brown. The black is the inside of its mouth, shown in a threat display. Based on a species reference article.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/black-mamba-20261214.mp3" type="audio/mpeg" length="625152"/>
+      <guid isPermaLink="false">nature-black-mamba-20261214</guid>
+      <pubDate>Mon, 14 Dec 2026 01:27:09 GMT</pubDate>
+      <itunes:duration>39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Colossal Squid's Hidden Tentacles</title>
       <description>The colossal squid hides its tentacles in life, has hooks and the largest documented eyes, and is known partly from beaks found in sperm whale stomachs. Observation and interpretation are separated.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/colossal-squid-20261213.mp3" type="audio/mpeg" length="655488"/>
