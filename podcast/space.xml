@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Christa McAuliffe: Picked From 11,000 for NASA's Teacher in Space</title>
+      <description>How Concord High School teacher Christa McAuliffe was selected for NASA's Teacher in Space Project, what she planned for STS-51-L, and how she is remembered.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/christa-mcauliffe-20261214.mp3" type="audio/mpeg" length="741504"/>
+      <guid isPermaLink="false">space-christa-mcauliffe-20261214</guid>
+      <pubDate>Mon, 14 Dec 2026 13:33:35 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Falcon Heavy's First Launch Carried Starman in a Tesla Roadster</title>
       <description>Falcon Heavy's first launch on February 6, 2018 carried a Tesla Roadster and a mannequin named Starman as a dummy payload. The source gives no reason for the choice, and later launches included all three boosters returning and the STP-2 mission.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/falcon-heavy-20261214.mp3" type="audio/mpeg" length="768768"/>
