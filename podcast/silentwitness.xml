@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Sicilian Expedition: Segesta's Gold Show, Athens' 200 Lost Ships</title>
+      <description>Segesta showed Athenian ambassadors its gold objects to look richer than it was. The Sicilian Expedition (415-413 BC) ended with two hundred ships lost and nearly the whole force killed, captured or enslaved. Based on a reference article summary.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/sicilian-expedition-20261214.mp3" type="audio/mpeg" length="858624"/>
+      <guid isPermaLink="false">trials-sicilian-expedition-20261214</guid>
+      <pubDate>Mon, 14 Dec 2026 20:42:11 GMT</pubDate>
+      <itunes:duration>54</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Ben Ferencz Found Berlin Reports, Then Took the Einsatzgruppen Case</title>
       <description>Ben Ferencz found day-by-day Einsatzgruppen reports in Berlin in spring 1946, pushed for a trial, and became its chief prosecutor. Based on a reference article; the 1947 date comes from the image caption and is not in the cited excerpts.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/ben-ferencz-20261214.mp3" type="audio/mpeg" length="757632"/>
