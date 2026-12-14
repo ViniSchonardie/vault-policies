@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Mantis shrimp can recognise neighbours by individual smell</title>
+      <description>Mantis shrimp are mostly solitary burrow dwellers, yet they can learn, remember and recognise neighbours by visual signs and even individual smell. They also use fluorescent patterns for signalling.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/mantis-shrimp-20261214.mp3" type="audio/mpeg" length="665088"/>
+      <guid isPermaLink="false">nature-mantis-shrimp-20261214</guid>
+      <pubDate>Mon, 14 Dec 2026 12:28:13 GMT</pubDate>
+      <itunes:duration>42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Black Mamba: Why the Black Is Inside Its Mouth</title>
       <description>The black mamba's body is grey to dark brown. The black is the inside of its mouth, shown in a threat display. Based on a species reference article.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/black-mamba-20261214.mp3" type="audio/mpeg" length="625152"/>
