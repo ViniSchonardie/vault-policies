@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Sammy Gravano's Wiretap Turn: Gotti Got Life, He Got Under a Year</title>
+      <description>In 1991 Sammy Gravano agreed to testify against John Gotti after hearing untrue remarks about himself on a wiretap. Gotti and Frank LoCascio received life without parole in 1992, while Gravano's sentence amounted to under a year. Source: reference excerpts only.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/sammy-gravano-20261214.mp3" type="audio/mpeg" length="809088"/>
+      <guid isPermaLink="false">drugempire-sammy-gravano-20261214</guid>
+      <pubDate>Mon, 14 Dec 2026 01:39:19 GMT</pubDate>
+      <itunes:duration>51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Frank Costello: Why TV Cameras Focused on His Hands</title>
       <description>When Frank Costello objected to showing his face at the Kefauver hearings, cameras showed his hands while he answered questions instead.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/frank-costello-20261213.mp3" type="audio/mpeg" length="730368"/>
