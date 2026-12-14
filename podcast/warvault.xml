@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Battle of Midway: Yamamoto's Scattered Fleet Met a U.S. Ambush</title>
+      <description>At Midway on 4–7 June 1942, Japan's plan depended on precise timing but spread its forces widely. U.S. code breakers had determined the date and location, and all four Japanese fleet carriers present were sunk. This Short states what the sources say and does not explain how the code breaking worked.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/battle-of-midway-20261214.mp3" type="audio/mpeg" length="715008"/>
+      <guid isPermaLink="false">warvault-battle-of-midway-20261214</guid>
+      <pubDate>Mon, 14 Dec 2026 13:51:30 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Robert E. Lee Persuaded Davis to Invade the North in 1863</title>
       <description>After Chancellorsville in 1863, Lee persuaded Jefferson Davis to overrule top advisers and authorize another invasion of the North. The cited source calls the decision a significant strategic blunder. Photos shown are later portraits, dated in the hints.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/robert-e-lee-20261214.mp3" type="audio/mpeg" length="782976"/>
