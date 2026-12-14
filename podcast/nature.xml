@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Gila Monster: 90% Underground, Moving Shelters Every 4–5 Days</title>
+      <description>A look at documented Gila monster behavior: life in burrows, frequent shelter changes, few active days, and how they manage body temperature.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/gila-monster-20261214.mp3" type="audio/mpeg" length="716928"/>
+      <guid isPermaLink="false">nature-gila-monster-20261214</guid>
+      <pubDate>Mon, 14 Dec 2026 17:19:41 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Mantis shrimp can recognise neighbours by individual smell</title>
       <description>Mantis shrimp are mostly solitary burrow dwellers, yet they can learn, remember and recognise neighbours by visual signs and even individual smell. They also use fluorescent patterns for signalling.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/mantis-shrimp-20261214.mp3" type="audio/mpeg" length="665088"/>
