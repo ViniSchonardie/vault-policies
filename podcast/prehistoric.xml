@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Pachycephalosaurus: 22 cm Skull Roof, Disputed Head-Butting</title>
+      <description>Pachycephalosaurus is known mostly from skull material with an extremely thick dome. This Short separates real specimens from hypothetical illustrations and keeps the disputed head-butting idea and the Stygimoloch synonymy debate visible.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/pachycephalosaurus-20261214.mp3" type="audio/mpeg" length="727296"/>
+      <guid isPermaLink="false">prehistoric-pachycephalosaurus-20261214</guid>
+      <pubDate>Mon, 14 Dec 2026 12:30:52 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Dunkleosteus and the Fish Bone Leftovers</title>
       <description>Dunkleosteus fossils are often found with boluses of fish bones. The record suggests it may have regurgitated bones, and some claims about its feeding are still questioned.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/dunkleosteus-20261214.mp3" type="audio/mpeg" length="628224"/>
