@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Dunkleosteus and the Fish Bone Leftovers</title>
+      <description>Dunkleosteus fossils are often found with boluses of fish bones. The record suggests it may have regurgitated bones, and some claims about its feeding are still questioned.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/dunkleosteus-20261214.mp3" type="audio/mpeg" length="628224"/>
+      <guid isPermaLink="false">prehistoric-dunkleosteus-20261214</guid>
+      <pubDate>Mon, 14 Dec 2026 01:29:50 GMT</pubDate>
+      <itunes:duration>39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Giant Claws Once Mistaken for a Turtle</title>
       <description>Claw bones from the Gobi led to a turtle-like reading in 1954. Relatives later changed the picture. Sizes and claw use remain debated. Images show relatives and restorations, not Therizinosaurus fossils.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/therizinosaurus-20261213.mp3" type="audio/mpeg" length="736512"/>
