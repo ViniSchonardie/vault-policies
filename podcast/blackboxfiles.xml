@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Flight 932: The NTSB's Unanswered Descent</title>
+      <description>The NTSB found Flight 932 descended below Minimum Descent Altitude but could not determine the reason. It listed two likely explanations and made three recommendations. The DC-9 image is a different Southern Airways aircraft photographed in 1972.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/southern-airways-flight-932-20261214.mp3" type="audio/mpeg" length="813696"/>
+      <guid isPermaLink="false">aviation-southern-airways-flight-932-20261214</guid>
+      <pubDate>Mon, 14 Dec 2026 18:37:17 GMT</pubDate>
+      <itunes:duration>51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Assigned Runway 22, Used Runway 26</title>
       <description>Comair Flight 5191 was assigned Runway 22 at Blue Grass Airport but took off from the too-short Runway 26 on August 27, 2006. This covers the NTSB probable cause, the contributing factors it listed, other findings and the FAA response. It is based on a single reference text.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/comair-flight-5191-20261214.mp3" type="audio/mpeg" length="678528"/>
