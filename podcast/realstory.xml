@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Dante Alighieri Chose Tuscan Over Latin for the Divine Comedy</title>
+      <description>Dante wrote in his native Tuscan dialect when Latin dominated scholarship, and defended the vernacular in De vulgari eloquentia. Evidence from a reference summary of his life and works.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/dante-alighieri-20261215.mp3" type="audio/mpeg" length="652800"/>
+      <guid isPermaLink="false">realstory-dante-alighieri-20261215</guid>
+      <pubDate>Tue, 15 Dec 2026 14:47:48 GMT</pubDate>
+      <itunes:duration>41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Ada Lovelace Imagined a Machine That Could Compose Music</title>
       <description>In Note A of her 1843 translation, Ada Lovelace imagined the Analytical Engine manipulating musical relations if they could be encoded.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/ada-lovelace-20261215.mp3" type="audio/mpeg" length="713088"/>
