@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Why NASA Sent Cassini Into Saturn on Purpose</title>
+      <description>NASA ended Cassini’s mission in Saturn to protect moons such as Enceladus from possible contamination.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/cassinihuygens-20261215.mp3" type="audio/mpeg" length="702336"/>
+      <guid isPermaLink="false">space-cassinihuygens-20261215</guid>
+      <pubDate>Tue, 15 Dec 2026 01:32:29 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Parker Solar Probe Survived Its 6.16 Million Km Pass by the Sun</title>
       <description>On December 24, 2024, NASA's Parker Solar Probe made its closest approach to the Sun, 6.16 million km from the surface. It was out of contact at the time, and a beacon signal on December 26 showed it had survived the corona.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/parker-solar-probe-20261214.mp3" type="audio/mpeg" length="840576"/>
