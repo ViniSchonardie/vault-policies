@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Thermopylae: Leonidas Dismissed Most Greeks and Stayed</title>
+      <description>At Thermopylae in 480 BC, the Greeks held the road for two full days until Ephialtes revealed a path behind their lines. Leonidas dismissed most of the army and stayed with a rear-guard, which was annihilated. Based only on the cited excerpts.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/battle-of-thermopylae-20261215.mp3" type="audio/mpeg" length="688128"/>
+      <guid isPermaLink="false">warvault-battle-of-thermopylae-20261215</guid>
+      <pubDate>Tue, 15 Dec 2026 17:51:29 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Banisadr's Tank Gamble in the Iran–Iraq War</title>
       <description>In January 1981, Iranian president Abulhassan Banisadr ordered an armoured offensive hoping a victory would shore up his political position. The Iranian armour was nearly wiped out, and the failure hastened his fall.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/iraniraq-war-20261215.mp3" type="audio/mpeg" length="706944"/>
