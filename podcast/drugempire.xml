@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Joseph Massino: Why Two Life Sentences Became Time Served</title>
+      <description>Bonanno boss Joseph Massino was sentenced to two consecutive life terms. Cooperation and deteriorating health were then cited when prosecutors requested a reduction.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/joseph-massino-20261215.mp3" type="audio/mpeg" length="675456"/>
+      <guid isPermaLink="false">drugempire-joseph-massino-20261215</guid>
+      <pubDate>Tue, 15 Dec 2026 19:38:43 GMT</pubDate>
+      <itunes:duration>42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Kiki Camarena: The Case That Still Strains Two Countries</title>
       <description>DEA agent Enrique "Kiki" Camarena was kidnapped in February 1985 and killed. This covers the cited trials, a convicted trafficker's release and recapture, and an allegation the CIA denies.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/kiki-camarena-20261215.mp3" type="audio/mpeg" length="620928"/>
