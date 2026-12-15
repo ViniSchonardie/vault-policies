@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Carnotaurus: The Horned Dinosaur Known From One Skeleton</title>
+      <description>Carnotaurus is known from a single skeleton found in 1984 in Argentina, preserved with skin impressions. This Short separates the fossil from museum casts and keeps size and weight estimates and fighting ideas labeled as estimates and inference.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/carnotaurus-20261215.mp3" type="audio/mpeg" length="686976"/>
+      <guid isPermaLink="false">prehistoric-carnotaurus-20261215</guid>
+      <pubDate>Tue, 15 Dec 2026 12:31:53 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Late Pleistocene Extinctions: 65% of Megafauna Species Vanished</title>
       <description>An overview of the Late Pleistocene megafauna extinctions, with regional estimates and the ongoing debate over human versus climate causes. All images are reconstructions or models, not fossils.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/late-pleistocene-extinctions-20261215.mp3" type="audio/mpeg" length="688512"/>
