@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Late Pleistocene Extinctions: 65% of Megafauna Species Vanished</title>
+      <description>An overview of the Late Pleistocene megafauna extinctions, with regional estimates and the ongoing debate over human versus climate causes. All images are reconstructions or models, not fossils.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/late-pleistocene-extinctions-20261215.mp3" type="audio/mpeg" length="688512"/>
+      <guid isPermaLink="false">prehistoric-late-pleistocene-extinctions-20261215</guid>
+      <pubDate>Tue, 15 Dec 2026 01:26:02 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Dimetrodon Wasn't a Dinosaur: 40 Million Years Apart</title>
       <description>Dimetrodon went extinct about 40 million years before dinosaurs appeared; a single skull opening behind each eye marks it as a synapsid, closer to mammals than reptiles.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/dimetrodon-20261214.mp3" type="audio/mpeg" length="652800"/>
