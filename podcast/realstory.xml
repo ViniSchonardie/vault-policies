@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>JFK assassination: Warren Commission vs 1979 House committee</title>
+      <description>Official investigations of the 1963 Dallas assassination of John F. Kennedy: the Warren Commission found no conspiracy evidence, while the 1979 House committee concluded a likely conspiracy.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/assassination-of-john-f-kennedy-20261215.mp3" type="audio/mpeg" length="764928"/>
+      <guid isPermaLink="false">realstory-assassination-of-john-f-kennedy-20261215</guid>
+      <pubDate>Tue, 15 Dec 2026 18:49:57 GMT</pubDate>
+      <itunes:duration>48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Dante Alighieri Chose Tuscan Over Latin for the Divine Comedy</title>
       <description>Dante wrote in his native Tuscan dialect when Latin dominated scholarship, and defended the vernacular in De vulgari eloquentia. Evidence from a reference summary of his life and works.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/dante-alighieri-20261215.mp3" type="audio/mpeg" length="652800"/>
