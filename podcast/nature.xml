@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>The Fierce Snake That Isn't Fierce</title>
+      <description>The inland taipan's venom ranks as the most toxic in lab tests on mice, yet 'fierce' refers to venom strength, not temperament. It also changes colour with the seasons, which is thought to aid thermoregulation.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/inland-taipan-20261215.mp3" type="audio/mpeg" length="627840"/>
+      <guid isPermaLink="false">nature-inland-taipan-20261215</guid>
+      <pubDate>Tue, 15 Dec 2026 01:23:48 GMT</pubDate>
+      <itunes:duration>39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Gila Monster: 90% Underground, Moving Shelters Every 4–5 Days</title>
       <description>A look at documented Gila monster behavior: life in burrows, frequent shelter changes, few active days, and how they manage body temperature.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/gila-monster-20261214.mp3" type="audio/mpeg" length="716928"/>
