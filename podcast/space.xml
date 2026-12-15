@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Alexei Leonov: First Spacewalker Picked for a Cancelled Moon Landing</title>
+      <description>Alexei Leonov made the first spacewalk in 1965, was selected as the first Soviet person to land on the Moon, and later commanded Soyuz in the 1975 Apollo–Soyuz mission.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/alexei-leonov-20261215.mp3" type="audio/mpeg" length="636288"/>
+      <guid isPermaLink="false">space-alexei-leonov-20261215</guid>
+      <pubDate>Tue, 15 Dec 2026 13:31:59 GMT</pubDate>
+      <itunes:duration>40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Why NASA Sent Cassini Into Saturn on Purpose</title>
       <description>NASA ended Cassini’s mission in Saturn to protect moons such as Enceladus from possible contamination.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/cassinihuygens-20261215.mp3" type="audio/mpeg" length="702336"/>
