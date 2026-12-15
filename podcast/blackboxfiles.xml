@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>1960 U-2 Incident: The NASA Weather Plane Story That Collapsed</title>
+      <description>On 1 May 1960 a CIA U-2 flown by Francis Gary Powers was shot down near Sverdlovsk. The US first described a NASA weather research plane, then admitted the mission's purpose after the Soviets produced the pilot and equipment. The Paris summit was cancelled. Powers was exchanged in 1962.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/1960-u-2-incident-spy-aircraft-20261215.mp3" type="audio/mpeg" length="717696"/>
+      <guid isPermaLink="false">aviation-1960-u-2-incident-spy-aircraft-20261215</guid>
+      <pubDate>Tue, 15 Dec 2026 14:34:14 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Turkish Airlines Flight 981: Cargo Door Failed at 15 psi</title>
       <description>Turkish Airlines Flight 981, a DC-10, crashed in the Ermenonville Forest near Paris on 3 March 1974. Investigators found the cargo door yielded at about 15 psi against a 300 psi design figure, and that the handle could close over misaligned latches.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/turkish-airlines-flight-981-20261215.mp3" type="audio/mpeg" length="748800"/>
