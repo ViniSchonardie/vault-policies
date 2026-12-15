@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Mae Jemison: Inside Endeavour’s Round-the-Clock Lab</title>
+      <description>Mae Jemison flew on Endeavour’s Spacelab-J mission. The crew rotated shifts for a 44-experiment program that included materials science and life science.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/mae-jemison-20261215.mp3" type="audio/mpeg" length="680064"/>
+      <guid isPermaLink="false">space-mae-jemison-20261215</guid>
+      <pubDate>Tue, 15 Dec 2026 17:27:08 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Alexei Leonov: First Spacewalker Picked for a Cancelled Moon Landing</title>
       <description>Alexei Leonov made the first spacewalk in 1965, was selected as the first Soviet person to land on the Moon, and later commanded Soyuz in the 1975 Apollo–Soyuz mission.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/alexei-leonov-20261215.mp3" type="audio/mpeg" length="636288"/>
