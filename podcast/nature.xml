@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Harpy Eagle: The Crest It Raises When Threatened</title>
+      <description>The harpy eagle can fan the feathers on its head when it feels threatened. Its forest habitat is under pressure from deforestation.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/harpy-eagle-20261215.mp3" type="audio/mpeg" length="556416"/>
+      <guid isPermaLink="false">nature-harpy-eagle-20261215</guid>
+      <pubDate>Tue, 15 Dec 2026 17:19:19 GMT</pubDate>
+      <itunes:duration>35</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Poison Dart Frogs Wrestle Rivals Over Calling Sites</title>
       <description>Male poison dart frogs call from perches and wrestle intruders to defend calling sites. Source: reference text on poison dart frogs.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/poison-dart-frog-20261215.mp3" type="audio/mpeg" length="574464"/>
