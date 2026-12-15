@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Kiki Camarena: The Case That Still Strains Two Countries</title>
+      <description>DEA agent Enrique "Kiki" Camarena was kidnapped in February 1985 and killed. This covers the cited trials, a convicted trafficker's release and recapture, and an allegation the CIA denies.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/kiki-camarena-20261215.mp3" type="audio/mpeg" length="620928"/>
+      <guid isPermaLink="false">drugempire-kiki-camarena-20261215</guid>
+      <pubDate>Tue, 15 Dec 2026 15:36:57 GMT</pubDate>
+      <itunes:duration>39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Miguel Ángel Félix Gallardo: Seafood Call Helped Locate Him</title>
       <description>In 1989 a team using wiretapped phones located Miguel Ángel Félix Gallardo after a call to his secretary about seafood. A look at the arrest, the bribe offer and the Camarena charges.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/miguel-ngel-flix-gallardo-20261215.mp3" type="audio/mpeg" length="792960"/>
