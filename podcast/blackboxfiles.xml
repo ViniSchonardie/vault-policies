@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Turkish Airlines Flight 981: Cargo Door Failed at 15 psi</title>
+      <description>Turkish Airlines Flight 981, a DC-10, crashed in the Ermenonville Forest near Paris on 3 March 1974. Investigators found the cargo door yielded at about 15 psi against a 300 psi design figure, and that the handle could close over misaligned latches.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/turkish-airlines-flight-981-20261215.mp3" type="audio/mpeg" length="748800"/>
+      <guid isPermaLink="false">aviation-turkish-airlines-flight-981-20261215</guid>
+      <pubDate>Tue, 15 Dec 2026 01:34:27 GMT</pubDate>
+      <itunes:duration>47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Flight 932: The NTSB's Unanswered Descent</title>
       <description>The NTSB found Flight 932 descended below Minimum Descent Altitude but could not determine the reason. It listed two likely explanations and made three recommendations. The DC-9 image is a different Southern Airways aircraft photographed in 1972.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/southern-airways-flight-932-20261214.mp3" type="audio/mpeg" length="813696"/>
