@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Rebecca Nurse: How a Salem Jury Reversed ‘Not Guilty’</title>
+      <description>Rebecca Nurse’s Salem jury returned not guilty before reconsidering words she later said referred to fellow prisoners.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/rebecca-nurse-20261215.mp3" type="audio/mpeg" length="703872"/>
+      <guid isPermaLink="false">trials-rebecca-nurse-20261215</guid>
+      <pubDate>Tue, 15 Dec 2026 20:42:21 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Otto Ohlendorf: Prosecution Witness Who Became Chief Defendant</title>
       <description>Otto Ohlendorf was called as a prosecution witness at the International Military Tribunal on 3 January 1946, then became the chief defendant at the Einsatzgruppen Trial. He was sentenced to death and hanged in 1951.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/otto-ohlendorf-20261215.mp3" type="audio/mpeg" length="728448"/>
