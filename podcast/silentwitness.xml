@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Otto Ohlendorf: Prosecution Witness Who Became Chief Defendant</title>
+      <description>Otto Ohlendorf was called as a prosecution witness at the International Military Tribunal on 3 January 1946, then became the chief defendant at the Einsatzgruppen Trial. He was sentenced to death and hanged in 1951.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/otto-ohlendorf-20261215.mp3" type="audio/mpeg" length="728448"/>
+      <guid isPermaLink="false">trials-otto-ohlendorf-20261215</guid>
+      <pubDate>Tue, 15 Dec 2026 16:45:14 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Tituba: First Salem Confession, Then Never Tried</title>
       <description>Tituba, an enslaved Indigenous woman in Salem Village, was among the first accused in the 1692 witch trials and the first to confess. This Short covers what she said, when, and how her case ended.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/tituba-20261215.mp3" type="audio/mpeg" length="691200"/>
