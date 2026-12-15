@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Assassination of Anwar Sadat: Parade Attack and Asyut Uprising</title>
+      <description>On 6 October 1981 Egyptian President Anwar Sadat was killed at a Cairo victory parade, while a separate uprising unfolded in Asyut. A look at the documented motive, the fighting, the reactions abroad and the sentences that followed.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/assassination-of-anwar-sadat-20261215.mp3" type="audio/mpeg" length="849792"/>
+      <guid isPermaLink="false">crime-assassination-of-anwar-sadat-20261215</guid>
+      <pubDate>Tue, 15 Dec 2026 18:09:54 GMT</pubDate>
+      <itunes:duration>53</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Daniel Morgan Bushranger: The £1,000 Reward Split 17 Ways</title>
       <description>Bushranger Daniel Morgan was declared an outlaw in March 1865 and shot dead a month later. The £1,000 reward was shared between seventeen people.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/daniel-morgan-20261215.mp3" type="audio/mpeg" length="772992"/>
