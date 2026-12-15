@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Israeli–Palestinian Conflict: 1947 UN Partition Plan Rejected</title>
+      <description>How Britain's inability to resolve tensions led to a UN committee, the 1947 partition plan, its rejection, and the 1948 war.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/israelipalestinian-conflict-20261215.mp3" type="audio/mpeg" length="766464"/>
+      <guid isPermaLink="false">warvault-israelipalestinian-conflict-20261215</guid>
+      <pubDate>Tue, 15 Dec 2026 01:53:23 GMT</pubDate>
+      <itunes:duration>48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Battle of the Bulge: St. Vith Delayed Germany's Timetable</title>
       <description>German planners wanted St. Vith by 6 p.m. on 17 December 1944. The sources show a delay, then an evacuation order.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/battle-of-the-bulge-20261214.mp3" type="audio/mpeg" length="660096"/>
