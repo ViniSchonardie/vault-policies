@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Poison Dart Frogs Wrestle Rivals Over Calling Sites</title>
+      <description>Male poison dart frogs call from perches and wrestle intruders to defend calling sites. Source: reference text on poison dart frogs.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/poison-dart-frog-20261215.mp3" type="audio/mpeg" length="574464"/>
+      <guid isPermaLink="false">nature-poison-dart-frog-20261215</guid>
+      <pubDate>Tue, 15 Dec 2026 12:28:04 GMT</pubDate>
+      <itunes:duration>36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Fierce Snake That Isn't Fierce</title>
       <description>The inland taipan's venom ranks as the most toxic in lab tests on mice, yet 'fierce' refers to venom strength, not temperament. It also changes colour with the seasons, which is thought to aid thermoregulation.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/inland-taipan-20261215.mp3" type="audio/mpeg" length="627840"/>
