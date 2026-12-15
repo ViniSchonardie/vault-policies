@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Metrojet Flight 9268: How Investigators Reached a Bomb Finding</title>
+      <description>Metrojet Flight 9268 broke apart over Sinai on 31 October 2015, killing all 224 aboard. This traces the bomb findings from November 2015 to February 2016.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/metrojet-flight-9268-20261215.mp3" type="audio/mpeg" length="825216"/>
+      <guid isPermaLink="false">aviation-metrojet-flight-9268-20261215</guid>
+      <pubDate>Tue, 15 Dec 2026 18:37:44 GMT</pubDate>
+      <itunes:duration>52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>1960 U-2 Incident: The NASA Weather Plane Story That Collapsed</title>
       <description>On 1 May 1960 a CIA U-2 flown by Francis Gary Powers was shot down near Sverdlovsk. The US first described a NASA weather research plane, then admitted the mission's purpose after the Soviets produced the pilot and equipment. The Paris summit was cancelled. Powers was exchanged in 1962.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/1960-u-2-incident-spy-aircraft-20261215.mp3" type="audio/mpeg" length="717696"/>
