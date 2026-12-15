@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Ray Rice: Why No NFL Team Signed Him After 2014</title>
+      <description>After a 2014 video surfaced, Ray Rice was indicted, released by the Ravens and suspended indefinitely by the NFL. He won his appeal, but no other team signed him.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/ray-rice-20261215.mp3" type="audio/mpeg" length="653568"/>
+      <guid isPermaLink="false">sportscrime-ray-rice-20261215</guid>
+      <pubDate>Tue, 15 Dec 2026 19:54:41 GMT</pubDate>
+      <itunes:duration>41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Renault Crashgate: Piquet Jr.'s Crash, Alonso's Win, Briatore Banned</title>
       <description>The 2008 Singapore Grand Prix crash by Nelson Piquet Jr., Fernando Alonso's win from 15th on the grid, and the FIA's later rulings against Renault, Flavio Briatore and Pat Symonds.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/renault-formula-one-crash-controversy-20261215.mp3" type="audio/mpeg" length="688896"/>
