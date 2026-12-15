@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Ada Lovelace Imagined a Machine That Could Compose Music</title>
+      <description>In Note A of her 1843 translation, Ada Lovelace imagined the Analytical Engine manipulating musical relations if they could be encoded.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/ada-lovelace-20261215.mp3" type="audio/mpeg" length="713088"/>
+      <guid isPermaLink="false">realstory-ada-lovelace-20261215</guid>
+      <pubDate>Tue, 15 Dec 2026 01:49:47 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Martin Luther's Works Were One Fifth of German Printing</title>
       <description>Between 1500 and 1530, Luther's works made up one fifth of all materials printed in Germany. He wrote in German, was excommunicated in 1521, and published a German Bible in 1534. Based on a biographical reference article.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/martin-luther-20261214.mp3" type="audio/mpeg" length="731904"/>
