@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Banisadr's Tank Gamble in the Iran–Iraq War</title>
+      <description>In January 1981, Iranian president Abulhassan Banisadr ordered an armoured offensive hoping a victory would shore up his political position. The Iranian armour was nearly wiped out, and the failure hastened his fall.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/iraniraq-war-20261215.mp3" type="audio/mpeg" length="706944"/>
+      <guid isPermaLink="false">warvault-iraniraq-war-20261215</guid>
+      <pubDate>Tue, 15 Dec 2026 13:50:59 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Israeli–Palestinian Conflict: 1947 UN Partition Plan Rejected</title>
       <description>How Britain's inability to resolve tensions led to a UN committee, the 1947 partition plan, its rejection, and the 1948 war.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/israelipalestinian-conflict-20261215.mp3" type="audio/mpeg" length="766464"/>
