@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Parasaurolophus: Its Long Crest Started as a Bump</title>
+      <description>Parasaurolophus fossil RAM 14000 shows that the dinosaur began growing its crest early, long before it had the adult tube shape.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/parasaurolophus-20261216.mp3" type="audio/mpeg" length="687744"/>
+      <guid isPermaLink="false">prehistoric-parasaurolophus-20261216</guid>
+      <pubDate>Wed, 16 Dec 2026 12:22:26 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Pterodactylus: How a Drawing Revealed It Could Fly</title>
       <description>Pterodactylus was identified as a flying reptile by Georges Cuvier from a published engraving of the original fossil.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/pterodactylus-20261216.mp3" type="audio/mpeg" length="721536"/>
