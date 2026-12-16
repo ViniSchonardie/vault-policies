@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Syrian Civil War: How Lethal Force Turned Protests Into War</title>
+      <description>The Syrian civil war began in March 2011 after the Assad regime answered protests with lethal force. Images are context from the wider conflict and are dated where known; many sources regard December 2024 as the war's end.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/syrian-civil-war-20261216.mp3" type="audio/mpeg" length="835584"/>
+      <guid isPermaLink="false">warvault-syrian-civil-war-20261216</guid>
+      <pubDate>Wed, 16 Dec 2026 13:51:27 GMT</pubDate>
+      <itunes:duration>52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Guantánamo Bay: Why the Supreme Court Allowed Detention Challenges</title>
       <description>Guantánamo Bay was under Cuba’s formal sovereignty, but the Supreme Court held in Boumediene v. Bush that detainees could challenge their detention under habeas corpus.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/guantanamo-bay-detention-camp-20261216.mp3" type="audio/mpeg" length="759552"/>
