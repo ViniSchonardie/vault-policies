@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Sonny Franzese: 30–50 Killings Claimed, Then an Acquittal</title>
+      <description>Prosecutors produced records claiming Sonny Franzese killed thirty to fifty people. He was acquitted of the Rupolo murder, but later convicted in a bank robbery case. Based on a single reference article; it does not say whether the records were admitted.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/sonny-franzese-20261216.mp3" type="audio/mpeg" length="757632"/>
+      <guid isPermaLink="false">drugempire-sonny-franzese-20261216</guid>
+      <pubDate>Wed, 16 Dec 2026 19:40:49 GMT</pubDate>
+      <itunes:duration>47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Black Sox Trial: Two Signed Confessions Vanished</title>
       <description>Before the 1921 Black Sox trial in Chicago, signed confessions by Eddie Cicotte and Shoeless Joe Jackson went missing from the Cook County courthouse. Both men later recanted. The eight players were acquitted, yet Judge Landis banned them. The confessions resurfaced years later with Comiskey's lawyer; the sources do not say how.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/black-sox-scandal-20261216.mp3" type="audio/mpeg" length="672000"/>
