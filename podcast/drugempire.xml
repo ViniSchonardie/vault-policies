@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Black Sox Trial: Two Signed Confessions Vanished</title>
+      <description>Before the 1921 Black Sox trial in Chicago, signed confessions by Eddie Cicotte and Shoeless Joe Jackson went missing from the Cook County courthouse. Both men later recanted. The eight players were acquitted, yet Judge Landis banned them. The confessions resurfaced years later with Comiskey's lawyer; the sources do not say how.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/black-sox-scandal-20261216.mp3" type="audio/mpeg" length="672000"/>
+      <guid isPermaLink="false">drugempire-black-sox-scandal-20261216</guid>
+      <pubDate>Wed, 16 Dec 2026 15:34:07 GMT</pubDate>
+      <itunes:duration>42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Anthony Casso: The Informant Deal That Fell Apart</title>
       <description>Anthony Casso became one of the highest-ranking Mafia figures to turn informant after his 1993 arrest. He took a plea deal in 1994, was dropped from witness protection in 1997, and was sentenced to 455 years.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/anthony-casso-20261216.mp3" type="audio/mpeg" length="812160"/>
