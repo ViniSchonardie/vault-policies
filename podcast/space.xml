@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Challenger: Christa McAuliffe’s Lessons Finally Reached Orbit</title>
+      <description>Challenger’s Christa McAuliffe rehearsed science demonstrations in 1985. NASA educators later filmed versions of her lessons aboard the International Space Station.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/sts-51-l-20261216.mp3" type="audio/mpeg" length="726912"/>
+      <guid isPermaLink="false">space-sts-51-l-20261216</guid>
+      <pubDate>Wed, 16 Dec 2026 01:25:13 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Mae Jemison: Inside Endeavour’s Round-the-Clock Lab</title>
       <description>Mae Jemison flew on Endeavour’s Spacelab-J mission. The crew rotated shifts for a 44-experiment program that included materials science and life science.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/mae-jemison-20261215.mp3" type="audio/mpeg" length="680064"/>
