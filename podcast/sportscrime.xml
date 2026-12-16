@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>1994 MLB Strike: The Court Order That Brought Players Back</title>
+      <description>The 1994 MLB strike canceled the World Series, and Sonia Sotomayor’s 1995 injunction restored expired contract terms before the players returned.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/199495-major-league-baseball-strike-20261216.mp3" type="audio/mpeg" length="700416"/>
+      <guid isPermaLink="false">sportscrime-199495-major-league-baseball-strike-20261216</guid>
+      <pubDate>Wed, 16 Dec 2026 01:55:27 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Ray Rice: Why No NFL Team Signed Him After 2014</title>
       <description>After a 2014 video surfaced, Ray Rice was indicted, released by the Ravens and suspended indefinitely by the NFL. He won his appeal, but no other team signed him.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/ray-rice-20261215.mp3" type="audio/mpeg" length="653568"/>
