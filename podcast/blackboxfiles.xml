@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Flight 752: The Engine Fire Claim</title>
+      <description>After Flight 752 went down near Tehran on 8 January 2020, early explanations changed within days. This short traces what officials said and what later findings showed.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/ukraine-international-airlines-flight-752-20261216.mp3" type="audio/mpeg" length="725760"/>
+      <guid isPermaLink="false">aviation-ukraine-international-airlines-flight-752-20261216</guid>
+      <pubDate>Wed, 16 Dec 2026 14:28:54 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>TAM 3054: The Lever Left in Climb, Per Brazil's Ministry</title>
       <description>A Brazilian Ministry of Justice and Public Security investigation said a right engine lever was left in climb on landing, with the right reverser disabled. CENIPA's 2009 report concluded pilot error.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/tam-airlines-flight-3054-20261216.mp3" type="audio/mpeg" length="809088"/>
