@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>British Airways Flight 38: The Fuel Never Froze</title>
+      <description>On British Airways Flight 38, the AAIB found that water ice restricted fuel reaching both engines even though the jet fuel itself had not frozen.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/british-airways-flight-38-20261216.mp3" type="audio/mpeg" length="657792"/>
+      <guid isPermaLink="false">aviation-british-airways-flight-38-20261216</guid>
+      <pubDate>Wed, 16 Dec 2026 18:29:32 GMT</pubDate>
+      <itunes:duration>41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Flight 752: The Engine Fire Claim</title>
       <description>After Flight 752 went down near Tehran on 8 January 2020, early explanations changed within days. This short traces what officials said and what later findings showed.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/ukraine-international-airlines-flight-752-20261216.mp3" type="audio/mpeg" length="725760"/>
