@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Leon Trotsky: Why “Not Guilty” Wasn’t a Court Verdict</title>
+      <description>Leon Trotsky answered accusations from the Moscow trials at the Dewey Commission hearings in Mexico. The commission concluded “not guilty,” but it was a private inquiry, not a court.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/leon-trotsky-20261216.mp3" type="audio/mpeg" length="757248"/>
+      <guid isPermaLink="false">realstory-leon-trotsky-20261216</guid>
+      <pubDate>Wed, 16 Dec 2026 14:46:34 GMT</pubDate>
+      <itunes:duration>47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Herbert Hoover: The Flour Sacks Belgium Turned Into Thank-Yous</title>
       <description>Herbert Hoover’s Belgium relief commission shipped flour in cotton sacks, and Belgian artists and sewing workers turned some of the empties into embroidered gifts and fundraisers.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/herbert-hoover-20261216.mp3" type="audio/mpeg" length="711168"/>
