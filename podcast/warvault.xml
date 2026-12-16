@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Harold's Fast March to Hastings</title>
+      <description>Days after Stamford Bridge, William landed at Pevensey and Harold marched south swiftly. Historians offer several explanations for the English defeat at Hastings and place most blame on events in the battle itself. Based on a single reference text; the Bayeux Tapestry scenes are an 11th-century-era embroidered account, not photographs.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/battle-of-hastings-20261216.mp3" type="audio/mpeg" length="680064"/>
+      <guid isPermaLink="false">warvault-battle-of-hastings-20261216</guid>
+      <pubDate>Wed, 16 Dec 2026 17:51:18 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Syrian Civil War: How Lethal Force Turned Protests Into War</title>
       <description>The Syrian civil war began in March 2011 after the Assad regime answered protests with lethal force. Images are context from the wider conflict and are dated where known; many sources regard December 2024 as the war's end.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/syrian-civil-war-20261216.mp3" type="audio/mpeg" length="835584"/>
