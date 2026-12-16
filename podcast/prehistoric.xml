@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Argentinosaurus: How Scientists Made an 83-Tonne Model Walk</title>
+      <description>Argentinosaurus is known from fragmentary fossils. A 2013 study scanned a museum reconstruction and got its 83-tonne digital model to walk by limiting ankle motion.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/argentinosaurus-20261216.mp3" type="audio/mpeg" length="662400"/>
+      <guid isPermaLink="false">prehistoric-argentinosaurus-20261216</guid>
+      <pubDate>Wed, 16 Dec 2026 17:19:24 GMT</pubDate>
+      <itunes:duration>41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Parasaurolophus: Its Long Crest Started as a Bump</title>
       <description>Parasaurolophus fossil RAM 14000 shows that the dinosaur began growing its crest early, long before it had the adult tube shape.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/parasaurolophus-20261216.mp3" type="audio/mpeg" length="687744"/>
