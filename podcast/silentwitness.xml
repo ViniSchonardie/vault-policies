@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Euthyphro: Plato's Piety Dilemma With No Answer</title>
+      <description>Plato's Euthyphro, set weeks before the trial of Socrates in 399 BC, asks whether piety is what the gods approve or whether they approve it because it is pious. The dialogue ends without an answer.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/euthyphro-20261216.mp3" type="audio/mpeg" length="665472"/>
+      <guid isPermaLink="false">trials-euthyphro-20261216</guid>
+      <pubDate>Wed, 16 Dec 2026 01:42:31 GMT</pubDate>
+      <itunes:duration>42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Rebecca Nurse: How a Salem Jury Reversed ‘Not Guilty’</title>
       <description>Rebecca Nurse’s Salem jury returned not guilty before reconsidering words she later said referred to fellow prisoners.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/rebecca-nurse-20261215.mp3" type="audio/mpeg" length="703872"/>
