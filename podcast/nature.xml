@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Deep-Sea Octopus: The 53-Month Egg Watch</title>
+      <description>A deep-sea octopus in Monterey Canyon brooded one clutch for 53 months, and the researchers recognized the same female by a scar between her arms.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/cephalopod-20261216.mp3" type="audio/mpeg" length="647808"/>
+      <guid isPermaLink="false">nature-cephalopod-20261216</guid>
+      <pubDate>Wed, 16 Dec 2026 01:17:46 GMT</pubDate>
+      <itunes:duration>40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Harpy Eagle: The Crest It Raises When Threatened</title>
       <description>The harpy eagle can fan the feathers on its head when it feels threatened. Its forest habitat is under pressure from deforestation.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/harpy-eagle-20261215.mp3" type="audio/mpeg" length="556416"/>
