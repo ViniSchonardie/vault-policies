@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Anthony Casso: The Informant Deal That Fell Apart</title>
+      <description>Anthony Casso became one of the highest-ranking Mafia figures to turn informant after his 1993 arrest. He took a plea deal in 1994, was dropped from witness protection in 1997, and was sentenced to 455 years.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/anthony-casso-20261216.mp3" type="audio/mpeg" length="812160"/>
+      <guid isPermaLink="false">drugempire-anthony-casso-20261216</guid>
+      <pubDate>Wed, 16 Dec 2026 01:33:36 GMT</pubDate>
+      <itunes:duration>51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Joseph Massino: Why Two Life Sentences Became Time Served</title>
       <description>Bonanno boss Joseph Massino was sentenced to two consecutive life terms. Cooperation and deteriorating health were then cited when prosecutors requested a reduction.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/joseph-massino-20261215.mp3" type="audio/mpeg" length="675456"/>
