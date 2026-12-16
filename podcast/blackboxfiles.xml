@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>TAM 3054: The Lever Left in Climb, Per Brazil's Ministry</title>
+      <description>A Brazilian Ministry of Justice and Public Security investigation said a right engine lever was left in climb on landing, with the right reverser disabled. CENIPA's 2009 report concluded pilot error.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/tam-airlines-flight-3054-20261216.mp3" type="audio/mpeg" length="809088"/>
+      <guid isPermaLink="false">aviation-tam-airlines-flight-3054-20261216</guid>
+      <pubDate>Wed, 16 Dec 2026 01:30:53 GMT</pubDate>
+      <itunes:duration>51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Metrojet Flight 9268: How Investigators Reached a Bomb Finding</title>
       <description>Metrojet Flight 9268 broke apart over Sinai on 31 October 2015, killing all 224 aboard. This traces the bomb findings from November 2015 to February 2016.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/metrojet-flight-9268-20261215.mp3" type="audio/mpeg" length="825216"/>
