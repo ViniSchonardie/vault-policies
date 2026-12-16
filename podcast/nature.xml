@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Sea Otter Tool Use: The Shell Clue That Gives It Away</title>
+      <description>Sea otter tool use left a recognizable trail at Bennett Slough in California: worn boulder edges and mussel shells broken in a distinctive pattern.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/sea-otter-20261216.mp3" type="audio/mpeg" length="674688"/>
+      <guid isPermaLink="false">nature-sea-otter-20261216</guid>
+      <pubDate>Wed, 16 Dec 2026 17:15:09 GMT</pubDate>
+      <itunes:duration>42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Nile crocodile open jaws: cooling off or warning rivals?</title>
       <description>Nile crocodiles bask with jaws open to regulate temperature, yet some were seen gaping at night, so it may also be a threat display.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/nile-crocodile-20261216.mp3" type="audio/mpeg" length="553728"/>
