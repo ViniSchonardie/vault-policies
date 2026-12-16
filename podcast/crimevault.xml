@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>John Haigh Claimed He Drank Blood; Court Heard Insanity Plea</title>
+      <description>John George Haigh, the Acid Bath Murderer, pleaded insanity at Lewes assizes, claiming he drank his victims' blood. The Attorney-General urged the jury to reject it. Haigh was convicted of six murders, though he claimed nine.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/john-haigh-20261216.mp3" type="audio/mpeg" length="605568"/>
+      <guid isPermaLink="false">crime-john-haigh-20261216</guid>
+      <pubDate>Wed, 16 Dec 2026 13:12:58 GMT</pubDate>
+      <itunes:duration>38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Doodler: Why San Francisco Police Didn’t File Charges</title>
       <description>San Francisco police questioned a man in the Doodler case, but the survivors faced being outed if they testified. Authorities later revisited the evidence and issued an updated sketch.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/doodler-20261216.mp3" type="audio/mpeg" length="705024"/>
