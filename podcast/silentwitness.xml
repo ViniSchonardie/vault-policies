@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Iona Nikitchenko Wanted Death for Hess at Nuremberg</title>
+      <description>Iona Nikitchenko, the Soviet judge on the Nuremberg tribunal, dissented from the majority on Rudolf Hess's sentence, three acquittals and several organization verdicts. This Short uses only the cited reference excerpts and gives no judgment dates.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/iona-nikitchenko-20261216.mp3" type="audio/mpeg" length="659328"/>
+      <guid isPermaLink="false">trials-iona-nikitchenko-20261216</guid>
+      <pubDate>Wed, 16 Dec 2026 20:46:43 GMT</pubDate>
+      <itunes:duration>41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Anna Politkovskaya: Five Convictions, One Inadequate Investigation</title>
       <description>Anna Politkovskaya’s murder led to five convictions. In 2018, the European Court of Human Rights ruled that Russia had not effectively investigated who commissioned the killing.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/assassination-of-anna-politkovskaya-20261216.mp3" type="audio/mpeg" length="779520"/>
