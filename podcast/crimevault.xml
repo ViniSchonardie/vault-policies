@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Doodler: Why San Francisco Police Didn’t File Charges</title>
+      <description>San Francisco police questioned a man in the Doodler case, but the survivors faced being outed if they testified. Authorities later revisited the evidence and issued an updated sketch.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/doodler-20261216.mp3" type="audio/mpeg" length="705024"/>
+      <guid isPermaLink="false">crime-doodler-20261216</guid>
+      <pubDate>Wed, 16 Dec 2026 01:07:26 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Assassination of Anwar Sadat: Parade Attack and Asyut Uprising</title>
       <description>On 6 October 1981 Egyptian President Anwar Sadat was killed at a Cairo victory parade, while a separate uprising unfolded in Asyut. A look at the documented motive, the fighting, the reactions abroad and the sentences that followed.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/assassination-of-anwar-sadat-20261215.mp3" type="audio/mpeg" length="849792"/>
