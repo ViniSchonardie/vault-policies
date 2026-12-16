@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Herbert Hoover: The Flour Sacks Belgium Turned Into Thank-Yous</title>
+      <description>Herbert Hoover’s Belgium relief commission shipped flour in cotton sacks, and Belgian artists and sewing workers turned some of the empties into embroidered gifts and fundraisers.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/herbert-hoover-20261216.mp3" type="audio/mpeg" length="711168"/>
+      <guid isPermaLink="false">realstory-herbert-hoover-20261216</guid>
+      <pubDate>Wed, 16 Dec 2026 01:44:14 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>JFK assassination: Warren Commission vs 1979 House committee</title>
       <description>Official investigations of the 1963 Dallas assassination of John F. Kennedy: the Warren Commission found no conspiracy evidence, while the 1979 House committee concluded a likely conspiracy.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/assassination-of-john-f-kennedy-20261215.mp3" type="audio/mpeg" length="764928"/>
