@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Guantánamo Bay: Why the Supreme Court Allowed Detention Challenges</title>
+      <description>Guantánamo Bay was under Cuba’s formal sovereignty, but the Supreme Court held in Boumediene v. Bush that detainees could challenge their detention under habeas corpus.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/guantanamo-bay-detention-camp-20261216.mp3" type="audio/mpeg" length="759552"/>
+      <guid isPermaLink="false">warvault-guantanamo-bay-detention-camp-20261216</guid>
+      <pubDate>Wed, 16 Dec 2026 01:50:23 GMT</pubDate>
+      <itunes:duration>47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Thermopylae: Leonidas Dismissed Most Greeks and Stayed</title>
       <description>At Thermopylae in 480 BC, the Greeks held the road for two full days until Ephialtes revealed a path behind their lines. Leonidas dismissed most of the army and stayed with a rear-guard, which was annihilated. Based only on the cited excerpts.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/battle-of-thermopylae-20261215.mp3" type="audio/mpeg" length="688128"/>
