@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Kegworth Air Disaster: Pilots Shut Down the Right Engine</title>
+      <description>British Midland Flight 092 crashed near Kegworth on 8 January 1989 after a fan blade broke in the left engine. This covers what the pilots believed, what investigators found, and the safety changes that followed. Photographs are labelled by what they show.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/kegworth-air-disaster-20261217.mp3" type="audio/mpeg" length="703872"/>
+      <guid isPermaLink="false">aviation-kegworth-air-disaster-20261217</guid>
+      <pubDate>Thu, 17 Dec 2026 01:30:23 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>British Airways Flight 38: The Fuel Never Froze</title>
       <description>On British Airways Flight 38, the AAIB found that water ice restricted fuel reaching both engines even though the jet fuel itself had not frozen.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/british-airways-flight-38-20261216.mp3" type="audio/mpeg" length="657792"/>
