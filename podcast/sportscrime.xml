@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>1919 World Series: Eight White Sox Banned in 1921, Lifted in 2025</title>
+      <description>After the 1919 World Series, eight White Sox players were banned from organized baseball in August 1921 despite being acquitted of criminal charges. Commissioner Rob Manfred lifted all permanent bans in 2025.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/1919-world-series-20261217.mp3" type="audio/mpeg" length="710784"/>
+      <guid isPermaLink="false">sportscrime-1919-world-series-20261217</guid>
+      <pubDate>Thu, 17 Dec 2026 19:54:38 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Cleveland Closer Convicted in an MLB Betting Case</title>
       <description>Emmanuel Clase was Cleveland's main closer and franchise save leader. A league betting investigation led to paid leave in July 2025, an indictment in November 2025 and a guilty verdict in December 2026. Source: reference article excerpts.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/emmanuel-clase-20261217.mp3" type="audio/mpeg" length="764928"/>
