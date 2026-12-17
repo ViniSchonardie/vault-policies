@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Exercise Tiger: The D-Day Rehearsal Kept Secret Afterward</title>
+      <description>Exercise Tiger, an April 1944 D-Day rehearsal at Slapton Sands, Devon, was kept secret and only minimally reported afterward because of the impending Normandy invasion.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/exercise-tiger-20261217.mp3" type="audio/mpeg" length="678528"/>
+      <guid isPermaLink="false">warvault-exercise-tiger-20261217</guid>
+      <pubDate>Thu, 17 Dec 2026 01:49:00 GMT</pubDate>
+      <itunes:duration>42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Harold's Fast March to Hastings</title>
       <description>Days after Stamford Bridge, William landed at Pevensey and Harold marched south swiftly. Historians offer several explanations for the English defeat at Hastings and place most blame on events in the battle itself. Based on a single reference text; the Bayeux Tapestry scenes are an 11th-century-era embroidered account, not photographs.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/battle-of-hastings-20261216.mp3" type="audio/mpeg" length="680064"/>
