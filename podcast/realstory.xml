@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Napoleon III: Elected President, Seized Power in 1851</title>
+      <description>Napoleon III's path from failed coups and a presidential election to the 1851 seizure of power and the Second Empire, plus the modernization projects tied to him. Image captions are paintings and documents from the period, used as context.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/napoleon-iii-20261217.mp3" type="audio/mpeg" length="759936"/>
+      <guid isPermaLink="false">realstory-napoleon-iii-20261217</guid>
+      <pubDate>Thu, 17 Dec 2026 14:46:13 GMT</pubDate>
+      <itunes:duration>47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Thomas Edison's 1886 Strike: Best-Paid Workers Demanded a Union</title>
       <description>In spring 1886, workers at the Edison Tube Works led the first labor strike against Thomas Edison, seeking more pay, overtime pay and the right to unionize. Based on a single reference article; the images are context and do not show the strike.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/thomas-edison-20261217.mp3" type="audio/mpeg" length="665088"/>
