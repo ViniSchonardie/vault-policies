@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Constantinople 1453: The Plunder Mehmed Halted</title>
+      <description>After the city fell on 29 May 1453, Mehmed II promised three days of plunder. Later sources say he halted it on the first day. Images are later paintings, a chronicle illustration and a modern wall photo, not eyewitness images of the events.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/fall-of-constantinople-20261217.mp3" type="audio/mpeg" length="620160"/>
+      <guid isPermaLink="false">warvault-fall-of-constantinople-20261217</guid>
+      <pubDate>Thu, 17 Dec 2026 17:51:12 GMT</pubDate>
+      <itunes:duration>39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Emu War: When Machine Guns Met Emus</title>
       <description>In late 1932 the Australian Army tried to cull emus damaging Western Australian farmland. The attempt was abandoned after ridicule and little effect.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/emu-war-20261217.mp3" type="audio/mpeg" length="706944"/>
