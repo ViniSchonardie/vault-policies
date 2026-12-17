@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Quagga: Only Two Photographed Alive, 23 Skins Survive</title>
+      <description>The quagga's physical record: two live photographs, 23 skins and seven skeletons. The Short describes its coat from the cited text and keeps real specimens separate from artwork.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/quagga-20261217.mp3" type="audio/mpeg" length="790656"/>
+      <guid isPermaLink="false">prehistoric-quagga-20261217</guid>
+      <pubDate>Thu, 17 Dec 2026 12:22:09 GMT</pubDate>
+      <itunes:duration>49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Elephant Bird: From a 1658 Report to Giant Eggs</title>
       <description>A 1658 French account described an ostrich-like bird in Madagascar. This Short follows that report, the giant eggs seen in the 1830s, the skeleton, and what its closest relatives suggest, keeping the disputed parts visible.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/elephant-bird-20261217.mp3" type="audio/mpeg" length="757632"/>
