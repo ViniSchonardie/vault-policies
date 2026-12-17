@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Vladimir Komarov and the Soyuz 1 Parachute Failure</title>
+      <description>A parachute failure crashed Vladimir Komarov's Soyuz 1 capsule on 24 April 1967, making him the first human to die in a space flight incident. He had earlier commanded Voskhod 1 in 1964.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/vladimir-komarov-20261217.mp3" type="audio/mpeg" length="637440"/>
+      <guid isPermaLink="false">space-vladimir-komarov-20261217</guid>
+      <pubDate>Thu, 17 Dec 2026 01:24:42 GMT</pubDate>
+      <itunes:duration>40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Ingenuity Mars Helicopter: NASA’s Job for It After the Final Flight</title>
       <description>NASA programmed the Ingenuity Mars Helicopter to log temperature, photos and equipment data on the ground after it could no longer fly. Twenty years was a memory estimate, not a promise of uptime.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/ingenuity-helicopter-20261216.mp3" type="audio/mpeg" length="678528"/>
