@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Oakland County Child Killer: Gremlin Clue, Then a DNA No Name Matches</title>
+      <description>A witness account of a boy, a man and a blue Gremlin shaped the Oakland County Child Killer search in 1977. Forensic DNA later produced a profile that matches no one named in the case, and the perpetrator is still unknown.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/oakland-county-child-killer-20261217.mp3" type="audio/mpeg" length="777600"/>
+      <guid isPermaLink="false">crime-oakland-county-child-killer-20261217</guid>
+      <pubDate>Thu, 17 Dec 2026 13:15:42 GMT</pubDate>
+      <itunes:duration>49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Peter Kürten: 13,000 Letters and 900,000 Names in Düsseldorf</title>
       <description>How Düsseldorf police pursued the 1929 murders: thousands of letters, interviews and a 900,000-name suspect list, plus the early multi-perpetrator theory, Peter Kürten's 1931 trial and his execution. Source: Wikipedia (secondary orientation).</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/peter-krten-20261217.mp3" type="audio/mpeg" length="825216"/>
