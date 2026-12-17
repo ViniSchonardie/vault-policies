@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Opportunity: The Mars Rover Built for 90 Sols</title>
+      <description>NASA's Opportunity rover was designed for 90 sols and worked 5,111 after landing in 2004. It went silent during a planetary dust storm in 2018, and the sources say the cause is unresolved: catastrophic failure or dust-covered panels. Images are archive views from the mission and a planet montage, not the storm.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/opportunity-rover-20261217.mp3" type="audio/mpeg" length="672000"/>
+      <guid isPermaLink="false">space-opportunity-rover-20261217</guid>
+      <pubDate>Thu, 17 Dec 2026 17:25:15 GMT</pubDate>
+      <itunes:duration>42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Sergei Krikalev's 311 Days in Orbit and Delayed Return</title>
       <description>Sergei Krikalev launched on 19 May 1991 and landed on 25 March 1992 after 311 days in space, twice the planned length. He later flew the Shuttle and helped connect the first Russian and American ISS segments.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/sergei-krikalev-20261217.mp3" type="audio/mpeg" length="669312"/>
