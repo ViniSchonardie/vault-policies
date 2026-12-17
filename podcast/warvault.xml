@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Emu War: When Machine Guns Met Emus</title>
+      <description>In late 1932 the Australian Army tried to cull emus damaging Western Australian farmland. The attempt was abandoned after ridicule and little effect.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/emu-war-20261217.mp3" type="audio/mpeg" length="706944"/>
+      <guid isPermaLink="false">warvault-emu-war-20261217</guid>
+      <pubDate>Thu, 17 Dec 2026 13:50:43 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Exercise Tiger: The D-Day Rehearsal Kept Secret Afterward</title>
       <description>Exercise Tiger, an April 1944 D-Day rehearsal at Slapton Sands, Devon, was kept secret and only minimally reported afterward because of the impending Normandy invasion.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/exercise-tiger-20261217.mp3" type="audio/mpeg" length="678528"/>
