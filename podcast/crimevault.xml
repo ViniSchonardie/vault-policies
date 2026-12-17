@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>2021 Kabul airport attack: Scouting Admission, Jurors Split</title>
+      <description>A man admitted scouting a route near Kabul airport for an attacker. A jury still could not agree he was responsible for the bombing. Based on a U.S. Justice Department release and a secondary summary.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/2021-kabul-airport-attack-20261217.mp3" type="audio/mpeg" length="830976"/>
+      <guid isPermaLink="false">crime-2021-kabul-airport-attack-20261217</guid>
+      <pubDate>Thu, 17 Dec 2026 18:07:55 GMT</pubDate>
+      <itunes:duration>52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Oakland County Child Killer: Gremlin Clue, Then a DNA No Name Matches</title>
       <description>A witness account of a boy, a man and a blue Gremlin shaped the Oakland County Child Killer search in 1977. Forensic DNA later produced a profile that matches no one named in the case, and the perpetrator is still unknown.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/oakland-county-child-killer-20261217.mp3" type="audio/mpeg" length="777600"/>
