@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Sergei Krikalev's 311 Days in Orbit and Delayed Return</title>
+      <description>Sergei Krikalev launched on 19 May 1991 and landed on 25 March 1992 after 311 days in space, twice the planned length. He later flew the Shuttle and helped connect the first Russian and American ISS segments.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/sergei-krikalev-20261217.mp3" type="audio/mpeg" length="669312"/>
+      <guid isPermaLink="false">space-sergei-krikalev-20261217</guid>
+      <pubDate>Thu, 17 Dec 2026 13:29:50 GMT</pubDate>
+      <itunes:duration>42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Vladimir Komarov and the Soyuz 1 Parachute Failure</title>
       <description>A parachute failure crashed Vladimir Komarov's Soyuz 1 capsule on 24 April 1967, making him the first human to die in a space flight incident. He had earlier commanded Voskhod 1 in 1964.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/vladimir-komarov-20261217.mp3" type="audio/mpeg" length="637440"/>
