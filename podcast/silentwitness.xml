@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Susannah Martin: Bible Quotes at Her Salem Trial, Then Hanged 1692</title>
+      <description>At her 1692 Salem trial, Susannah Martin quoted the Bible freely, something a witch was said incapable of. Cotton Mather countered that the Devil's servants could appear innocent. She was found guilty and hanged on July 19, 1692.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/susannah-martin-20261217.mp3" type="audio/mpeg" length="690432"/>
+      <guid isPermaLink="false">trials-susannah-martin-20261217</guid>
+      <pubDate>Thu, 17 Dec 2026 16:40:26 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Soghomon Tehlirian: Freed Though the Defense Never Denied the Killing</title>
       <description>Soghomon Tehlirian killed Talaat Pasha in Berlin in 1921. His German defense team did not deny the killing and focused on how the Armenian Genocide affected his mental state. A twelve-man jury acquitted him.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/soghomon-tehlirian-20261217.mp3" type="audio/mpeg" length="807168"/>
