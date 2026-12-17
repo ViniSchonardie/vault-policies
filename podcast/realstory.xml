@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Blackbeard's Prize Money: Paid Four Years After His Death</title>
+      <description>After Blackbeard was killed at Ocracoke Inlet in 1718, his seized loot was auctioned and the capture prize was split and paid years later. Based on one reference text.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/blackbeard-20261217.mp3" type="audio/mpeg" length="650880"/>
+      <guid isPermaLink="false">realstory-blackbeard-20261217</guid>
+      <pubDate>Thu, 17 Dec 2026 18:45:18 GMT</pubDate>
+      <itunes:duration>41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Napoleon III: Elected President, Seized Power in 1851</title>
       <description>Napoleon III's path from failed coups and a presidential election to the 1851 seizure of power and the Second Empire, plus the modernization projects tied to him. Image captions are paintings and documents from the period, used as context.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/napoleon-iii-20261217.mp3" type="audio/mpeg" length="759936"/>
