@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Litvinenko: Why Russia Refused to Extradite Lugovoy</title>
+      <description>Alexander Litvinenko died of polonium-210 poisoning in London in November 2006. British police moved to charge Andrei Lugovoy, and Russia refused extradition, citing its constitution.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/alexander-litvinenko-20261217.mp3" type="audio/mpeg" length="706944"/>
+      <guid isPermaLink="false">drugempire-alexander-litvinenko-20261217</guid>
+      <pubDate>Thu, 17 Dec 2026 01:33:41 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Sonny Franzese: 30–50 Killings Claimed, Then an Acquittal</title>
       <description>Prosecutors produced records claiming Sonny Franzese killed thirty to fifty people. He was acquitted of the Rupolo murder, but later convicted in a bank robbery case. Based on a single reference article; it does not say whether the records were admitted.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/sonny-franzese-20261216.mp3" type="audio/mpeg" length="757632"/>
