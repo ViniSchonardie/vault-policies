@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>The Monarch Butterfly's Instinctive Journey Across North America</title>
+      <description>How the eastern North American monarch population makes an annual instinctive migration south, and why the return north is multigenerational.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/monarch-butterfly-20261217.mp3" type="audio/mpeg" length="706944"/>
+      <guid isPermaLink="false">nature-monarch-butterfly-20261217</guid>
+      <pubDate>Thu, 17 Dec 2026 12:19:41 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Cuttlefish Sleep: Eye Darts, Twitches and One Missing Test</title>
       <description>Research on the common cuttlefish, Sepia officinalis, describes a sleep-like state with rapid eye movement, arm twitching and fast chromatophore changes. It meets two of three sleep criteria, and the arousal-threshold test is still untested.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/cuttlefish-20261217.mp3" type="audio/mpeg" length="647808"/>
