@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Peter Kürten: 13,000 Letters and 900,000 Names in Düsseldorf</title>
+      <description>How Düsseldorf police pursued the 1929 murders: thousands of letters, interviews and a 900,000-name suspect list, plus the early multi-perpetrator theory, Peter Kürten's 1931 trial and his execution. Source: Wikipedia (secondary orientation).</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/peter-krten-20261217.mp3" type="audio/mpeg" length="825216"/>
+      <guid isPermaLink="false">crime-peter-krten-20261217</guid>
+      <pubDate>Thu, 17 Dec 2026 01:07:52 GMT</pubDate>
+      <itunes:duration>52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Larry Eyler: Boots Matched the Casts, Yet Eyler Left Custody</title>
       <description>Boot impressions matched casts beside a victim's body, yet Indiana investigators let Larry Eyler leave custody. Eyler was later convicted in Illinois, sentenced to death, and died on death row in 1994.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/larry-eyler-20261216.mp3" type="audio/mpeg" length="768768"/>
