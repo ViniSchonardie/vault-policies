@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Apatosaurus: The Skull That Fooled Paleontologists</title>
+      <description>From a miner's 1877 find in Colorado to the 1909 discovery that corrected the skull, this Short follows how Apatosaurus was misunderstood. Based on a reference article; the 19th-century figures and museum mounts are illustrations or modern displays, and the life restoration is speculative.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/apatosaurus-20261217.mp3" type="audio/mpeg" length="716544"/>
+      <guid isPermaLink="false">prehistoric-apatosaurus-20261217</guid>
+      <pubDate>Thu, 17 Dec 2026 17:19:38 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Quagga: Only Two Photographed Alive, 23 Skins Survive</title>
       <description>The quagga's physical record: two live photographs, 23 skins and seven skeletons. The Short describes its coat from the cited text and keeps real specimens separate from artwork.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/quagga-20261217.mp3" type="audio/mpeg" length="790656"/>
