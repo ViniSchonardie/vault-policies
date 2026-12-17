@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Soghomon Tehlirian: Freed Though the Defense Never Denied the Killing</title>
+      <description>Soghomon Tehlirian killed Talaat Pasha in Berlin in 1921. His German defense team did not deny the killing and focused on how the Armenian Genocide affected his mental state. A twelve-man jury acquitted him.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/soghomon-tehlirian-20261217.mp3" type="audio/mpeg" length="807168"/>
+      <guid isPermaLink="false">trials-soghomon-tehlirian-20261217</guid>
+      <pubDate>Thu, 17 Dec 2026 01:42:21 GMT</pubDate>
+      <itunes:duration>50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Iona Nikitchenko Wanted Death for Hess at Nuremberg</title>
       <description>Iona Nikitchenko, the Soviet judge on the Nuremberg tribunal, dissented from the majority on Rudolf Hess's sentence, three acquittals and several organization verdicts. This Short uses only the cited reference excerpts and gives no judgment dates.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/iona-nikitchenko-20261216.mp3" type="audio/mpeg" length="659328"/>
