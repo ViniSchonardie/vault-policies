@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>The Cleveland Closer Convicted in an MLB Betting Case</title>
+      <description>Emmanuel Clase was Cleveland's main closer and franchise save leader. A league betting investigation led to paid leave in July 2025, an indictment in November 2025 and a guilty verdict in December 2026. Source: reference article excerpts.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/emmanuel-clase-20261217.mp3" type="audio/mpeg" length="764928"/>
+      <guid isPermaLink="false">sportscrime-emmanuel-clase-20261217</guid>
+      <pubDate>Thu, 17 Dec 2026 15:53:58 GMT</pubDate>
+      <itunes:duration>48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Floyd Landis: Disqualified 2006 Tour Win to Armstrong Settlement</title>
       <description>Floyd Landis was disqualified from the 2006 Tour de France after a positive doping test. This short follows the 2007 arbitration ruling, his 2010 admission and the 2018 whistleblower settlement.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/floyd-landis-20261217.mp3" type="audio/mpeg" length="817536"/>
