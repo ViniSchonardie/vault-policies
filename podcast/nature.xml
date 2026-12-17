@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Cuttlefish Sleep: Eye Darts, Twitches and One Missing Test</title>
+      <description>Research on the common cuttlefish, Sepia officinalis, describes a sleep-like state with rapid eye movement, arm twitching and fast chromatophore changes. It meets two of three sleep criteria, and the arousal-threshold test is still untested.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/cuttlefish-20261217.mp3" type="audio/mpeg" length="647808"/>
+      <guid isPermaLink="false">nature-cuttlefish-20261217</guid>
+      <pubDate>Thu, 17 Dec 2026 01:17:38 GMT</pubDate>
+      <itunes:duration>40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Sea Otter Tool Use: The Shell Clue That Gives It Away</title>
       <description>Sea otter tool use left a recognizable trail at Bennett Slough in California: worn boulder edges and mussel shells broken in a distinctive pattern.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/sea-otter-20261216.mp3" type="audio/mpeg" length="674688"/>
