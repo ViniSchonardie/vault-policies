@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>LaMia Flight 2933: The Fuel Planning Failure</title>
+      <description>On 28 November 2016, LaMia Flight 2933 crashed near La Unión, Colombia, killing 71 of 77 on board. The Aerocivil final report, released 27 April 2018, listed flight planning and crew decisions as causal factors.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/lamia-flight-2933-20261217.mp3" type="audio/mpeg" length="729216"/>
+      <guid isPermaLink="false">aviation-lamia-flight-2933-20261217</guid>
+      <pubDate>Thu, 17 Dec 2026 18:29:59 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>American Airlines Flight 965: One Second, 150 Feet, No Proof</title>
       <description>Flight 965 struck a mountain near Buga, Colombia, on December 20, 1995. Investigators blamed navigational errors, and the final report estimated a one-second speedbrake difference could have put the 757 about 150 feet higher. The simulators could not be backdriven, so the outcome was not determined precisely. Source: Wikipedia excerpts.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/american-airlines-flight-965-20261217.mp3" type="audio/mpeg" length="783360"/>
