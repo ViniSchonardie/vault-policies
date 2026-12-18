@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>George Jacobs: Accused by His Own Granddaughter in Salem</title>
+      <description>George Jacobs Sr. was hanged in 1692 after Salem accusations that included his own granddaughter. An 1855 painting, based on her accounts, shows the courtroom moment.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/george-jacobs-salem-witch-trials-20261218.mp3" type="audio/mpeg" length="733824"/>
+      <guid isPermaLink="false">trials-george-jacobs-salem-witch-trials-20261218</guid>
+      <pubDate>Fri, 18 Dec 2026 20:39:20 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Sarah Wildes: Hanged in Salem After a Spectral Evidence Trial</title>
       <description>Sarah Wildes was tried on 30 June 1692 in the Salem witch trials, where the prosecution relied heavily on spectral evidence. She maintained her innocence, was hanged, and was later exonerated.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/sarah-wildes-20261218.mp3" type="audio/mpeg" length="765696"/>
