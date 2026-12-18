@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Camp Ashcan: The Hotel Where Göring Was Held in 1945</title>
+      <description>In 1945 a hotel in Mondorf-les-Bains, Luxembourg, served as Allied POW camp Ashcan for prominent Nazi leaders before the Nuremberg trials, while a British counterpart, Camp Dustbin, held technical prisoners.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/camp-ashcan-20261218.mp3" type="audio/mpeg" length="745728"/>
+      <guid isPermaLink="false">trials-camp-ashcan-20261218</guid>
+      <pubDate>Fri, 18 Dec 2026 01:41:21 GMT</pubDate>
+      <itunes:duration>47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Grace Sherwood: Her Jury's Forewoman Had Accused Her Before</title>
       <description>In 1706 Virginia, Grace Sherwood was examined by a jury of twelve women led by a previous accuser, after two other juries refused. She was convicted, jailed, and pardoned informally 300 years later.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/grace-sherwood-20261217.mp3" type="audio/mpeg" length="697728"/>
