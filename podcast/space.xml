@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>John Young: Walked on the Moon, Then Flew the Space Shuttle</title>
+      <description>John Young is the only astronaut to walk on the Moon and fly the Space Shuttle. He orbited the Moon alone on Apollo 10, commanded Apollo 16, then commanded STS-1 and STS-9.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/john-young-20261218.mp3" type="audio/mpeg" length="788352"/>
+      <guid isPermaLink="false">space-john-young-20261218</guid>
+      <pubDate>Fri, 18 Dec 2026 17:25:55 GMT</pubDate>
+      <itunes:duration>49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Gordon Cooper: Faith 7 Landed 4 Miles From the Ship by Hand</title>
       <description>Gordon Cooper flew Mercury-Atlas 9 in 1963 through severe equipment failures under manual control, then set a Gemini 5 endurance record in 1965.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/gordon-cooper-20261218.mp3" type="audio/mpeg" length="725376"/>
