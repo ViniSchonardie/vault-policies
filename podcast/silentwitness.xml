@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Sarah Wildes: Hanged in Salem After a Spectral Evidence Trial</title>
+      <description>Sarah Wildes was tried on 30 June 1692 in the Salem witch trials, where the prosecution relied heavily on spectral evidence. She maintained her innocence, was hanged, and was later exonerated.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/sarah-wildes-20261218.mp3" type="audio/mpeg" length="765696"/>
+      <guid isPermaLink="false">trials-sarah-wildes-20261218</guid>
+      <pubDate>Fri, 18 Dec 2026 16:40:53 GMT</pubDate>
+      <itunes:duration>48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Camp Ashcan: The Hotel Where Göring Was Held in 1945</title>
       <description>In 1945 a hotel in Mondorf-les-Bains, Luxembourg, served as Allied POW camp Ashcan for prominent Nazi leaders before the Nuremberg trials, while a British counterpart, Camp Dustbin, held technical prisoners.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/camp-ashcan-20261218.mp3" type="audio/mpeg" length="745728"/>
