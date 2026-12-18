@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Gordon Cummins: Blackout Ripper's Trial Restarted Over Wrong Exhibits</title>
+      <description>Gordon Cummins, the Blackout Ripper, was tried at the Old Bailey in April 1942; the first jury was excused over exhibits from the wrong murder. He was hanged on 25 June 1942. Images are archive context.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/gordon-cummins-20261218.mp3" type="audio/mpeg" length="792576"/>
+      <guid isPermaLink="false">crime-gordon-cummins-20261218</guid>
+      <pubDate>Fri, 18 Dec 2026 18:08:23 GMT</pubDate>
+      <itunes:duration>50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Leonarda Cianciulli Confessed Only to Protect Her Son</title>
       <description>Leonarda Cianciulli, the Soap-Maker of Correggio, confessed only once suspicion fell on her son, then was tried in Reggio Emilia in 1946 and sentenced to thirty years plus three in a criminal asylum.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/leonarda-cianciulli-20261218.mp3" type="audio/mpeg" length="795648"/>
