@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Lord Byron Defended the Luddites in Parliament</title>
+      <description>On 27 February 1812, Lord Byron's first House of Lords speech opposed a death penalty for Nottinghamshire Luddite frame breakers.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/lord-byron-20261218.mp3" type="audio/mpeg" length="624768"/>
+      <guid isPermaLink="false">realstory-lord-byron-20261218</guid>
+      <pubDate>Fri, 18 Dec 2026 18:45:16 GMT</pubDate>
+      <itunes:duration>39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Florence Nightingale: The Lamp or the School?</title>
       <description>Florence Nightingale is remembered as 'The Lady with the Lamp', but her statistics and her 1860 nursing school tell a bigger story. A short look at what the sources say.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/florence-nightingale-20261218.mp3" type="audio/mpeg" length="638592"/>
