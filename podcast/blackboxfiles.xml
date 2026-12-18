@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Doors Opened. Then the Cabin Ignited. (Air Canada 797)</title>
+      <description>On 2 June 1983, an Air Canada DC-9 made an emergency landing in Cincinnati after an in-flight fire. The NTSB never determined where the fire began, and the accident led to new safety requirements. Based on the NTSB findings as summarized in a reference article.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/air-canada-flight-797-20261218.mp3" type="audio/mpeg" length="807552"/>
+      <guid isPermaLink="false">aviation-air-canada-flight-797-20261218</guid>
+      <pubDate>Fri, 18 Dec 2026 18:31:42 GMT</pubDate>
+      <itunes:duration>50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Black Box Showed Twice the Speed Limit</title>
       <description>On 24 July 2013, an Alvia high-speed train derailed on a curve near Santiago de Compostela. The data recorder showed the train was travelling at more than double the posted limit. Seventy-nine people died.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/santiago-de-compostela-derailment-20261218.mp3" type="audio/mpeg" length="730752"/>
