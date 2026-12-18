@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>STS-1: John Young Overruled Two Proposals Before First Shuttle Flight</title>
+      <description>Before Columbia's first flight on April 12, 1981, a suborbital Dakar landing and a return-to-launch-site abort test were proposed. Commander John Young overruled both, and STS-1 flew as the first orbital mission.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/sts-1-20261218.mp3" type="audio/mpeg" length="681216"/>
+      <guid isPermaLink="false">space-sts-1-20261218</guid>
+      <pubDate>Fri, 18 Dec 2026 01:27:09 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Opportunity: The Mars Rover Built for 90 Sols</title>
       <description>NASA's Opportunity rover was designed for 90 sols and worked 5,111 after landing in 2004. It went silent during a planetary dust storm in 2018, and the sources say the cause is unresolved: catastrophic failure or dust-covered panels. Images are archive views from the mission and a planet montage, not the storm.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/opportunity-rover-20261217.mp3" type="audio/mpeg" length="672000"/>
