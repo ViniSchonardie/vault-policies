@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Siberian Traps: Basalt Covering 7 Million km² of Siberia</title>
+      <description>The Siberian Traps are a vast region of basalt in Russia, left by a flood basalt event that spanned the Permian–Triassic boundary. This Short covers the area, duration and the extinction link, which scientists describe as believed rather than proven in the cited text.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/siberian-traps-20261218.mp3" type="audio/mpeg" length="761472"/>
+      <guid isPermaLink="false">prehistoric-siberian-traps-20261218</guid>
+      <pubDate>Fri, 18 Dec 2026 17:19:43 GMT</pubDate>
+      <itunes:duration>48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Small-Brained Human That Lasted Too Late</title>
       <description>Homo naledi, found in 2013 in South Africa's Rising Star Cave system, had a cranial capacity of 465–610 cm3 yet dates to 335,000–236,000 years ago. Dates and classification are estimates. Based on one reference text.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/homo-naledi-20261218.mp3" type="audio/mpeg" length="768768"/>
