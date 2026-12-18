@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Doping in Russia: The Data Tampering That Got a 4-Year Ban</title>
+      <description>WADA banned Russia from major sporting events in 2019 for tampering with doping-related reports. The Court of Arbitration for Sport later cut the ban to two years, and the IOC lifted its suspension in May 2026.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/doping-in-russia-20261218.mp3" type="audio/mpeg" length="739968"/>
+      <guid isPermaLink="false">sportscrime-doping-in-russia-20261218</guid>
+      <pubDate>Fri, 18 Dec 2026 01:55:39 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>1919 World Series: Eight White Sox Banned in 1921, Lifted in 2025</title>
       <description>After the 1919 World Series, eight White Sox players were banned from organized baseball in August 1921 despite being acquitted of criminal charges. Commissioner Rob Manfred lifted all permanent bans in 2025.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/1919-world-series-20261217.mp3" type="audio/mpeg" length="710784"/>
