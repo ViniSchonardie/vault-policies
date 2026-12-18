@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Oscar Pistorius Trial: Culpable Homicide Overturned to Murder</title>
+      <description>The 2014 Pretoria trial of Oscar Pistorius for the killing of Reeva Steenkamp: a judge-only trial, a culpable homicide verdict, and appeals that led to a murder conviction and a 15-year sentence.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/trial-of-oscar-pistorius-20261218.mp3" type="audio/mpeg" length="766464"/>
+      <guid isPermaLink="false">sportscrime-trial-of-oscar-pistorius-20261218</guid>
+      <pubDate>Fri, 18 Dec 2026 19:54:35 GMT</pubDate>
+      <itunes:duration>48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Meldonium: The Heart Drug WADA Banned on 1 January 2016</title>
       <description>Meldonium, a heart drug developed in Soviet Latvia in 1970, has been on the WADA banned list since 1 January 2016, and numerous athletes have since been suspended or disqualified.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/meldonium-20261218.mp3" type="audio/mpeg" length="806400"/>
