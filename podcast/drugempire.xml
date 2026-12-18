@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Gulf Cartel: The Secret 2003 Capture of Cárdenas Guillén</title>
+      <description>In 2003, Mexican forces captured Gulf Cartel figure Osiel Cárdenas Guillén in Matamoros after a six-month operation known to only three officials. Sent to La Palma prison, he was still believed to be giving orders. He was later extradited to the United States and sentenced to 25 years.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/gulf-cartel-20261218.mp3" type="audio/mpeg" length="709248"/>
+      <guid isPermaLink="false">drugempire-gulf-cartel-20261218</guid>
+      <pubDate>Fri, 18 Dec 2026 01:33:44 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Colombian Conflict: 220,000 Dead, Most Were Civilians</title>
       <description>A study by Colombia's National Centre for Historical Memory counted who died and who was displaced in the Colombian conflict, and a Special Unit now searches for the missing.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/colombian-conflict-20261217.mp3" type="audio/mpeg" length="848640"/>
