@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Battle of the Somme: Planned French-Led, Then Verdun Changed It</title>
+      <description>The Somme offensive was agreed at Chantilly in December 1915 with the French army taking the main part. Verdun diverted French divisions, and the British attack became the principal effort. Casualty figures are from the reference.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/battle-of-the-somme-20261218.mp3" type="audio/mpeg" length="895872"/>
+      <guid isPermaLink="false">warvault-battle-of-the-somme-20261218</guid>
+      <pubDate>Fri, 18 Dec 2026 13:51:22 GMT</pubDate>
+      <itunes:duration>56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Srebrenica Exchange: 5,000 People for 14 Peacekeepers</title>
       <description>On 13 July 1995, Dutch peacekeepers handed over some 5,000 Muslims sheltering at their base in exchange for 14 held peacekeepers. Later rulings and resignations followed. This Short reports the documented record without claiming that one decision alone caused the outcome.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/srebrenica-massacre-20261218.mp3" type="audio/mpeg" length="884736"/>
