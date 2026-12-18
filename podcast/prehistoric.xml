@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>The Reptile That Looked Like a Dolphin</title>
+      <description>Ichthyosaurs resembled fish and dolphins but were marine reptiles. The source describes flippers, fins, teeth, convergent evolution and a Late Cretaceous extinction around 94 million years ago. Distinguishes specimens from artist drawings.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/ichthyosauria-20261218.mp3" type="audio/mpeg" length="638592"/>
+      <guid isPermaLink="false">prehistoric-ichthyosauria-20261218</guid>
+      <pubDate>Fri, 18 Dec 2026 01:21:47 GMT</pubDate>
+      <itunes:duration>40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Apatosaurus: The Skull That Fooled Paleontologists</title>
       <description>From a miner's 1877 find in Colorado to the 1909 discovery that corrected the skull, this Short follows how Apatosaurus was misunderstood. Based on a reference article; the 19th-century figures and museum mounts are illustrations or modern displays, and the life restoration is speculative.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/apatosaurus-20261217.mp3" type="audio/mpeg" length="716544"/>
