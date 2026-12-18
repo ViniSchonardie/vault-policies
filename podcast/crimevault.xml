@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Diogo Alves: Aqueduct Killer Legend vs. the Legal Record</title>
+      <description>Diogo Alves was executed in Portugal in 1841 in a robbery-murder case with five dead. The cited reference says the 'Aqueduct Murderer' reputation is not supported by contemporary legal evidence, and a 2025 investigation says he was never tried or charged for those alleged crimes.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/diogo-alves-20261218.mp3" type="audio/mpeg" length="744192"/>
+      <guid isPermaLink="false">crime-diogo-alves-20261218</guid>
+      <pubDate>Fri, 18 Dec 2026 01:08:42 GMT</pubDate>
+      <itunes:duration>47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2021 Kabul airport attack: Scouting Admission, Jurors Split</title>
       <description>A man admitted scouting a route near Kabul airport for an attacker. A jury still could not agree he was responsible for the bombing. Based on a U.S. Justice Department release and a secondary summary.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/2021-kabul-airport-attack-20261217.mp3" type="audio/mpeg" length="830976"/>
