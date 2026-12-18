@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Florence Nightingale: The Lamp or the School?</title>
+      <description>Florence Nightingale is remembered as 'The Lady with the Lamp', but her statistics and her 1860 nursing school tell a bigger story. A short look at what the sources say.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/florence-nightingale-20261218.mp3" type="audio/mpeg" length="638592"/>
+      <guid isPermaLink="false">realstory-florence-nightingale-20261218</guid>
+      <pubDate>Fri, 18 Dec 2026 14:46:30 GMT</pubDate>
+      <itunes:duration>40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Edmund Hillary's Quieter Climb After Everest: Nepal Schools</title>
       <description>Edmund Hillary reached Everest's summit in 1953, then from 1960 devoted himself to the Sherpa people through the Himalayan Trust, which he established.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/edmund-hillary-20261218.mp3" type="audio/mpeg" length="655872"/>
