@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Srebrenica Exchange: 5,000 People for 14 Peacekeepers</title>
+      <description>On 13 July 1995, Dutch peacekeepers handed over some 5,000 Muslims sheltering at their base in exchange for 14 held peacekeepers. Later rulings and resignations followed. This Short reports the documented record without claiming that one decision alone caused the outcome.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/srebrenica-massacre-20261218.mp3" type="audio/mpeg" length="884736"/>
+      <guid isPermaLink="false">warvault-srebrenica-massacre-20261218</guid>
+      <pubDate>Fri, 18 Dec 2026 01:49:16 GMT</pubDate>
+      <itunes:duration>55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Constantinople 1453: The Plunder Mehmed Halted</title>
       <description>After the city fell on 29 May 1453, Mehmed II promised three days of plunder. Later sources say he halted it on the first day. Images are later paintings, a chronicle illustration and a modern wall photo, not eyewitness images of the events.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/fall-of-constantinople-20261217.mp3" type="audio/mpeg" length="620160"/>
