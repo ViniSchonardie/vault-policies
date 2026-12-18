@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Meldonium: The Heart Drug WADA Banned on 1 January 2016</title>
+      <description>Meldonium, a heart drug developed in Soviet Latvia in 1970, has been on the WADA banned list since 1 January 2016, and numerous athletes have since been suspended or disqualified.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/meldonium-20261218.mp3" type="audio/mpeg" length="806400"/>
+      <guid isPermaLink="false">sportscrime-meldonium-20261218</guid>
+      <pubDate>Fri, 18 Dec 2026 15:53:34 GMT</pubDate>
+      <itunes:duration>50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Doping in Russia: The Data Tampering That Got a 4-Year Ban</title>
       <description>WADA banned Russia from major sporting events in 2019 for tampering with doping-related reports. The Court of Arbitration for Sport later cut the ban to two years, and the IOC lifted its suspension in May 2026.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/doping-in-russia-20261218.mp3" type="audio/mpeg" length="739968"/>
