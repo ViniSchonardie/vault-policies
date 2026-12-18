@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Black Box Showed Twice the Speed Limit</title>
+      <description>On 24 July 2013, an Alvia high-speed train derailed on a curve near Santiago de Compostela. The data recorder showed the train was travelling at more than double the posted limit. Seventy-nine people died.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/santiago-de-compostela-derailment-20261218.mp3" type="audio/mpeg" length="730752"/>
+      <guid isPermaLink="false">aviation-santiago-de-compostela-derailment-20261218</guid>
+      <pubDate>Fri, 18 Dec 2026 14:29:28 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Rudder Gap in USAir Flight 427</title>
       <description>USAir Flight 427 crashed near Pittsburgh on September 8, 1994. The NTSB found the rudder malfunctioned, and the recorder did not capture rudder position. Based on one reference text; the FAA disagreed with the NTSB verdict.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/usair-flight-427-20261218.mp3" type="audio/mpeg" length="734208"/>
