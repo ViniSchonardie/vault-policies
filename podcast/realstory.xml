@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Edmund Hillary's Quieter Climb After Everest: Nepal Schools</title>
+      <description>Edmund Hillary reached Everest's summit in 1953, then from 1960 devoted himself to the Sherpa people through the Himalayan Trust, which he established.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/edmund-hillary-20261218.mp3" type="audio/mpeg" length="655872"/>
+      <guid isPermaLink="false">realstory-edmund-hillary-20261218</guid>
+      <pubDate>Fri, 18 Dec 2026 01:44:42 GMT</pubDate>
+      <itunes:duration>41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Blackbeard's Prize Money: Paid Four Years After His Death</title>
       <description>After Blackbeard was killed at Ocracoke Inlet in 1718, his seized loot was auctioned and the capture prize was split and paid years later. Based on one reference text.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/blackbeard-20261217.mp3" type="audio/mpeg" length="650880"/>
