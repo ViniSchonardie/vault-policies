@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>2021 Kazan school attack: Guilty Plea, Life Term, Ruble Claims</title>
+      <description>On May 11, 2021, a shooting and bombing hit a school in Kazan. The 19-year-old attacker pleaded guilty the next day and was sentenced to life in April 2023. In January 2025, bailiffs began collecting 23 million rubles for victims' claims.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/2021-kazan-school-attack-20261219.mp3" type="audio/mpeg" length="835584"/>
+      <guid isPermaLink="false">crime-2021-kazan-school-attack-20261219</guid>
+      <pubDate>Sat, 19 Dec 2026 01:08:13 GMT</pubDate>
+      <itunes:duration>52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Gordon Cummins: Blackout Ripper's Trial Restarted Over Wrong Exhibits</title>
       <description>Gordon Cummins, the Blackout Ripper, was tried at the Old Bailey in April 1942; the first jury was excused over exhibits from the wrong murder. He was hanged on 25 June 1942. Images are archive context.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/gordon-cummins-20261218.mp3" type="audio/mpeg" length="792576"/>
