@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Henry Ford Couldn't Read a Blueprint</title>
+      <description>Henry Ford fancied himself an engineering genius but could not read a blueprint. A look at who designed the Model A, based on one reference account.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/henry-ford-20261219.mp3" type="audio/mpeg" length="615936"/>
+      <guid isPermaLink="false">realstory-henry-ford-20261219</guid>
+      <pubDate>Sat, 19 Dec 2026 14:46:13 GMT</pubDate>
+      <itunes:duration>38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Constantine the Great's Gold Solidus Lasted Seven Centuries</title>
       <description>Constantine the Great introduced the gold solidus, a coin struck in similar weight and purity for seven centuries, alongside wider reforms to government and the army.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/constantine-the-great-20261219.mp3" type="audio/mpeg" length="731136"/>
