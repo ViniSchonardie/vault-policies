@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Cuckoo Wasps Lay Eggs in Other Wasps' Nests</title>
+      <description>A cuckoo wasp lays its eggs in the nests of other wasps. This Short compares that behavior with social, solitary and parasitoid wasps.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/wasp-20261219.mp3" type="audio/mpeg" length="690432"/>
+      <guid isPermaLink="false">nature-wasp-20261219</guid>
+      <pubDate>Sat, 19 Dec 2026 12:18:37 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Stingray Tenting: How It Pulls Prey Under Its Body</title>
       <description>Benthic stingrays ambush prey by pressing their fins to the bottom and raising their heads, creating suction that draws prey underneath the body. Photos show the species, not the behavior itself.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/stingray-20261219.mp3" type="audio/mpeg" length="664320"/>
