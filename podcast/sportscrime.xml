@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Hincapie's Three Disqualified Tours</title>
+      <description>George Hincapie admitted doping in 2012, accepted a six-month ban and lost results and three Tour de France finishes.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/george-hincapie-20261219.mp3" type="audio/mpeg" length="721152"/>
+      <guid isPermaLink="false">sportscrime-george-hincapie-20261219</guid>
+      <pubDate>Sat, 19 Dec 2026 19:55:04 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Yelena Isinbayeva: the Rio 2016 ban that ended her farewell</title>
       <description>Pole vault great Yelena Isinbayeva was banned from Rio 2016 after revelations of Russia's state-sponsored doping programme, ending her hopes of an Olympic farewell.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/yelena-isinbayeva-20261219.mp3" type="audio/mpeg" length="826368"/>
