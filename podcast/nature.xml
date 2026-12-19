@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Stingray Tenting: How It Pulls Prey Under Its Body</title>
+      <description>Benthic stingrays ambush prey by pressing their fins to the bottom and raising their heads, creating suction that draws prey underneath the body. Photos show the species, not the behavior itself.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/stingray-20261219.mp3" type="audio/mpeg" length="664320"/>
+      <guid isPermaLink="false">nature-stingray-20261219</guid>
+      <pubDate>Sat, 19 Dec 2026 01:17:46 GMT</pubDate>
+      <itunes:duration>42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Gharial Swallows Stones: Digestion or Buoyancy?</title>
       <description>A gharial shot in the Sharda River in 1910 held about 4.5 kg of stones. Observers think gharials swallow stones as gastroliths, probably to aid digestion or regulate buoyancy.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/gharial-20261218.mp3" type="audio/mpeg" length="673152"/>
