@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Hidden Condition Found After the Staines Crash</title>
+      <description>After the 18 June 1972 Staines crash, a pathologist reported a heart condition in the captain. The public inquiry's recommendations changed British cockpit recording rules.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/british-european-airways-flight-548-20261219.mp3" type="audio/mpeg" length="686976"/>
+      <guid isPermaLink="false">aviation-british-european-airways-flight-548-20261219</guid>
+      <pubDate>Sat, 19 Dec 2026 14:29:11 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Flight SQ006: Who Owns the Blame?</title>
       <description>On 31 October 2000 a Singapore Airlines Boeing 747-400 crashed into construction equipment during a typhoon near Taipei. Taiwan's investigators emphasised crew error, while Singapore's Ministry of Transport pointed to air traffic control and airport infrastructure. This Short presents both findings as reported.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/singapore-airlines-flight-006-20261219.mp3" type="audio/mpeg" length="695808"/>
