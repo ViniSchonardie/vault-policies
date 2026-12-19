@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Falcone's Maxi Trial: Buscetta, the First Boss to Turn Informant</title>
+      <description>Giovanni Falcone led the Maxi Trial prosecution in Palermo. Tommaso Buscetta, the first Sicilian Mafia boss to become an informant, was one of its most important factors, but his claim of a single organisation drew doubts.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/giovanni-falcone-20261219.mp3" type="audio/mpeg" length="705024"/>
+      <guid isPermaLink="false">drugempire-giovanni-falcone-20261219</guid>
+      <pubDate>Sat, 19 Dec 2026 01:33:58 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Tijuana Cartel: Francisco Arellano Félix's Life Sentence Was Cut</title>
       <description>Sentences handed to Arellano Félix family members and the cartel's later fracture, based on a secondary reference summary.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/tijuana-cartel-20261218.mp3" type="audio/mpeg" length="816384"/>
