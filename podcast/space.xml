@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Harrison Schmitt: The Only Professional Scientist on the Moon</title>
+      <description>Geologist Harrison Schmitt flew on Apollo 17 in December 1972 and remains the only professional scientist to have landed on the Moon. The Reagan photo is undated context.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/harrison-schmitt-20261219.mp3" type="audio/mpeg" length="744960"/>
+      <guid isPermaLink="false">space-harrison-schmitt-20261219</guid>
+      <pubDate>Sat, 19 Dec 2026 13:27:06 GMT</pubDate>
+      <itunes:duration>47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Lisa Nowak: Discovery Robot Arm Astronaut to 2007 Arrest</title>
       <description>Lisa Nowak operated robotic arms on STS-121 in 2006. In 2007 she was arrested in Orlando, later pleaded guilty to felony burglary of a car and misdemeanor battery, and lost her NASA assignment.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/lisa-nowak-20261219.mp3" type="audio/mpeg" length="799872"/>
