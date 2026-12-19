@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Iwo Jima: The Island Pratt Called Useless</title>
+      <description>Why the US chose to take Iwo Jima in 1945, what earlier Pacific battles suggested, what it cost, and how a retired admiral judged the island's value.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/battle-of-iwo-jima-20261219.mp3" type="audio/mpeg" length="821376"/>
+      <guid isPermaLink="false">warvault-battle-of-iwo-jima-20261219</guid>
+      <pubDate>Sat, 19 Dec 2026 17:51:00 GMT</pubDate>
+      <itunes:duration>51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Midnight Britain Split India in Two</title>
       <description>Britain's postwar government decided to end the Raj, and on 14–15 August 1947 British India became two dominions. A short look at what the decision set in motion, using archive maps and photos with dates labeled.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/partition-of-india-20261219.mp3" type="audio/mpeg" length="671616"/>
