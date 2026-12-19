@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Constantine the Great's Gold Solidus Lasted Seven Centuries</title>
+      <description>Constantine the Great introduced the gold solidus, a coin struck in similar weight and purity for seven centuries, alongside wider reforms to government and the army.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/constantine-the-great-20261219.mp3" type="audio/mpeg" length="731136"/>
+      <guid isPermaLink="false">realstory-constantine-the-great-20261219</guid>
+      <pubDate>Sat, 19 Dec 2026 01:44:48 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Lord Byron Defended the Luddites in Parliament</title>
       <description>On 27 February 1812, Lord Byron's first House of Lords speech opposed a death penalty for Nottinghamshire Luddite frame breakers.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/lord-byron-20261218.mp3" type="audio/mpeg" length="624768"/>
