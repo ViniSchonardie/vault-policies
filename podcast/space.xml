@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Juno Reached Jupiter on Solar Panels, Not Nuclear Power</title>
+      <description>NASA's Juno is the first outer Solar System probe powered by solar panels instead of radioisotope generators. It entered orbit in 2016, lost one flyby's science to safe mode, and kept exploring Jupiter's moons.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/juno-20261219.mp3" type="audio/mpeg" length="878208"/>
+      <guid isPermaLink="false">space-juno-20261219</guid>
+      <pubDate>Sat, 19 Dec 2026 17:24:22 GMT</pubDate>
+      <itunes:duration>55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Harrison Schmitt: The Only Professional Scientist on the Moon</title>
       <description>Geologist Harrison Schmitt flew on Apollo 17 in December 1972 and remains the only professional scientist to have landed on the Moon. The Reagan photo is undated context.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/harrison-schmitt-20261219.mp3" type="audio/mpeg" length="744960"/>
