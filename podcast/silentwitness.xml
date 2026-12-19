@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Rachel Dyer: The First Bound Novel About the Salem Witch Trials</title>
+      <description>A look at John Neal's 1828 novel Rachel Dyer, kept separate from the historical record. The novel pairs the real George Burroughs with an invented victim, Rachel.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/rachel-dyer-20261219.mp3" type="audio/mpeg" length="710400"/>
+      <guid isPermaLink="false">trials-rachel-dyer-20261219</guid>
+      <pubDate>Sat, 19 Dec 2026 01:42:27 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>George Jacobs: Accused by His Own Granddaughter in Salem</title>
       <description>George Jacobs Sr. was hanged in 1692 after Salem accusations that included his own granddaughter. An 1855 painting, based on her accounts, shows the courtroom moment.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/george-jacobs-salem-witch-trials-20261218.mp3" type="audio/mpeg" length="733824"/>
