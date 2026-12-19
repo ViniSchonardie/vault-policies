@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Krupp Trial: The Nuremberg Case Held by U.S. Military Courts</title>
+      <description>The Krupp trial was the tenth of twelve U.S. military court trials at Nuremberg, concerning forced labour enterprises of the Krupp Group. Sources: reference excerpts on the trial. The cage photos are undated archive images.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/krupp-trial-20261219.mp3" type="audio/mpeg" length="693888"/>
+      <guid isPermaLink="false">trials-krupp-trial-20261219</guid>
+      <pubDate>Sat, 19 Dec 2026 20:39:23 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>United Nations War Crimes Commission: Registered 36,000, Judged None</title>
       <description>The United Nations War Crimes Commission, active 1943 to 1948, registered over 36,000 suspected war criminals and opened over 8,000 cases, yet it advised and coordinated while Allied states held the trials themselves.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/united-nations-war-crimes-commission-20261219.mp3" type="audio/mpeg" length="821760"/>
