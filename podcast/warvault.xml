@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Midnight Britain Split India in Two</title>
+      <description>Britain's postwar government decided to end the Raj, and on 14–15 August 1947 British India became two dominions. A short look at what the decision set in motion, using archive maps and photos with dates labeled.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/partition-of-india-20261219.mp3" type="audio/mpeg" length="671616"/>
+      <guid isPermaLink="false">warvault-partition-of-india-20261219</guid>
+      <pubDate>Sat, 19 Dec 2026 13:50:50 GMT</pubDate>
+      <itunes:duration>42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Operation Overlord: The D-Day Deception Before 6 June 1944</title>
       <description>Before the Normandy landings, the Allies ran Operation Bodyguard to mislead the Germans about the date and location. This Short covers that deception, the 6 June 1944 landings and what followed.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/operation-overlord-20261219.mp3" type="audio/mpeg" length="801024"/>
