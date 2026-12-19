@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Flight SQ006: Who Owns the Blame?</title>
+      <description>On 31 October 2000 a Singapore Airlines Boeing 747-400 crashed into construction equipment during a typhoon near Taipei. Taiwan's investigators emphasised crew error, while Singapore's Ministry of Transport pointed to air traffic control and airport infrastructure. This Short presents both findings as reported.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/singapore-airlines-flight-006-20261219.mp3" type="audio/mpeg" length="695808"/>
+      <guid isPermaLink="false">aviation-singapore-airlines-flight-006-20261219</guid>
+      <pubDate>Sat, 19 Dec 2026 01:30:48 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Doors Opened. Then the Cabin Ignited. (Air Canada 797)</title>
       <description>On 2 June 1983, an Air Canada DC-9 made an emergency landing in Cincinnati after an in-flight fire. The NTSB never determined where the fire began, and the accident led to new safety requirements. Based on the NTSB findings as summarized in a reference article.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/air-canada-flight-797-20261218.mp3" type="audio/mpeg" length="807552"/>
