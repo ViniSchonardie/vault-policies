@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>The Sturgeon Splash Heard Half a Mile Away</title>
+      <description>Many sturgeons leap fully out of the water, with a splash heard half a mile away. Their ancient lineage, feeding, electric sense and the overexploitation that threatens them.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/sturgeon-20261219.mp3" type="audio/mpeg" length="688512"/>
+      <guid isPermaLink="false">nature-sturgeon-20261219</guid>
+      <pubDate>Sat, 19 Dec 2026 17:14:07 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Cuckoo Wasps Lay Eggs in Other Wasps' Nests</title>
       <description>A cuckoo wasp lays its eggs in the nests of other wasps. This Short compares that behavior with social, solitary and parasitoid wasps.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/wasp-20261219.mp3" type="audio/mpeg" length="690432"/>
