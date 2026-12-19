@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>United Nations War Crimes Commission: Registered 36,000, Judged None</title>
+      <description>The United Nations War Crimes Commission, active 1943 to 1948, registered over 36,000 suspected war criminals and opened over 8,000 cases, yet it advised and coordinated while Allied states held the trials themselves.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/united-nations-war-crimes-commission-20261219.mp3" type="audio/mpeg" length="821760"/>
+      <guid isPermaLink="false">trials-united-nations-war-crimes-commission-20261219</guid>
+      <pubDate>Sat, 19 Dec 2026 16:40:30 GMT</pubDate>
+      <itunes:duration>51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Rachel Dyer: The First Bound Novel About the Salem Witch Trials</title>
       <description>A look at John Neal's 1828 novel Rachel Dyer, kept separate from the historical record. The novel pairs the real George Burroughs with an invented victim, Rachel.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/rachel-dyer-20261219.mp3" type="audio/mpeg" length="710400"/>
