@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Khun Sa: How the Opium King Surrendered in 1996</title>
+      <description>Khun Sa, the Golden Triangle's dominant opium warlord, surrendered to the Burmese government in 1996 after the DEA broke his link to foreign brokers. Archive photos are labeled by date.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/khun-sa-20261219.mp3" type="audio/mpeg" length="691200"/>
+      <guid isPermaLink="false">drugempire-khun-sa-20261219</guid>
+      <pubDate>Sat, 19 Dec 2026 19:37:39 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Flamingo Las Vegas: The Original Structure Demolished in 1993</title>
       <description>Flamingo Las Vegas began as a 1945 land purchase, passed through Siegel's costly build in 1946-47, and lost its last original structure in 1993. Dated from the Flamingo reference article.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/flamingo-las-vegas-20261219.mp3" type="audio/mpeg" length="713472"/>
