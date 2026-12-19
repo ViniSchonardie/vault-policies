@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Titanosaurus: India's First Named Dinosaur, Now a Dubious Name</title>
+      <description>Titanosaurus was the first Indian dinosaur named and properly described, but it is now treated as a nomen dubium because the original specimens cannot be distinguished from related animals.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/titanosaurus-20261219.mp3" type="audio/mpeg" length="767232"/>
+      <guid isPermaLink="false">prehistoric-titanosaurus-20261219</guid>
+      <pubDate>Sat, 19 Dec 2026 01:20:37 GMT</pubDate>
+      <itunes:duration>48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Siberian Traps: Basalt Covering 7 Million km² of Siberia</title>
       <description>The Siberian Traps are a vast region of basalt in Russia, left by a flood basalt event that spanned the Permian–Triassic boundary. This Short covers the area, duration and the extinction link, which scientists describe as believed rather than proven in the cited text.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/siberian-traps-20261218.mp3" type="audio/mpeg" length="761472"/>
