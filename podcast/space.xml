@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Lisa Nowak: Discovery Robot Arm Astronaut to 2007 Arrest</title>
+      <description>Lisa Nowak operated robotic arms on STS-121 in 2006. In 2007 she was arrested in Orlando, later pleaded guilty to felony burglary of a car and misdemeanor battery, and lost her NASA assignment.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/lisa-nowak-20261219.mp3" type="audio/mpeg" length="799872"/>
+      <guid isPermaLink="false">space-lisa-nowak-20261219</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:27 GMT</pubDate>
+      <itunes:duration>50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>John Young: Walked on the Moon, Then Flew the Space Shuttle</title>
       <description>John Young is the only astronaut to walk on the Moon and fly the Space Shuttle. He orbited the Moon alone on Apollo 10, commanded Apollo 16, then commanded STS-1 and STS-9.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/john-young-20261218.mp3" type="audio/mpeg" length="788352"/>
