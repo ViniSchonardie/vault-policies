@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Baryonyx: The 1983 Surrey Skeleton That Earned Its Own Family</title>
+      <description>The 1983 Baryonyx skeleton from Surrey, with its roughly 31 cm claw, was first given its own family. Its maturity is still debated. Images mix specimens, mounts and artist reconstructions.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/baryonyx-20261219.mp3" type="audio/mpeg" length="705408"/>
+      <guid isPermaLink="false">prehistoric-baryonyx-20261219</guid>
+      <pubDate>Sat, 19 Dec 2026 12:20:30 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Titanosaurus: India's First Named Dinosaur, Now a Dubious Name</title>
       <description>Titanosaurus was the first Indian dinosaur named and properly described, but it is now treated as a nomen dubium because the original specimens cannot be distinguished from related animals.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/titanosaurus-20261219.mp3" type="audio/mpeg" length="767232"/>
