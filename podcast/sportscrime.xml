@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Edwin Moses: 107 Consecutive Finals in the 400m Hurdles</title>
+      <description>Between 1977 and 1987, Edwin Moses won 107 consecutive finals and 122 consecutive races in the 400 m hurdles.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/edwin-moses-20261220.mp3" type="audio/mpeg" length="786432"/>
+      <guid isPermaLink="false">sportscrime-edwin-moses-20261220</guid>
+      <pubDate>Sun, 20 Dec 2026 15:54:19 GMT</pubDate>
+      <itunes:duration>49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Gregg Williams: Suspended Indefinitely After Saints Bounty Scandal</title>
       <description>Gregg Williams admitted involvement in the New Orleans Saints bounty scandal, known as Bountygate. He was suspended indefinitely from the NFL in March 2012, and the suspension was lifted a year later. Source: Wikipedia.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/gregg-williams-20261220.mp3" type="audio/mpeg" length="686976"/>
