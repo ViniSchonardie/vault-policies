@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Manuel Blanco Romasanta: The Wolf Defence in a Spanish Court</title>
+      <description>In 1853, Manuel Blanco Romasanta admitted thirteen murders but blamed a wolf curse. The court rejected the defence, and Queen Isabella II commuted the sentence so doctors could study the claim. Based on the cited reference text.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/manuel-blanco-romasanta-20261220.mp3" type="audio/mpeg" length="682368"/>
+      <guid isPermaLink="false">crime-manuel-blanco-romasanta-20261220</guid>
+      <pubDate>Sun, 20 Dec 2026 18:07:35 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Cayetano Santos Godino: Presumed Killed Over a Pet Cat</title>
       <description>Cayetano Santos Godino, known as El Petiso Orejudo, was an Argentine serial killer and arsonist. He died at Ushuaia Penitentiary in November 1944, presumably killed by inmates angry that he had killed a pet cat. The source only says presumably.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/cayetano-santos-godino-20261220.mp3" type="audio/mpeg" length="709248"/>
