@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Sakae Menda: Hidden Alibi, Japan's First Death Row Retrial Release</title>
+      <description>Sakae Menda was sentenced to death in Japan in 1950. In 1983, after a retrial, the court acquitted Menda, finding a false confession and undisclosed exculpatory evidence. Menda was the first person released from death row in Japan by retrial. Photos are from a 2007 demonstration in Paris, not from the events described.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/sakae-menda-20261220.mp3" type="audio/mpeg" length="812160"/>
+      <guid isPermaLink="false">trials-sakae-menda-20261220</guid>
+      <pubDate>Sun, 20 Dec 2026 01:42:10 GMT</pubDate>
+      <itunes:duration>51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Krupp Trial: The Nuremberg Case Held by U.S. Military Courts</title>
       <description>The Krupp trial was the tenth of twelve U.S. military court trials at Nuremberg, concerning forced labour enterprises of the Krupp Group. Sources: reference excerpts on the trial. The cage photos are undated archive images.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/krupp-trial-20261219.mp3" type="audio/mpeg" length="693888"/>
