@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Assange's 2006 Essay: The Secrecy Tax</title>
+      <description>In December 2006, the month WikiLeaks posted its first leak, Julian Assange published an essay outlining the thought experiment behind the WikiLeaks strategy. This Short covers only the essay's stated argument, not whether it was later tested or proven. The photos are later archive images, not images of the essay.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/julian-assange-20261220.mp3" type="audio/mpeg" length="654720"/>
+      <guid isPermaLink="false">realstory-julian-assange-20261220</guid>
+      <pubDate>Sun, 20 Dec 2026 18:45:52 GMT</pubDate>
+      <itunes:duration>41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Von Braun: Rocket Pioneer, Nazi Party Member</title>
       <description>A short look at two documented chapters of Wernher von Braun's career: German wartime rocket work with Nazi Party and Allgemeine SS membership, and the later American missile and NASA work. Based on a single reference article; some historians' views are attributed as such.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/wernher-von-braun-20261220.mp3" type="audio/mpeg" length="772992"/>
