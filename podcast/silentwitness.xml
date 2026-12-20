@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Mock Trial: How Lawyers Rehearse Real Cases With Volunteers</title>
+      <description>What a mock trial is, how it differs from moot court, and how attorneys and students use it. Based on a general reference description, not a single case.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/mock-trial-20261220.mp3" type="audio/mpeg" length="772608"/>
+      <guid isPermaLink="false">trials-mock-trial-20261220</guid>
+      <pubDate>Sun, 20 Dec 2026 20:43:59 GMT</pubDate>
+      <itunes:duration>48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Pietermaritzburg Treason Trial: Charges Dropped Against 12 of 16</title>
       <description>In 1985, apartheid South Africa charged 16 leaders of the UDF and affiliated organisations with high treason. Charges against 12 were dropped in December 1985, and the remaining four trade unionists were freed in June 1986. Images are context only: mid-1980s and 1989 protest photos and an old Pietermaritzburg court building.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/pietermaritzburg-treason-trial-20261220.mp3" type="audio/mpeg" length="840576"/>
