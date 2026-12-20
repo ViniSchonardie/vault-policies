@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>The Irish Elk's Record-Breaking Antlers</title>
+      <description>The Irish elk carried the largest antlers known for any deer. This Short separates measured specimens from species-level estimates and from museum and artist reconstructions.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/irish-elk-20261220.mp3" type="audio/mpeg" length="628608"/>
+      <guid isPermaLink="false">prehistoric-irish-elk-20261220</guid>
+      <pubDate>Sun, 20 Dec 2026 12:21:06 GMT</pubDate>
+      <itunes:duration>39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Paraceratherium: A Giant Whose Size Is Still Debated</title>
       <description>Paraceratherium was among the largest land mammals, yet incomplete fossils keep its size estimates in dispute. Based on a reference article summary.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/paraceratherium-20261220.mp3" type="audio/mpeg" length="693888"/>
