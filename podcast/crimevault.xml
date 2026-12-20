@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Cayetano Santos Godino: Presumed Killed Over a Pet Cat</title>
+      <description>Cayetano Santos Godino, known as El Petiso Orejudo, was an Argentine serial killer and arsonist. He died at Ushuaia Penitentiary in November 1944, presumably killed by inmates angry that he had killed a pet cat. The source only says presumably.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/cayetano-santos-godino-20261220.mp3" type="audio/mpeg" length="709248"/>
+      <guid isPermaLink="false">crime-cayetano-santos-godino-20261220</guid>
+      <pubDate>Sun, 20 Dec 2026 13:11:36 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>John Straffen: Eight-Minute Hearing That Ruled Him Unfit to Plead</title>
       <description>John Straffen's October 1951 Taunton hearing lasted eight minutes with one witness and ended with him ruled unfit to plead. After his April 1952 escape from Broadmoor he was tried, convicted, reprieved, and died in prison in 2007.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/john-straffen-20261220.mp3" type="audio/mpeg" length="723840"/>
