@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Toyohiro Akiyama: First Journalist to Report From Space</title>
+      <description>In December 1990, Japanese television journalist Toyohiro Akiyama spent seven days aboard Mir and became the first journalist to report from outer space.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/toyohiro-akiyama-20261220.mp3" type="audio/mpeg" length="543744"/>
+      <guid isPermaLink="false">space-toyohiro-akiyama-20261220</guid>
+      <pubDate>Sun, 20 Dec 2026 13:29:40 GMT</pubDate>
+      <itunes:duration>34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Mars Reconnaissance Orbiter: Pure Water Ice in Fresh Craters</title>
       <description>NASA's Mars Reconnaissance Orbiter launched in 2005 and, by July 2023, had returned over 450 terabits of data and found pure water ice in new craters. It also relays data for surface missions.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/mars-reconnaissance-orbiter-20261220.mp3" type="audio/mpeg" length="683136"/>
