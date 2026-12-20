@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Detroit Partnership: The Five Men Who Led It, and Its Reach</title>
+      <description>The five leaders named in the record behind Detroit's modern Partnership, and how far its influence reached, from labor unions and waste removal to heroin distribution and Las Vegas casino skimming.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/detroit-partnership-20261220.mp3" type="audio/mpeg" length="778752"/>
+      <guid isPermaLink="false">drugempire-detroit-partnership-20261220</guid>
+      <pubDate>Sun, 20 Dec 2026 19:37:16 GMT</pubDate>
+      <itunes:duration>49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Philippine Drug War: 6,252 Official Deaths vs. 30,000 Estimated</title>
       <description>The Philippine government's official tally of drug suspects killed versus the much higher estimates from rights groups and academics, plus Amnesty's 2017 findings, the Palace denial and a 2024 police conviction. Based on a secondary reference summary.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/philippine-drug-war-20261220.mp3" type="audio/mpeg" length="869760"/>
