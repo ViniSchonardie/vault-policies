@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Rosa Parks Was Not the First to Refuse</title>
+      <description>Before Rosa Parks's 1955 arrest, others in Montgomery had refused to surrender bus seats. This short covers her NAACP background, the search for a test case, and the 381-day boycott, based on a single reference article.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/rosa-parks-20261220.mp3" type="audio/mpeg" length="759936"/>
+      <guid isPermaLink="false">realstory-rosa-parks-20261220</guid>
+      <pubDate>Sun, 20 Dec 2026 01:44:29 GMT</pubDate>
+      <itunes:duration>47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Buchanan Intervened in Dred Scott Before Taking Office</title>
       <description>James Buchanan intervened in Dred Scott v. Sandford before his inauguration, and the pro-slavery verdict was released two days after he took office. Based on a general reference article.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/james-buchanan-20261219.mp3" type="audio/mpeg" length="632832"/>
