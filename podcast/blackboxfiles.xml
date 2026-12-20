@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Fuel Question Behind Lin Biao's Crash</title>
+      <description>In September 1971 a Trident carrying Lin Biao crashed near Öndörkhaan, Mongolia, killing all nine aboard. The Chinese government said the plane was under-fueled; classified Soviet investigations said it had enough fuel to reach the USSR. The Trident image shows the same type, not the crash aircraft.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/september-13-incident-20261220.mp3" type="audio/mpeg" length="657024"/>
+      <guid isPermaLink="false">aviation-september-13-incident-20261220</guid>
+      <pubDate>Sun, 20 Dec 2026 14:30:26 GMT</pubDate>
+      <itunes:duration>41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Thin Ice Debate Behind Arrow Air 1285</title>
       <description>Arrow Air Flight 1285R crashed after takeoff from Gander on 12 December 1985. The Canadian Aviation Safety Board named ice as the most probable cause, a minority disagreed, and the dispute is documented to have delayed de-icing changes.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/arrow-air-flight-1285r-20261220.mp3" type="audio/mpeg" length="724992"/>
