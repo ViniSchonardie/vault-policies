@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Toxoplasma gondii: infected rats show less aversion to cat urine</title>
+      <description>Rats infected with the parasite Toxoplasma gondii show a decreased aversion to cat urine. Researchers think this is an adaptation, since cats are the only known hosts where it reproduces sexually. Links to human behavior are debated.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/toxoplasma-gondii-20261220.mp3" type="audio/mpeg" length="662400"/>
+      <guid isPermaLink="false">nature-toxoplasma-gondii-20261220</guid>
+      <pubDate>Sun, 20 Dec 2026 17:20:43 GMT</pubDate>
+      <itunes:duration>41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Box Jellyfish Hunting Trick: Sink, Then Wait</title>
       <description>According to the source, the majority of box jellyfish feed by extending their tentacles, accelerating upward, flipping upside-down and stopping, then sinking until prey is entangled. The source gives swimming speeds of 1.5 to 2 metres per second. Images are an 1880 illustration, a Queensland net photo from 2003, and a sea wasp image.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/box-jellyfish-20261220.mp3" type="audio/mpeg" length="612864"/>
