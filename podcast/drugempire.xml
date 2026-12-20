@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Philippine Drug War: 6,252 Official Deaths vs. 30,000 Estimated</title>
+      <description>The Philippine government's official tally of drug suspects killed versus the much higher estimates from rights groups and academics, plus Amnesty's 2017 findings, the Palace denial and a 2024 police conviction. Based on a secondary reference summary.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/philippine-drug-war-20261220.mp3" type="audio/mpeg" length="869760"/>
+      <guid isPermaLink="false">drugempire-philippine-drug-war-20261220</guid>
+      <pubDate>Sun, 20 Dec 2026 15:34:41 GMT</pubDate>
+      <itunes:duration>54</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Crack Epidemic: How the 1986 100-to-1 Sentencing Law Worked</title>
       <description>A look at the 1986 federal law that set a 100-to-1 sentencing gap between crack and powder cocaine, the criticism of it, the 2010 Fair Sentencing Act, and the imprisonment data from 2012.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/crack-epidemic-in-the-united-states-20261220.mp3" type="audio/mpeg" length="858240"/>
