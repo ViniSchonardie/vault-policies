@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>The Titan Crater Dragonfly Is Heading For</title>
+      <description>Cassini infrared measurements showed brightness near Titan's Selk crater. NASA's Dragonfly rotorcraft is planned to go there and study its organics and past liquid water.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/titan-dragonfly-20261220.mp3" type="audio/mpeg" length="664704"/>
+      <guid isPermaLink="false">space-titan-dragonfly-20261220</guid>
+      <pubDate>Sun, 20 Dec 2026 17:26:17 GMT</pubDate>
+      <itunes:duration>42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Toyohiro Akiyama: First Journalist to Report From Space</title>
       <description>In December 1990, Japanese television journalist Toyohiro Akiyama spent seven days aboard Mir and became the first journalist to report from outer space.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/toyohiro-akiyama-20261220.mp3" type="audio/mpeg" length="543744"/>
