@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Astana: New Management, Same Ethics</title>
+      <description>After a doping scandal involving Alexander Vinokourov, Astana's management was terminated for 2008. Under Johan Bruyneel the team's ethics did not improve, and turmoil followed in 2009.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/xds-astana-team-20261220.mp3" type="audio/mpeg" length="656256"/>
+      <guid isPermaLink="false">sportscrime-xds-astana-team-20261220</guid>
+      <pubDate>Sun, 20 Dec 2026 19:54:18 GMT</pubDate>
+      <itunes:duration>41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Edwin Moses: 107 Consecutive Finals in the 400m Hurdles</title>
       <description>Between 1977 and 1987, Edwin Moses won 107 consecutive finals and 122 consecutive races in the 400 m hurdles.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/edwin-moses-20261220.mp3" type="audio/mpeg" length="786432"/>
