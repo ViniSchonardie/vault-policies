@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Gregg Williams: Suspended Indefinitely After Saints Bounty Scandal</title>
+      <description>Gregg Williams admitted involvement in the New Orleans Saints bounty scandal, known as Bountygate. He was suspended indefinitely from the NFL in March 2012, and the suspension was lifted a year later. Source: Wikipedia.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/gregg-williams-20261220.mp3" type="audio/mpeg" length="686976"/>
+      <guid isPermaLink="false">sportscrime-gregg-williams-20261220</guid>
+      <pubDate>Sun, 20 Dec 2026 01:54:53 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Hincapie's Three Disqualified Tours</title>
       <description>George Hincapie admitted doping in 2012, accepted a six-month ban and lost results and three Tour de France finishes.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/george-hincapie-20261219.mp3" type="audio/mpeg" length="721152"/>
