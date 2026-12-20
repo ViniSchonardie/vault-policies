@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Fossa: How Madagascar’s Climber Goes Down Headfirst</title>
+      <description>The Madagascar fossa uses its ankles and claws to climb down a tree headfirst. Its long tail helps with a different job: balancing between branches.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/fossa-animal-20261220.mp3" type="audio/mpeg" length="564480"/>
+      <guid isPermaLink="false">nature-fossa-animal-20261220</guid>
+      <pubDate>Sun, 20 Dec 2026 01:16:29 GMT</pubDate>
+      <itunes:duration>35</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Sturgeon Splash Heard Half a Mile Away</title>
       <description>Many sturgeons leap fully out of the water, with a splash heard half a mile away. Their ancient lineage, feeding, electric sense and the overexploitation that threatens them.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/sturgeon-20261219.mp3" type="audio/mpeg" length="688512"/>
