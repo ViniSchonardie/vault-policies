@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>The Box Jellyfish Hunting Trick: Sink, Then Wait</title>
+      <description>According to the source, the majority of box jellyfish feed by extending their tentacles, accelerating upward, flipping upside-down and stopping, then sinking until prey is entangled. The source gives swimming speeds of 1.5 to 2 metres per second. Images are an 1880 illustration, a Queensland net photo from 2003, and a sea wasp image.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/box-jellyfish-20261220.mp3" type="audio/mpeg" length="612864"/>
+      <guid isPermaLink="false">nature-box-jellyfish-20261220</guid>
+      <pubDate>Sun, 20 Dec 2026 12:19:11 GMT</pubDate>
+      <itunes:duration>38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Fossa: How Madagascar’s Climber Goes Down Headfirst</title>
       <description>The Madagascar fossa uses its ankles and claws to climb down a tree headfirst. Its long tail helps with a different job: balancing between branches.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/fossa-animal-20261220.mp3" type="audio/mpeg" length="564480"/>
