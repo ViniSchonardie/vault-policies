@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>The Giant Flower With No Stems, Leaves or Roots</title>
+      <description>Rafflesia is a parasitic flower that lives inside Tetrastigma vines and shows itself only when it blooms.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/rafflesia-20261221.mp3" type="audio/mpeg" length="712320"/>
+      <guid isPermaLink="false">nature-rafflesia-20261221</guid>
+      <pubDate>Mon, 21 Dec 2026 01:22:48 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Toxoplasma gondii: infected rats show less aversion to cat urine</title>
       <description>Rats infected with the parasite Toxoplasma gondii show a decreased aversion to cat urine. Researchers think this is an adaptation, since cats are the only known hosts where it reproduces sexually. Links to human behavior are debated.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/toxoplasma-gondii-20261220.mp3" type="audio/mpeg" length="662400"/>
