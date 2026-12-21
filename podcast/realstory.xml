@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Harriet Tubman Escaped in 1849, Then Went Back for Her Family</title>
+      <description>After escaping to Philadelphia in 1849, Harriet Tubman returned to Maryland to rescue her family and guided dozens of others to freedom.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/harriet-tubman-20261221.mp3" type="audio/mpeg" length="740352"/>
+      <guid isPermaLink="false">realstory-harriet-tubman-20261221</guid>
+      <pubDate>Mon, 21 Dec 2026 01:50:06 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Assange's 2006 Essay: The Secrecy Tax</title>
       <description>In December 2006, the month WikiLeaks posted its first leak, Julian Assange published an essay outlining the thought experiment behind the WikiLeaks strategy. This Short covers only the essay's stated argument, not whether it was later tested or proven. The photos are later archive images, not images of the essay.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/julian-assange-20261220.mp3" type="audio/mpeg" length="654720"/>
