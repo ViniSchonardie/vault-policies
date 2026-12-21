@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Gerald Parker: The Husband Who Served 16 Years for His Attack</title>
+      <description>Kevin Lee Green was falsely convicted of an attack later confirmed to be Gerald Parker's. Parker confessed, was convicted in 1998 and sentenced to death in 1999.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/gerald-parker-20261221.mp3" type="audio/mpeg" length="686208"/>
+      <guid isPermaLink="false">crime-gerald-parker-20261221</guid>
+      <pubDate>Mon, 21 Dec 2026 13:14:06 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2017 Tehran attacks: Iran Blamed Riyadh, Citing 'Intelligence'</title>
       <description>On 7 June 2017, five attackers belonging to ISIL struck Iran's Parliament and Khomeini's mausoleum simultaneously. Officials identified the attackers, held a state funeral, and said they killed the operational commander. On 13 June, IRGC commander Jafari accused Saudi Arabia of demanding the operations, citing intelligence.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/2017-tehran-attacks-20261221.mp3" type="audio/mpeg" length="753792"/>
