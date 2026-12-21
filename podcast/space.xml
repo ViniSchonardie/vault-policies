@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Benched Three Days Before Apollo 13</title>
+      <description>Ken Mattingly was replaced as Apollo 13 command module pilot three days before launch, helped bring the crippled spacecraft home, then orbited the Moon on Apollo 16.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/ken-mattingly-20261221.mp3" type="audio/mpeg" length="695808"/>
+      <guid isPermaLink="false">space-ken-mattingly-20261221</guid>
+      <pubDate>Mon, 21 Dec 2026 01:29:12 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Titan Crater Dragonfly Is Heading For</title>
       <description>Cassini infrared measurements showed brightness near Titan's Selk crater. NASA's Dragonfly rotorcraft is planned to go there and study its organics and past liquid water.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/titan-dragonfly-20261220.mp3" type="audio/mpeg" length="664704"/>
