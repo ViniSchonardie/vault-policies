@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Salman Butt: Pakistan's Captain Stripped Over Spot-Fixing</title>
+      <description>Salman Butt was named Pakistan Test captain in July 2010 and implicated in spot-fixing weeks later. He lost the captaincy, was convicted in 2011, and bans were lifted in 2015. Based on a single reference article.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/salman-butt-20261221.mp3" type="audio/mpeg" length="711936"/>
+      <guid isPermaLink="false">sportscrime-salman-butt-20261221</guid>
+      <pubDate>Mon, 21 Dec 2026 19:55:08 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Roberto Rojas: The 1989 Self-Injury That Got Chile Banned</title>
       <description>In 1989, Chilean goalkeeper Roberto Rojas was found to have deliberately injured himself in a World Cup qualifier. He received a lifetime ban, Chile got a World Cup ban, and his ban was lifted in 2001.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/roberto-rojas-20261221.mp3" type="audio/mpeg" length="588288"/>
