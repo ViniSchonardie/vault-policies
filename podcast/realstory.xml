@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Voltaire's Frederick the Great Disillusion Behind Candide</title>
+      <description>Voltaire long thought only an enlightened monarch could bring about change. His disillusion with Frederick the Great changed his philosophy somewhat and soon gave birth to Candide (1759).</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/voltaire-20261221.mp3" type="audio/mpeg" length="753408"/>
+      <guid isPermaLink="false">realstory-voltaire-20261221</guid>
+      <pubDate>Mon, 21 Dec 2026 14:51:59 GMT</pubDate>
+      <itunes:duration>47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Harriet Tubman Escaped in 1849, Then Went Back for Her Family</title>
       <description>After escaping to Philadelphia in 1849, Harriet Tubman returned to Maryland to rescue her family and guided dozens of others to freedom.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/harriet-tubman-20261221.mp3" type="audio/mpeg" length="740352"/>
