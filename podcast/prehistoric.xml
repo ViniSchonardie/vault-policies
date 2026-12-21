@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Origin of Birds: Tiny Dinosaurs With Wings on Arms and Legs</title>
+      <description>Fossils such as Microraptor and Anchiornis show long vaned feathers on arms and legs, and Lawrence Witmer concluded in 2009 that bird evolution had a four-winged stage. The exact sequence is still disputed. Based on a single reference article.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/origin-of-birds-20261221.mp3" type="audio/mpeg" length="784128"/>
+      <guid isPermaLink="false">prehistoric-origin-of-birds-20261221</guid>
+      <pubDate>Mon, 21 Dec 2026 01:24:58 GMT</pubDate>
+      <itunes:duration>49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Hallucigenia: The Fossil Reconstructed Upside Down and Back to Front</title>
       <description>Hallucigenia sparsa was first reconstructed upside down and back to front. Mid-2010s research clarified that the longer end is a head with a mouth and at least a pair of simple eyes.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/hallucigenia-20261220.mp3" type="audio/mpeg" length="805632"/>
