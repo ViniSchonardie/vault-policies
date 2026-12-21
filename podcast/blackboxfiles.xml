@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Avianca Flight 052: The Fuel Emergency Never Declared</title>
+      <description>On January 25, 1990, Avianca Flight 052 ran out of fuel and crashed in Cove Neck, New York. Here is what the NTSB found about communication, fuel and traffic management.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/avianca-flight-052-20261221.mp3" type="audio/mpeg" length="741504"/>
+      <guid isPermaLink="false">aviation-avianca-flight-052-20261221</guid>
+      <pubDate>Mon, 21 Dec 2026 14:29:14 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Southwest Flight 1248: The Runway Math Behind Midway 2005</title>
       <description>On December 8, 2005, a Southwest 737 slid off a runway at Chicago Midway in snow. This covers what the NTSB preliminary report found and what changed afterward, without assigning a single cause.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/southwest-airlines-flight-1248-20261221.mp3" type="audio/mpeg" length="652416"/>
