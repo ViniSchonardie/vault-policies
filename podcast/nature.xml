@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Are Piranhas Really Fierce Killers?</title>
+      <description>Piranhas have a ferocious reputation, but research described in the source suggests schooling protects them from their own predators. Their diet is also far broader than the myth implies.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/piranha-20261221.mp3" type="audio/mpeg" length="677760"/>
+      <guid isPermaLink="false">nature-piranha-20261221</guid>
+      <pubDate>Mon, 21 Dec 2026 17:15:19 GMT</pubDate>
+      <itunes:duration>42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Lionfish Stripes Are a Warning: How Its Spines Advertise Defense</title>
       <description>The lionfish's bold stripes and fanned, venom-tipped spines are a warning signal known as aposematism. Based on a single reference article.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/lionfish-20261221.mp3" type="audio/mpeg" length="573312"/>
