@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>2017 Tehran attacks: Iran Blamed Riyadh, Citing 'Intelligence'</title>
+      <description>On 7 June 2017, five attackers belonging to ISIL struck Iran's Parliament and Khomeini's mausoleum simultaneously. Officials identified the attackers, held a state funeral, and said they killed the operational commander. On 13 June, IRGC commander Jafari accused Saudi Arabia of demanding the operations, citing intelligence.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/2017-tehran-attacks-20261221.mp3" type="audio/mpeg" length="753792"/>
+      <guid isPermaLink="false">crime-2017-tehran-attacks-20261221</guid>
+      <pubDate>Mon, 21 Dec 2026 01:11:43 GMT</pubDate>
+      <itunes:duration>47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Manuel Blanco Romasanta: The Wolf Defence in a Spanish Court</title>
       <description>In 1853, Manuel Blanco Romasanta admitted thirteen murders but blamed a wolf curse. The court rejected the defence, and Queen Isabella II commuted the sentence so doctors could study the claim. Based on the cited reference text.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/manuel-blanco-romasanta-20261220.mp3" type="audio/mpeg" length="682368"/>
