@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Colin Norris: The 5:15 am Prediction and the Insulin Evidence</title>
+      <description>Colin Norris, a nurse, was convicted of four murders and two attempted murders at two Leeds hospitals. This Short covers the insulin evidence, the staffing records, the doubts raised later and the failed appeals. Source: secondary summary of the case.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/colin-norris-20261221.mp3" type="audio/mpeg" length="788736"/>
+      <guid isPermaLink="false">crime-colin-norris-20261221</guid>
+      <pubDate>Mon, 21 Dec 2026 18:08:31 GMT</pubDate>
+      <itunes:duration>49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Gerald Parker: The Husband Who Served 16 Years for His Attack</title>
       <description>Kevin Lee Green was falsely convicted of an attack later confirmed to be Gerald Parker's. Parker confessed, was convicted in 1998 and sentenced to death in 1999.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/gerald-parker-20261221.mp3" type="audio/mpeg" length="686208"/>
