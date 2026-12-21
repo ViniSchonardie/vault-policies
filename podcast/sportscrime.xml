@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Roberto Rojas: The 1989 Self-Injury That Got Chile Banned</title>
+      <description>In 1989, Chilean goalkeeper Roberto Rojas was found to have deliberately injured himself in a World Cup qualifier. He received a lifetime ban, Chile got a World Cup ban, and his ban was lifted in 2001.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/roberto-rojas-20261221.mp3" type="audio/mpeg" length="588288"/>
+      <guid isPermaLink="false">sportscrime-roberto-rojas-20261221</guid>
+      <pubDate>Mon, 21 Dec 2026 15:53:19 GMT</pubDate>
+      <itunes:duration>37</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Cameron Bancroft banned nine months for ball tampering</title>
       <description>After a ball tampering incident in the third Test against South Africa in March 2018, Cricket Australia banned Cameron Bancroft from all international and domestic cricket for nine months.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/cameron-bancroft-20261221.mp3" type="audio/mpeg" length="768000"/>
