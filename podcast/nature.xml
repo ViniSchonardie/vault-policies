@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Lionfish Stripes Are a Warning: How Its Spines Advertise Defense</title>
+      <description>The lionfish's bold stripes and fanned, venom-tipped spines are a warning signal known as aposematism. Based on a single reference article.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/lionfish-20261221.mp3" type="audio/mpeg" length="573312"/>
+      <guid isPermaLink="false">nature-lionfish-20261221</guid>
+      <pubDate>Mon, 21 Dec 2026 12:22:27 GMT</pubDate>
+      <itunes:duration>36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Giant Flower With No Stems, Leaves or Roots</title>
       <description>Rafflesia is a parasitic flower that lives inside Tetrastigma vines and shows itself only when it blooms.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/rafflesia-20261221.mp3" type="audio/mpeg" length="712320"/>
