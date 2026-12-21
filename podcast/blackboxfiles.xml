@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Haneda Airport Collision: One Plane Had No Runway Permission</title>
+      <description>On 2 January 2024, Japan Airlines Flight 516 collided with a Japan Coast Guard Dash 8 at Haneda. Investigators found the A350 had landing clearance while the Coast Guard aircraft had no permission to be on the runway. Photos are labeled by date.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/2024-haneda-airport-runway-collision-20261221.mp3" type="audio/mpeg" length="679680"/>
+      <guid isPermaLink="false">aviation-2024-haneda-airport-runway-collision-20261221</guid>
+      <pubDate>Mon, 21 Dec 2026 18:31:51 GMT</pubDate>
+      <itunes:duration>42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Avianca Flight 052: The Fuel Emergency Never Declared</title>
       <description>On January 25, 1990, Avianca Flight 052 ran out of fuel and crashed in Cove Neck, New York. Here is what the NTSB found about communication, fuel and traffic management.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/avianca-flight-052-20261221.mp3" type="audio/mpeg" length="741504"/>
