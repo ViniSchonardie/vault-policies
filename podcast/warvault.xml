@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Antietam: Lee Committed Everything, McClellan Didn't</title>
+      <description>At Antietam on September 17, 1862, Lee committed his entire force while McClellan sent in less than three-quarters of his army. Archive imagery from 1862 and later preservation.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/battle-of-antietam-20261221.mp3" type="audio/mpeg" length="587520"/>
+      <guid isPermaLink="false">warvault-battle-of-antietam-20261221</guid>
+      <pubDate>Mon, 21 Dec 2026 01:53:25 GMT</pubDate>
+      <itunes:duration>37</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Dunkirk Evacuation: The German Halt Order Before 338,226 Escaped</title>
       <description>On 23 May 1940 Rundstedt ordered German panzers to halt, and Hitler endorsed it. The source says this gave Allied forces time to build defenses and pull back troops; 338,226 were rescued by the eighth day.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/dunkirk-evacuation-20261220.mp3" type="audio/mpeg" length="744576"/>
