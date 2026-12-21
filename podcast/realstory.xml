@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Victor Hugo: From Royalist to Exile to a Two-Million Funeral</title>
+      <description>Victor Hugo began as a committed royalist, became a republican deputy and senator, was forced into exile, and received a state funeral attended by over two million.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/victor-hugo-20261221.mp3" type="audio/mpeg" length="678912"/>
+      <guid isPermaLink="false">realstory-victor-hugo-20261221</guid>
+      <pubDate>Mon, 21 Dec 2026 18:45:24 GMT</pubDate>
+      <itunes:duration>42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Voltaire's Frederick the Great Disillusion Behind Candide</title>
       <description>Voltaire long thought only an enlightened monarch could bring about change. His disillusion with Frederick the Great changed his philosophy somewhat and soon gave birth to Candide (1759).</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/voltaire-20261221.mp3" type="audio/mpeg" length="753408"/>
