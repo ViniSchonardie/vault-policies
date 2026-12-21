@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Australopithecus afarensis: Upright Walker With Ape-Like Arms</title>
+      <description>Fossils from Hadar and Laetoli show a competent biped whose arm and shoulder bones still resemble those of gorillas and orangutans. Their meaning is debated.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/australopithecus-afarensis-20261221.mp3" type="audio/mpeg" length="736512"/>
+      <guid isPermaLink="false">prehistoric-australopithecus-afarensis-20261221</guid>
+      <pubDate>Mon, 21 Dec 2026 12:38:40 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Origin of Birds: Tiny Dinosaurs With Wings on Arms and Legs</title>
       <description>Fossils such as Microraptor and Anchiornis show long vaned feathers on arms and legs, and Lawrence Witmer concluded in 2009 that bird evolution had a four-winged stage. The exact sequence is still disputed. Based on a single reference article.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/origin-of-birds-20261221.mp3" type="audio/mpeg" length="784128"/>
