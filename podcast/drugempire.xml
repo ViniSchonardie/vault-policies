@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Cleveland Crime Family: The Highest-Ranking Mafia Witness</title>
+      <description>Angelo Lonardo became the highest-ranking Mafia member to turn government witness in 1983, after a mob war and a string of convictions weakened the Cleveland family.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/cleveland-crime-family-20261221.mp3" type="audio/mpeg" length="799104"/>
+      <guid isPermaLink="false">drugempire-cleveland-crime-family-20261221</guid>
+      <pubDate>Mon, 21 Dec 2026 15:34:28 GMT</pubDate>
+      <itunes:duration>50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Iguala mass kidnapping: the 'historic truth' called 'impossible'</title>
       <description>The government's 'historic truth' account of the 2014 Iguala disappearance of 43 Ayotzinapa students, and the Inter-American Commission on Human Rights' rejection of it as 'scientifically impossible'.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/iguala-mass-kidnapping-20261221.mp3" type="audio/mpeg" length="816000"/>
