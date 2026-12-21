@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Tarbosaurus bataar: Its Species Name Is a Misspelled 'Hero'</title>
+      <description>A 1946 Mongolian skull became Tyrannosaurus bataar in 1955, a name that misspells the Mongolian word for hero. Some experts still debate whether Tarbosaurus deserves its own genus.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/tarbosaurus-20261221.mp3" type="audio/mpeg" length="790656"/>
+      <guid isPermaLink="false">prehistoric-tarbosaurus-20261221</guid>
+      <pubDate>Mon, 21 Dec 2026 17:19:36 GMT</pubDate>
+      <itunes:duration>49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Australopithecus afarensis: Upright Walker With Ape-Like Arms</title>
       <description>Fossils from Hadar and Laetoli show a competent biped whose arm and shoulder bones still resemble those of gorillas and orangutans. Their meaning is debated.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/australopithecus-afarensis-20261221.mp3" type="audio/mpeg" length="736512"/>
