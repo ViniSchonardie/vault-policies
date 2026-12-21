@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Tojo's Failed Review Before War</title>
+      <description>In October 1941, the Emperor ordered the new prime minister Hideki Tojo to review earlier policy decisions. On 2 November the review was reported as in vain, and the Emperor then consented to war. Photos shown are period images, including wartime publicity.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/hideki-tojo-20261221.mp3" type="audio/mpeg" length="560256"/>
+      <guid isPermaLink="false">warvault-hideki-tojo-20261221</guid>
+      <pubDate>Mon, 21 Dec 2026 13:50:47 GMT</pubDate>
+      <itunes:duration>35</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Antietam: Lee Committed Everything, McClellan Didn't</title>
       <description>At Antietam on September 17, 1862, Lee committed his entire force while McClellan sent in less than three-quarters of his army. Archive imagery from 1862 and later preservation.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/battle-of-antietam-20261221.mp3" type="audio/mpeg" length="587520"/>
