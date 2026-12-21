@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>2003 Invasion of Iraq: Inspectors Found No WMD Evidence</title>
+      <description>Before the March 2003 invasion of Iraq, UN inspectors had found no evidence of weapons of mass destruction, while US and British officials said the weapons were hidden. Allies opposed the invasion, and in 2004 Kofi Annan called it illegal.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/2003-invasion-of-iraq-20261221.mp3" type="audio/mpeg" length="766080"/>
+      <guid isPermaLink="false">warvault-2003-invasion-of-iraq-20261221</guid>
+      <pubDate>Mon, 21 Dec 2026 17:51:33 GMT</pubDate>
+      <itunes:duration>48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Tojo's Failed Review Before War</title>
       <description>In October 1941, the Emperor ordered the new prime minister Hideki Tojo to review earlier policy decisions. On 2 November the review was reported as in vain, and the Emperor then consented to war. Photos shown are period images, including wartime publicity.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/hideki-tojo-20261221.mp3" type="audio/mpeg" length="560256"/>
