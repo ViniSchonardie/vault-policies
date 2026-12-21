@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Pioneer 10: First Spacecraft to Reach Jupiter, 500+ Images</title>
+      <description>Pioneer 10 returned more than 500 images of Jupiter in 1973, crossed the asteroid belt first, and sent its last signal in 2003.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/pioneer-10-20261221.mp3" type="audio/mpeg" length="802560"/>
+      <guid isPermaLink="false">space-pioneer-10-20261221</guid>
+      <pubDate>Mon, 21 Dec 2026 13:27:28 GMT</pubDate>
+      <itunes:duration>50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Benched Three Days Before Apollo 13</title>
       <description>Ken Mattingly was replaced as Apollo 13 command module pilot three days before launch, helped bring the crippled spacecraft home, then orbited the Moon on Apollo 16.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/ken-mattingly-20261221.mp3" type="audio/mpeg" length="695808"/>
