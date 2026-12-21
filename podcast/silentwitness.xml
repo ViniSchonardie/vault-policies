@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Pendle Witch Trials: How a Nine-Year-Old Took the Stand</title>
+      <description>Jennet Device testified for the prosecution at the Lancaster Assizes, in proceedings where ordinary rules about who could give evidence were not always applied.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/pendle-witches-20261221.mp3" type="audio/mpeg" length="741120"/>
+      <guid isPermaLink="false">trials-pendle-witches-20261221</guid>
+      <pubDate>Mon, 21 Dec 2026 01:46:04 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Mock Trial: How Lawyers Rehearse Real Cases With Volunteers</title>
       <description>What a mock trial is, how it differs from moot court, and how attorneys and students use it. Based on a general reference description, not a single case.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/mock-trial-20261220.mp3" type="audio/mpeg" length="772608"/>
