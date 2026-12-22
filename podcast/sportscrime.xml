@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Eddie Cicotte: Banned for Alleged 1919 World Series Fixing</title>
+      <description>Pitcher Eddie Cicotte was one of eight players permanently ineligible for alleged participation in the 1919 World Series fixing. Based on one reference source; photos are dated archive images.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/eddie-cicotte-20261222.mp3" type="audio/mpeg" length="722688"/>
+      <guid isPermaLink="false">sportscrime-eddie-cicotte-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 19:54:58 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Spygate: Patriots Sideline Taping Cost a First-Round Pick</title>
       <description>In September 2007 the New England Patriots were caught filming Jets coaches' signals from the sideline. The NFL fined Bill Belichick and the team, took a first-round pick, and had the tapes smashed.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/spygate-nfl-20261222.mp3" type="audio/mpeg" length="736896"/>
