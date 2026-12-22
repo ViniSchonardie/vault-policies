@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Loudun Possessions: The Decree That Barred Appeals</title>
+      <description>In 1634 Loudun, a decree dated 31 May barred Parlement and other judges from interfering and forbade the parties from appealing. Urbain Grandier was eventually convicted of sorcery and burned at the stake.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/loudun-possessions-20261222.mp3" type="audio/mpeg" length="814464"/>
+      <guid isPermaLink="false">trials-loudun-possessions-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 01:42:35 GMT</pubDate>
+      <itunes:duration>51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Indian National Army Trials: Over 7,600 Set, About 10 Held</title>
       <description>The Indian National Army trials at the Red Fort, November 1945 to May 1946: how many were set for trial, how many courts-martial were held, and who faced which charges.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/indian-national-army-trials-20261221.mp3" type="audio/mpeg" length="852864"/>
