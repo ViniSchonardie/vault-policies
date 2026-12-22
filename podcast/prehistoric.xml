@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>The Doubtful Titan Behind Titanosaurs</title>
+      <description>Titanosaurs are named for a genus now considered doubtful, yet they were the last long-necked sauropods and span sizes from about 69 tonnes to about 900 kilograms, with their relationships still unresolved.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/titanosauria-20261222.mp3" type="audio/mpeg" length="726144"/>
+      <guid isPermaLink="false">prehistoric-titanosauria-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 12:23:48 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Andrewsarchus: Giant Predator or Scavenger? Skull Evidence</title>
       <description>Andrewsarchus was described in 1924 from a skull and long reputed as a giant carnivore. Later comparisons of its body size, molars and bite point to disagreement. The portrait shown is an artist's reconstruction.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/andrewsarchus-20261222.mp3" type="audio/mpeg" length="753408"/>
