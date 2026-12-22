@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Stonewall Jackson: The Bayonet Reply Before His Famous Nickname</title>
+      <description>Jackson's documented exchange with Gen. Bee at First Bull Run and how the nickname followed, using the cited reference excerpts. Images are period or later context, not the 1861 scene.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/stonewall-jackson-20261222.mp3" type="audio/mpeg" length="812160"/>
+      <guid isPermaLink="false">warvault-stonewall-jackson-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 01:50:32 GMT</pubDate>
+      <itunes:duration>51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2003 Invasion of Iraq: Inspectors Found No WMD Evidence</title>
       <description>Before the March 2003 invasion of Iraq, UN inspectors had found no evidence of weapons of mass destruction, while US and British officials said the weapons were hidden. Allies opposed the invasion, and in 2004 Kofi Annan called it illegal.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/2003-invasion-of-iraq-20261221.mp3" type="audio/mpeg" length="766080"/>
