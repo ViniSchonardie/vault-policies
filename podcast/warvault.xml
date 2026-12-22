@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>1939 Invasion of Poland: The Secret Protocol Behind the 17 Sept Attack</title>
+      <description>How the Molotov–Ribbentrop Pact's secret protocol, the limited Allied aid and the 17 September Soviet invasion shaped the end of Poland's 1939 defence.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/1939-invasion-of-poland-20261222.mp3" type="audio/mpeg" length="708480"/>
+      <guid isPermaLink="false">warvault-1939-invasion-of-poland-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 13:51:18 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Stonewall Jackson: The Bayonet Reply Before His Famous Nickname</title>
       <description>Jackson's documented exchange with Gen. Bee at First Bull Run and how the nickname followed, using the cited reference excerpts. Images are period or later context, not the 1861 scene.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/stonewall-jackson-20261222.mp3" type="audio/mpeg" length="812160"/>
