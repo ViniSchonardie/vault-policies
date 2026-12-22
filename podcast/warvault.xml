@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Cambodia 1975: When the Khmer Rouge Emptied the Cities</title>
+      <description>In April 1975 the Khmer Rouge seized power and emptied Cambodia's cities. By January 1979, an estimated 1.5 to 2 million people had died due to its policies. The images are museum, courtroom and 1965 archive images, not period footage of these events.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/cambodian-genocide-20261222.mp3" type="audio/mpeg" length="802944"/>
+      <guid isPermaLink="false">warvault-cambodian-genocide-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 17:51:41 GMT</pubDate>
+      <itunes:duration>50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>1939 Invasion of Poland: The Secret Protocol Behind the 17 Sept Attack</title>
       <description>How the Molotov–Ribbentrop Pact's secret protocol, the limited Allied aid and the 17 September Soviet invasion shaped the end of Poland's 1939 defence.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/1939-invasion-of-poland-20261222.mp3" type="audio/mpeg" length="708480"/>
