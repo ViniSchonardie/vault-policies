@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>NASA Designed Mars Pathfinder to Bounce on Mars</title>
+      <description>Mars Pathfinder used airbags to soften its first impact and multiple bounces before opening its lander and deploying Sojourner.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/mars-pathfinder-20261222.mp3" type="audio/mpeg" length="677376"/>
+      <guid isPermaLink="false">space-mars-pathfinder-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 13:28:06 GMT</pubDate>
+      <itunes:duration>42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Bill Anders: Earthrise Photographer and Nuclear Regulator</title>
       <description>Bill Anders took the Earthrise photograph during Apollo 8's lunar orbits in December 1968, and later chaired the Nuclear Regulatory Commission.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/bill-anders-20261222.mp3" type="audio/mpeg" length="658176"/>
