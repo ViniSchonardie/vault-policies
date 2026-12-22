@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>China Airlines Flight 006: 747 Plunged 31,500 Feet After Engine Failure</title>
+      <description>On February 19, 1985, a China Airlines Boeing 747SP rolled over and plunged 31,500 feet after its No. 4 engine failed. This Short covers what the NTSB concluded about the captain's distraction and the damage the aircraft suffered.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/china-airlines-flight-006-20261222.mp3" type="audio/mpeg" length="728448"/>
+      <guid isPermaLink="false">aviation-china-airlines-flight-006-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 18:42:20 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Air France Flight 358: Toronto Overrun Where All 309 Survived</title>
       <description>On 2 August 2005, Air France Flight 358 overran a runway at Toronto Pearson and the aircraft was destroyed, yet all 309 aboard survived. What the Transportation Safety Board of Canada found about the landing and the runway safety zones.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/air-france-flight-358-20261222.mp3" type="audio/mpeg" length="945408"/>
