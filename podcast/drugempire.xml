@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Europol Can't Arrest Anyone: How the EU Crime Hub Works</title>
+      <description>Europol, founded in 1998 and based in The Hague, coordinates EU crime intelligence but has no executive powers and cannot arrest suspects.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/europol-20261222.mp3" type="audio/mpeg" length="748032"/>
+      <guid isPermaLink="false">drugempire-europol-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 19:50:59 GMT</pubDate>
+      <itunes:duration>47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Lepke Buchalter's Death Sentence: Two Judges Wanted a New Trial</title>
       <description>Lepke Buchalter was convicted of first degree murder in 1941. In 1942 New York's Court of Appeals upheld the verdict four to three, with two dissenting judges objecting to jury instructions on certain testimony.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/lepke-buchalter-20261222.mp3" type="audio/mpeg" length="839424"/>
