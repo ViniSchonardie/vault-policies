@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Locusta: Nero's Poison Maker Executed Under Galba</title>
+      <description>Locusta, a notorious poison maker of the 1st-century Roman Empire, favoured by Nero and executed under Galba. Images are later artwork, not contemporary portraits.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/locusta-20261222.mp3" type="audio/mpeg" length="787968"/>
+      <guid isPermaLink="false">crime-locusta-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 01:08:50 GMT</pubDate>
+      <itunes:duration>49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Colin Norris: The 5:15 am Prediction and the Insulin Evidence</title>
       <description>Colin Norris, a nurse, was convicted of four murders and two attempted murders at two Leeds hospitals. This Short covers the insulin evidence, the staffing records, the doubts raised later and the failed appeals. Source: secondary summary of the case.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/colin-norris-20261221.mp3" type="audio/mpeg" length="788736"/>
