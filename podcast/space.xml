@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Event Horizon Telescope: How a Global Network Imaged a Black Hole</title>
+      <description>How a global network of radio telescopes was combined to resolve the scale of a black hole's event horizon, and what its first images showed.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/event-horizon-telescope-20261222.mp3" type="audio/mpeg" length="741504"/>
+      <guid isPermaLink="false">space-event-horizon-telescope-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 17:24:43 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>NASA Designed Mars Pathfinder to Bounce on Mars</title>
       <description>Mars Pathfinder used airbags to soften its first impact and multiple bounces before opening its lander and deploying Sojourner.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/mars-pathfinder-20261222.mp3" type="audio/mpeg" length="677376"/>
