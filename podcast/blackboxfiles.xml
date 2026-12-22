@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Air France Flight 358: Toronto Overrun Where All 309 Survived</title>
+      <description>On 2 August 2005, Air France Flight 358 overran a runway at Toronto Pearson and the aircraft was destroyed, yet all 309 aboard survived. What the Transportation Safety Board of Canada found about the landing and the runway safety zones.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/air-france-flight-358-20261222.mp3" type="audio/mpeg" length="945408"/>
+      <guid isPermaLink="false">aviation-air-france-flight-358-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 14:29:43 GMT</pubDate>
+      <itunes:duration>59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Lokomotiv Yaroslavl Crash: Pilots Lacked Yak-42 Training</title>
       <description>On 7 September 2011 a Yak-42 carrying the Lokomotiv Yaroslavl hockey team overran the runway at Tunoshna Airport. The investigation listed several contributing factors, including inadvertent wheel braking, incorrect take-off speed and inadequate crew training. Images are memorial and official photos, not aircraft or recovery photos.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/2011-lokomotiv-yaroslavl-air-disaster-20261222.mp3" type="audio/mpeg" length="759168"/>
