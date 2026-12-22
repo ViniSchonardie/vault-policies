@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Andrewsarchus: Giant Predator or Scavenger? Skull Evidence</title>
+      <description>Andrewsarchus was described in 1924 from a skull and long reputed as a giant carnivore. Later comparisons of its body size, molars and bite point to disagreement. The portrait shown is an artist's reconstruction.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/andrewsarchus-20261222.mp3" type="audio/mpeg" length="753408"/>
+      <guid isPermaLink="false">prehistoric-andrewsarchus-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 01:20:35 GMT</pubDate>
+      <itunes:duration>47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Tarbosaurus bataar: Its Species Name Is a Misspelled 'Hero'</title>
       <description>A 1946 Mongolian skull became Tyrannosaurus bataar in 1955, a name that misspells the Mongolian word for hero. Some experts still debate whether Tarbosaurus deserves its own genus.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/tarbosaurus-20261221.mp3" type="audio/mpeg" length="790656"/>
