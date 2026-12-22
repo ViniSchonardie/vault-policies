@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Lokomotiv Yaroslavl Crash: Pilots Lacked Yak-42 Training</title>
+      <description>On 7 September 2011 a Yak-42 carrying the Lokomotiv Yaroslavl hockey team overran the runway at Tunoshna Airport. The investigation listed several contributing factors, including inadvertent wheel braking, incorrect take-off speed and inadequate crew training. Images are memorial and official photos, not aircraft or recovery photos.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/2011-lokomotiv-yaroslavl-air-disaster-20261222.mp3" type="audio/mpeg" length="759168"/>
+      <guid isPermaLink="false">aviation-2011-lokomotiv-yaroslavl-air-disaster-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 01:31:04 GMT</pubDate>
+      <itunes:duration>47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Haneda Airport Collision: One Plane Had No Runway Permission</title>
       <description>On 2 January 2024, Japan Airlines Flight 516 collided with a Japan Coast Guard Dash 8 at Haneda. Investigators found the A350 had landing clearance while the Coast Guard aircraft had no permission to be on the runway. Photos are labeled by date.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/2024-haneda-airport-runway-collision-20261221.mp3" type="audio/mpeg" length="679680"/>
