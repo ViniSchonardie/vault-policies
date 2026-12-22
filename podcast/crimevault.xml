@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Madame de Brinvilliers: The Testimony That Changed Her Trial</title>
+      <description>At the trial of the Marquise de Brinvilliers, Jean-Baptiste Briancourt's testimony supplied the substantial evidence the case had lacked. She was convicted, and her case led to the Affair of the Poisons.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/madame-de-brinvilliers-20261222.mp3" type="audio/mpeg" length="726528"/>
+      <guid isPermaLink="false">crime-madame-de-brinvilliers-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 18:08:26 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Joseph Vacher: Why 'Shepherd Killer' Became 'French Ripper'</title>
       <description>Joseph Vacher, a French serial killer of the 1890s, was first called the killer of shepherds and later The French Ripper. This Short covers the names, the comparison to Jack the Ripper, the range given for his victims, and his death on 31 December 1898.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/joseph-vacher-20261222.mp3" type="audio/mpeg" length="791808"/>
