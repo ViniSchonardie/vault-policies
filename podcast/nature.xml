@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Eurasian Lynx: The Cat That Chatters at Prey Out of Reach</title>
+      <description>Like domestic cats, the Eurasian lynx will chatter at prey just out of reach. It is mostly nocturnal, solitary, and marks its range with scent.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/eurasian-lynx-20261222.mp3" type="audio/mpeg" length="617088"/>
+      <guid isPermaLink="false">nature-eurasian-lynx-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 17:15:57 GMT</pubDate>
+      <itunes:duration>39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Spotted Hyena Clans: Females Usually Dominate and Pass Down Rank</title>
       <description>In spotted hyena clans, females usually dominate males, and cubs inherit their mother's rank. A look at how that matriarchy passes on, and the rare exceptions.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/spotted-hyena-20261222.mp3" type="audio/mpeg" length="593664"/>
