@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>In re Winship: The Proof Required in a Juvenile Case</title>
+      <description>In re Winship reversed the judgment and required proof beyond a reasonable doubt at the juvenile adjudicatory stage for the type of charged act at issue.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/in-re-winship-20261222.mp3" type="audio/mpeg" length="575232"/>
+      <guid isPermaLink="false">trials-in-re-winship-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 20:39:17 GMT</pubDate>
+      <itunes:duration>36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Toronto Van Attack: Judge Said Motive Was Close to Impossible</title>
       <description>After the April 23, 2018 Yonge Street van attack in Toronto, the judge said Alek Minassian's exact motive was close to impossible to pinpoint. What the court decided, and what testimony suggested.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/2018-toronto-van-attack-20261222.mp3" type="audio/mpeg" length="730368"/>
