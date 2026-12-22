@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Martin Van Buren: The President Who Spoke Dutch First</title>
+      <description>Martin Van Buren grew up in Dutch-speaking Kinderhook, New York, and is the only president to have spoken English as a second language. This Short covers his early political start and law career, and notes that the sources do not link his language to his career.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/martin-van-buren-20261222.mp3" type="audio/mpeg" length="780672"/>
+      <guid isPermaLink="false">realstory-martin-van-buren-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 18:45:16 GMT</pubDate>
+      <itunes:duration>49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Suleiman the Magnificent and the 'Decline' Story Historians Believed</title>
       <description>After Suleiman's death in 1566, later Ottoman writers used his idealised image to argue the empire was declining. Western historians long accepted those claims at face value; scholars now describe the period as crisis and adaptation. The sources do not name a single author of the decline story.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/suleiman-the-magnificent-20261222.mp3" type="audio/mpeg" length="741120"/>
