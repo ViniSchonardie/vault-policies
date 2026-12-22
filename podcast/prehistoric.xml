@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Deinocheirus: Giant Arms That Baffled Scientists for 50 Years</title>
+      <description>Deinocheirus was first found in 1965 as giant arms and other bones in Mongolia's Gobi. This Short covers the original find, the 2014 specimens, and the size estimates that still disagree.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/deinocheirus-20261222.mp3" type="audio/mpeg" length="817536"/>
+      <guid isPermaLink="false">prehistoric-deinocheirus-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 17:19:37 GMT</pubDate>
+      <itunes:duration>51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Doubtful Titan Behind Titanosaurs</title>
       <description>Titanosaurs are named for a genus now considered doubtful, yet they were the last long-necked sauropods and span sizes from about 69 tonnes to about 900 kilograms, with their relationships still unresolved.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/titanosauria-20261222.mp3" type="audio/mpeg" length="726144"/>
