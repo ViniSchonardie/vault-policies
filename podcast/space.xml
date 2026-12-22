@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Bill Anders: Earthrise Photographer and Nuclear Regulator</title>
+      <description>Bill Anders took the Earthrise photograph during Apollo 8's lunar orbits in December 1968, and later chaired the Nuclear Regulatory Commission.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/bill-anders-20261222.mp3" type="audio/mpeg" length="658176"/>
+      <guid isPermaLink="false">space-bill-anders-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 01:26:05 GMT</pubDate>
+      <itunes:duration>41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Richard Garriott Filmed a Sci-Fi Movie Aboard the ISS</title>
       <description>In October 2008, game creator Richard Garriott flew to the International Space Station as a private astronaut and filmed the science fiction movie Apogee of Fear during the trip.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/richard-garriott-20261221.mp3" type="audio/mpeg" length="691584"/>
