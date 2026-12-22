@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Lepke Buchalter's Death Sentence: Two Judges Wanted a New Trial</title>
+      <description>Lepke Buchalter was convicted of first degree murder in 1941. In 1942 New York's Court of Appeals upheld the verdict four to three, with two dissenting judges objecting to jury instructions on certain testimony.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/lepke-buchalter-20261222.mp3" type="audio/mpeg" length="839424"/>
+      <guid isPermaLink="false">drugempire-lepke-buchalter-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 15:34:40 GMT</pubDate>
+      <itunes:duration>52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Tommaso Buscetta Asked for Falcone After His Sons Vanished</title>
       <description>After his 1984 extradition to Italy, Mafia member Tommaso Buscetta asked to talk to judge Giovanni Falcone and became a pentito. His testimony fed the Maxi Trial.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/tommaso-buscetta-20261222.mp3" type="audio/mpeg" length="792576"/>
