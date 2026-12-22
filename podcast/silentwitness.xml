@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Toronto Van Attack: Judge Said Motive Was Close to Impossible</title>
+      <description>After the April 23, 2018 Yonge Street van attack in Toronto, the judge said Alek Minassian's exact motive was close to impossible to pinpoint. What the court decided, and what testimony suggested.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/2018-toronto-van-attack-20261222.mp3" type="audio/mpeg" length="730368"/>
+      <guid isPermaLink="false">trials-2018-toronto-van-attack-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 16:40:59 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Loudun Possessions: The Decree That Barred Appeals</title>
       <description>In 1634 Loudun, a decree dated 31 May barred Parlement and other judges from interfering and forbade the parties from appealing. Urbain Grandier was eventually convicted of sorcery and burned at the stake.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/loudun-possessions-20261222.mp3" type="audio/mpeg" length="814464"/>
