@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Cicero Executed Five Conspirators Without Trial, Then Was Exiled</title>
+      <description>As consul in 63 BC Cicero suppressed the Catilinarian conspiracy and executed five conspirators without trial. The source says that led to his exile in 58 BC and recall the next year.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/cicero-20261222.mp3" type="audio/mpeg" length="666624"/>
+      <guid isPermaLink="false">realstory-cicero-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 01:44:24 GMT</pubDate>
+      <itunes:duration>42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Victor Hugo: From Royalist to Exile to a Two-Million Funeral</title>
       <description>Victor Hugo began as a committed royalist, became a republican deputy and senator, was forced into exile, and received a state funeral attended by over two million.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/victor-hugo-20261221.mp3" type="audio/mpeg" length="678912"/>
