@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>UPS Flight 6: 81,000 Lithium Batteries on One Pallet</title>
+      <description>The GCAA final report on UPS Airlines Flight 6 found the fire began in a pallet holding more than 81,000 lithium batteries. Afterward the FAA issued a safety alert and Boeing announced checklist changes.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/ups-airlines-flight-6-20261223.mp3" type="audio/mpeg" length="859008"/>
+      <guid isPermaLink="false">aviation-ups-airlines-flight-6-20261223</guid>
+      <pubDate>Wed, 23 Dec 2026 01:30:24 GMT</pubDate>
+      <itunes:duration>54</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>China Airlines Flight 006: 747 Plunged 31,500 Feet After Engine Failure</title>
       <description>On February 19, 1985, a China Airlines Boeing 747SP rolled over and plunged 31,500 feet after its No. 4 engine failed. This Short covers what the NTSB concluded about the captain's distraction and the damage the aircraft suffered.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/china-airlines-flight-006-20261222.mp3" type="audio/mpeg" length="728448"/>
