@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>What Keith Richards Told Tony Blair Days Before Iraq</title>
+      <description>A newly declassified handwritten letter shows the Rolling Stones guitarist urging Britain's prime minister to press ahead with the 2003 invasion.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/keith-richards-blair-iraq-letter-20261223.mp3" type="audio/mpeg" length="781824"/>
+      <guid isPermaLink="false">realstory-keith-richards-blair-iraq-letter-20261223</guid>
+      <pubDate>Wed, 23 Dec 2026 18:46:06 GMT</pubDate>
+      <itunes:duration>49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Bertrand Russell: Jailed Pacifist Who First Backed Appeasing Hitler</title>
       <description>Bertrand Russell went to prison for pacifism in World War One, initially supported appeasing Hitler, changed his view in 1943, and later became a leading voice for nuclear disarmament.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/bertrand-russell-20261223.mp3" type="audio/mpeg" length="766464"/>
