@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Frederick Douglass Wrote His Story Because Crowds Doubted Him</title>
+      <description>Northerners struggled to believe Frederick Douglass had been enslaved. Per the cited source, that disbelief prompted his first autobiography in 1845.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/frederick-douglass-20261223.mp3" type="audio/mpeg" length="733440"/>
+      <guid isPermaLink="false">realstory-frederick-douglass-20261223</guid>
+      <pubDate>Wed, 23 Dec 2026 01:44:47 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Martin Van Buren: The President Who Spoke Dutch First</title>
       <description>Martin Van Buren grew up in Dutch-speaking Kinderhook, New York, and is the only president to have spoken English as a second language. This Short covers his early political start and law career, and notes that the sources do not link his language to his career.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/martin-van-buren-20261222.mp3" type="audio/mpeg" length="780672"/>
