@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Joker Was Meant to Die in His First Comic</title>
+      <description>The Joker debuted in Batman's first issue in 1940 and was planned to be killed off, but editorial intervention spared him. Comics context only; TV images are labeled as separate adaptations.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/the-joker-20261223.mp3" type="audio/mpeg" length="692352"/>
+      <guid isPermaLink="false">crime-the-joker-20261223</guid>
+      <pubDate>Wed, 23 Dec 2026 18:07:53 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Cellini’s Saliera: Why the Ship Was Meant for Salt</title>
       <description>In his autobiography, Benvenuto Cellini identifies which container was meant for salt and which was meant for pepper. The recovered original is back on view at Vienna’s Kunsthistorisches Museum.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/cellini-saliera-ship-salt-temple-pepper-20261223.mp3" type="audio/mpeg" length="541824"/>
