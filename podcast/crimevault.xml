@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Gardner Museum Theft: Thirteen Works, Not Thirteen Paintings</title>
+      <description>The Gardner Museum lists thirteen stolen works. Among them were a Chinese bronze vessel and an eagle finial, two objects that were never paintings.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/gardner-theft-beyond-the-empty-frames-20261223.mp3" type="audio/mpeg" length="549120"/>
+      <guid isPermaLink="false">crime-gardner-theft-beyond-the-empty-frames-20261223</guid>
+      <pubDate>Wed, 23 Dec 2026 01:07:23 GMT</pubDate>
+      <itunes:duration>34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Madame de Brinvilliers: The Testimony That Changed Her Trial</title>
       <description>At the trial of the Marquise de Brinvilliers, Jean-Baptiste Briancourt's testimony supplied the substantial evidence the case had lacked. She was convicted, and her case led to the Affair of the Poisons.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/madame-de-brinvilliers-20261222.mp3" type="audio/mpeg" length="726528"/>
