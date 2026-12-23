@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Battle of Kursk: Konev Objected, Then Stalin's Call Silenced Him</title>
+      <description>During the Battle of Kursk in July 1943, Stavka committed its strategic reserves to reinforce the Voronezh Front. Ivan Konev objected to the premature piecemeal commitment, but a personal call from Stalin silenced his complaints. The sources do not say who made the final decision beyond that. Photos are archival context, not tied to specific moments.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/battle-of-kursk-20261223.mp3" type="audio/mpeg" length="735360"/>
+      <guid isPermaLink="false">warvault-battle-of-kursk-20261223</guid>
+      <pubDate>Wed, 23 Dec 2026 17:50:49 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Battle of Britain: Radar Was Only Half the Story</title>
       <description>The Dowding system combined radar and observer reports before controllers sent RAF fighters to meet incoming formations.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/battle-of-britain-20261223.mp3" type="audio/mpeg" length="806784"/>
