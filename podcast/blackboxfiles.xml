@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>American Eagle Flight 4184: NTSB and BEA Disagreed on Why</title>
+      <description>On October 31, 1994, an ATR 72 flew into severe icing and crashed, killing all 68 aboard. The NTSB and France's BEA agreed on how control was lost but disagreed on why. The aircraft photo shows an ATR 72-212 of the same type, not the accident aircraft.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/american-eagle-flight-4184-20261223.mp3" type="audio/mpeg" length="788352"/>
+      <guid isPermaLink="false">aviation-american-eagle-flight-4184-20261223</guid>
+      <pubDate>Wed, 23 Dec 2026 18:32:49 GMT</pubDate>
+      <itunes:duration>49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Voepass Flight 2283: Icing, Pilot Errors and Safety Culture</title>
       <description>What Brazil's CENIPA investigation found about Voepass Flight 2283, the ATR 72 that crashed in Vinhedo on August 9, 2024: icing, pilot errors, maintenance gaps, airline safety culture and regulator oversight.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/voepass-linhas-areas-flight-2283-20261223.mp3" type="audio/mpeg" length="791808"/>
