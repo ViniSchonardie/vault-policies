@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>26 Albertosaurus in One Site: What It Suggests</title>
+      <description>Fossils of 26 Albertosaurus individuals from one site provide evidence of gregarious behavior and allow population studies. Scientists still disagree about the genus.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/albertosaurus-20261223.mp3" type="audio/mpeg" length="739200"/>
+      <guid isPermaLink="false">prehistoric-albertosaurus-20261223</guid>
+      <pubDate>Wed, 23 Dec 2026 12:23:30 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Why 90% of Cave Bear Skeletons Are Labeled Male</title>
       <description>Most cave bear skeletons in museums are classified as male because of a misconception about female skeletons. What the source says about size, climate and species.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/cave-bear-20261223.mp3" type="audio/mpeg" length="612480"/>
