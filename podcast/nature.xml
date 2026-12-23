@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Great Blue Heron: The All-White Form Scientists Still Debate</title>
+      <description>The all-white great white heron of South Florida and the Caribbean, and the open question of whether it is a color morph, subspecies or separate species of the great blue heron.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/great-blue-heron-20261223.mp3" type="audio/mpeg" length="608256"/>
+      <guid isPermaLink="false">nature-great-blue-heron-20261223</guid>
+      <pubDate>Wed, 23 Dec 2026 17:16:35 GMT</pubDate>
+      <itunes:duration>38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Cottonmouth Snake: Why It Seems to Move Toward You</title>
       <description>A coiled cottonmouth showing its fangs is a threat display. Tests on wild snakes found bite attempts were uncommon, and a general account says the snake heads for the closest shelter, which can mean moving closer to people.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/agkistrodon-piscivorus-20261223.mp3" type="audio/mpeg" length="625536"/>
