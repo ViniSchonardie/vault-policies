@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Burmese Python Brumation: Winter Hideouts and Breeding Prep</title>
+      <description>In the northern parts of its range, the Burmese python may brumate in a hollow tree, riverbank hole or under rocks. Brumation differs from hibernation and involves preparing reproductive organs for breeding.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/burmese-python-20261223.mp3" type="audio/mpeg" length="626304"/>
+      <guid isPermaLink="false">nature-burmese-python-20261223</guid>
+      <pubDate>Wed, 23 Dec 2026 01:17:52 GMT</pubDate>
+      <itunes:duration>39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Eurasian Lynx: The Cat That Chatters at Prey Out of Reach</title>
       <description>Like domestic cats, the Eurasian lynx will chatter at prey just out of reach. It is mostly nocturnal, solitary, and marks its range with scent.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/eurasian-lynx-20261222.mp3" type="audio/mpeg" length="617088"/>
