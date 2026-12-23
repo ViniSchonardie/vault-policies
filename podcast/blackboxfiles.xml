@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Voepass Flight 2283: Icing, Pilot Errors and Safety Culture</title>
+      <description>What Brazil's CENIPA investigation found about Voepass Flight 2283, the ATR 72 that crashed in Vinhedo on August 9, 2024: icing, pilot errors, maintenance gaps, airline safety culture and regulator oversight.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/voepass-linhas-areas-flight-2283-20261223.mp3" type="audio/mpeg" length="791808"/>
+      <guid isPermaLink="false">aviation-voepass-linhas-areas-flight-2283-20261223</guid>
+      <pubDate>Wed, 23 Dec 2026 14:29:40 GMT</pubDate>
+      <itunes:duration>49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>UPS Flight 6: 81,000 Lithium Batteries on One Pallet</title>
       <description>The GCAA final report on UPS Airlines Flight 6 found the fire began in a pallet holding more than 81,000 lithium batteries. Afterward the FAA issued a safety alert and Boeing announced checklist changes.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/ups-airlines-flight-6-20261223.mp3" type="audio/mpeg" length="859008"/>
