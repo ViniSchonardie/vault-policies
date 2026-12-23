@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Cottonmouth Snake: Why It Seems to Move Toward You</title>
+      <description>A coiled cottonmouth showing its fangs is a threat display. Tests on wild snakes found bite attempts were uncommon, and a general account says the snake heads for the closest shelter, which can mean moving closer to people.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/agkistrodon-piscivorus-20261223.mp3" type="audio/mpeg" length="625536"/>
+      <guid isPermaLink="false">nature-agkistrodon-piscivorus-20261223</guid>
+      <pubDate>Wed, 23 Dec 2026 12:21:36 GMT</pubDate>
+      <itunes:duration>39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Burmese Python Brumation: Winter Hideouts and Breeding Prep</title>
       <description>In the northern parts of its range, the Burmese python may brumate in a hollow tree, riverbank hole or under rocks. Brumation differs from hibernation and involves preparing reproductive organs for breeding.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/burmese-python-20261223.mp3" type="audio/mpeg" length="626304"/>
