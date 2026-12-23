@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Bertrand Russell: Jailed Pacifist Who First Backed Appeasing Hitler</title>
+      <description>Bertrand Russell went to prison for pacifism in World War One, initially supported appeasing Hitler, changed his view in 1943, and later became a leading voice for nuclear disarmament.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/bertrand-russell-20261223.mp3" type="audio/mpeg" length="766464"/>
+      <guid isPermaLink="false">realstory-bertrand-russell-20261223</guid>
+      <pubDate>Wed, 23 Dec 2026 14:51:14 GMT</pubDate>
+      <itunes:duration>48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Frederick Douglass Wrote His Story Because Crowds Doubted Him</title>
       <description>Northerners struggled to believe Frederick Douglass had been enslaved. Per the cited source, that disbelief prompted his first autobiography in 1845.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/frederick-douglass-20261223.mp3" type="audio/mpeg" length="733440"/>
