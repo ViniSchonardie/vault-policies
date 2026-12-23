@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Why 90% of Cave Bear Skeletons Are Labeled Male</title>
+      <description>Most cave bear skeletons in museums are classified as male because of a misconception about female skeletons. What the source says about size, climate and species.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/cave-bear-20261223.mp3" type="audio/mpeg" length="612480"/>
+      <guid isPermaLink="false">prehistoric-cave-bear-20261223</guid>
+      <pubDate>Wed, 23 Dec 2026 01:19:35 GMT</pubDate>
+      <itunes:duration>38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Deinocheirus: Giant Arms That Baffled Scientists for 50 Years</title>
       <description>Deinocheirus was first found in 1965 as giant arms and other bones in Mongolia's Gobi. This Short covers the original find, the 2014 specimens, and the size estimates that still disagree.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/deinocheirus-20261222.mp3" type="audio/mpeg" length="817536"/>
