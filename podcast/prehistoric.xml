@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Yutyrannus: Largest Feathered Specimens, With a Provenance Caveat</title>
+      <description>Three Yutyrannus fossils from Liaoning are the largest-known specimens preserving direct evidence of feathers. Their quarry origin is only probable, and size estimates differ.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/yutyrannus-20261223.mp3" type="audio/mpeg" length="786432"/>
+      <guid isPermaLink="false">prehistoric-yutyrannus-20261223</guid>
+      <pubDate>Wed, 23 Dec 2026 17:19:53 GMT</pubDate>
+      <itunes:duration>49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>26 Albertosaurus in One Site: What It Suggests</title>
       <description>Fossils of 26 Albertosaurus individuals from one site provide evidence of gregarious behavior and allow population studies. Scientists still disagree about the genus.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/albertosaurus-20261223.mp3" type="audio/mpeg" length="739200"/>
