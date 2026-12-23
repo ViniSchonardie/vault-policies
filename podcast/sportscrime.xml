@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Tony Lazzeri's 1936 Game: Two Grand Slams, 11 RBI Record</title>
+      <description>On May 24, 1936, Yankees second baseman Tony Lazzeri drove in 11 runs and became the first major leaguer to hit two grand slams in a game. Sources: reference-1. Images are a 1933 card and 1939-40 Toronto photos, not game footage.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/tony-lazzeri-20261223.mp3" type="audio/mpeg" length="536832"/>
+      <guid isPermaLink="false">sportscrime-tony-lazzeri-20261223</guid>
+      <pubDate>Wed, 23 Dec 2026 01:55:22 GMT</pubDate>
+      <itunes:duration>34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Eddie Cicotte: Banned for Alleged 1919 World Series Fixing</title>
       <description>Pitcher Eddie Cicotte was one of eight players permanently ineligible for alleged participation in the 1919 World Series fixing. Based on one reference source; photos are dated archive images.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/eddie-cicotte-20261222.mp3" type="audio/mpeg" length="722688"/>
