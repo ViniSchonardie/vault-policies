@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Why the Delphi Murders Confessions Got Thrown Out</title>
+      <description>An Indiana appeals court overturned Richard Allen's convictions for killing Abby Williams and Libby German, ruling 2-1 that jurors should not have heard what he said in solitary confinement.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/delphi-confessions-thrown-out-20261224.mp3" type="audio/mpeg" length="752256"/>
+      <guid isPermaLink="false">trials-delphi-confessions-thrown-out-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 01:42:37 GMT</pubDate>
+      <itunes:duration>47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Ceaușescu's Own Lawyer Asked for His Death</title>
       <description>Romanian dictator Nicolae Ceaușescu and his wife Elena faced a military tribunal on Christmas Day 1989, and were executed minutes after a verdict that allowed an appeal.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/ceausescu-lawyer-asked-for-death-20261223.mp3" type="audio/mpeg" length="724224"/>
