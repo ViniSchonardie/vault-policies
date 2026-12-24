@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>They Ate Dinner Inside a Crystal Palace Dinosaur</title>
+      <description>On New Year's Eve 1853, sculptor Benjamin Waterhouse Hawkins hosted Richard Owen and other guests in the mould of his life-size Iguanodon, a reconstruction with a famous mistake on its nose.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/crystal-palace-dinosaur-dinner-20261224.mp3" type="audio/mpeg" length="676224"/>
+      <guid isPermaLink="false">prehistoric-crystal-palace-dinosaur-dinner-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 17:20:07 GMT</pubDate>
+      <itunes:duration>42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Teenage T. rex That Was Never a T. rex</title>
       <description>A tiny overlooked hyoid bone kept with the Cleveland skull helped scientists argue that Nanotyrannus was a real, fully grown dinosaur species.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/nanotyrannus-throat-bone-20261224.mp3" type="audio/mpeg" length="700800"/>
