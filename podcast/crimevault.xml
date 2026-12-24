@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>JonBenét Ramsey: The Secret Vote Against Her Parents</title>
+      <description>In 1999 a Boulder grand jury voted to indict John and Patsy Ramsey, but the district attorney wouldn't sign and the public didn't see the pages until 2013.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/jonbenet-ramsey-secret-indictment-20261224.mp3" type="audio/mpeg" length="728832"/>
+      <guid isPermaLink="false">crime-jonbenet-ramsey-secret-indictment-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 01:09:01 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Joker Was Meant to Die in His First Comic</title>
       <description>The Joker debuted in Batman's first issue in 1940 and was planned to be killed off, but editorial intervention spared him. Comics context only; TV images are labeled as separate adaptations.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/the-joker-20261223.mp3" type="audio/mpeg" length="692352"/>
