@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Andrea Yates and the Law &amp; Order Episode Nobody Could Find</title>
+      <description>How false testimony about a TV crime drama led a Texas appeals court to reverse the murder convictions of a Houston mother, and what a second jury decided in 2006.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/andrea-yates-20261224.mp3" type="audio/mpeg" length="753792"/>
+      <guid isPermaLink="false">trials-andrea-yates-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 20:40:28 GMT</pubDate>
+      <itunes:duration>47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Saddam Hussein Was Hanged Before His Genocide Verdict</title>
       <description>Why Iraq's court dropped Saddam Hussein's Anfal charges, over the mass killing of Kurds, after he was executed for the Dujail massacre.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/saddam-genocide-trial-after-hanging-20261224.mp3" type="audio/mpeg" length="720768"/>
