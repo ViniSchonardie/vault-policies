@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Pamela Smart: The Teen Intern Wearing a Wire: Pamela Smart Didn't Know Her Intern Wore a Wire</title>
+      <description>How secret recordings by student intern Cecelia Pierce helped convict Pamela Smart of plotting the 1990 murder of her husband Gregg in Derry, New Hampshire.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/pamela-smart-intern-wire-20261224.mp3" type="audio/mpeg" length="674304"/>
+      <guid isPermaLink="false">crime-pamela-smart-intern-wire-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 18:07:50 GMT</pubDate>
+      <itunes:duration>42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Alex Murdaugh: The Dog Video That Broke His Alibi: The Dog Video That Broke Alex Murdaugh's Alibi</title>
       <description>A clip filmed at the family's South Carolina kennels put Alex Murdaugh near the scene minutes before Maggie and Paul were shot, but his murder convictions were later overturned.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/alex-murdaugh-kennel-video-20261224.mp3" type="audio/mpeg" length="698112"/>
