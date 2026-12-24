@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Saddam Hussein Was Hanged Before His Genocide Verdict</title>
+      <description>Why Iraq's court dropped Saddam Hussein's Anfal charges, over the mass killing of Kurds, after he was executed for the Dujail massacre.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/saddam-genocide-trial-after-hanging-20261224.mp3" type="audio/mpeg" length="720768"/>
+      <guid isPermaLink="false">trials-saddam-genocide-trial-after-hanging-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 16:41:09 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Why the Delphi Murders Confessions Got Thrown Out</title>
       <description>An Indiana appeals court overturned Richard Allen's convictions for killing Abby Williams and Libby German, ruling 2-1 that jurors should not have heard what he said in solitary confinement.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/delphi-confessions-thrown-out-20261224.mp3" type="audio/mpeg" length="752256"/>
