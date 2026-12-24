@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Alex Murdaugh: The Dog Video That Broke His Alibi: The Dog Video That Broke Alex Murdaugh's Alibi</title>
+      <description>A clip filmed at the family's South Carolina kennels put Alex Murdaugh near the scene minutes before Maggie and Paul were shot, but his murder convictions were later overturned.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/alex-murdaugh-kennel-video-20261224.mp3" type="audio/mpeg" length="698112"/>
+      <guid isPermaLink="false">crime-alex-murdaugh-kennel-video-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 13:13:47 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>JonBenét Ramsey: The Secret Vote Against Her Parents</title>
       <description>In 1999 a Boulder grand jury voted to indict John and Patsy Ramsey, but the district attorney wouldn't sign and the public didn't see the pages until 2013.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/jonbenet-ramsey-secret-indictment-20261224.mp3" type="audio/mpeg" length="728832"/>
