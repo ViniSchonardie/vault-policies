@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Why Gandhi Called Hitler His "Friend"</title>
+      <description>In December 1940 Mahatma Gandhi wrote a second letter to Adolf Hitler urging peace with Britain, but colonial authorities reportedly never let it be sent.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/gandhi-christmas-eve-letter-hitler-20261224.mp3" type="audio/mpeg" length="713088"/>
+      <guid isPermaLink="false">realstory-gandhi-christmas-eve-letter-hitler-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 01:44:35 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>What Keith Richards Told Tony Blair Days Before Iraq</title>
       <description>A newly declassified handwritten letter shows the Rolling Stones guitarist urging Britain's prime minister to press ahead with the 2003 invasion.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/keith-richards-blair-iraq-letter-20261223.mp3" type="audio/mpeg" length="781824"/>
