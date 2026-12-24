@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Why Reindeer Eyes Turn Blue Every Winter</title>
+      <description>A mirrored layer behind the reindeer's retina changes color with the seasons, and scientists think months of Arctic darkness squeeze it into shifting.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/reindeer-eyes-turn-blue-20261224.mp3" type="audio/mpeg" length="733440"/>
+      <guid isPermaLink="false">nature-reindeer-eyes-turn-blue-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 01:18:21 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Great Blue Heron: The All-White Form Scientists Still Debate</title>
       <description>The all-white great white heron of South Florida and the Caribbean, and the open question of whether it is a color morph, subspecies or separate species of the great blue heron.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/great-blue-heron-20261223.mp3" type="audio/mpeg" length="608256"/>
