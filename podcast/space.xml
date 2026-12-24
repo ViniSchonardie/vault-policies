@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>NASA's InSight Felt Mars Shake. Then They Saw the Hole</title>
+      <description>A magnitude 4 marsquake recorded by a NASA lander in 2021 was traced to a meteoroid impact that threw boulder-size blocks of buried ice onto the Martian surface.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/insight-christmas-eve-impact-20261224.mp3" type="audio/mpeg" length="742272"/>
+      <guid isPermaLink="false">space-insight-christmas-eve-impact-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 01:26:41 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Gemini 7: Nearly 14 Days in Orbit and the First Rendezvous Target</title>
       <description>Gemini 7 carried Frank Borman and Jim Lovell for nearly 14 days and 206 orbits in 1965, and served as the passive target for Gemini 6A's rendezvous.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/gemini-7-20261223.mp3" type="audio/mpeg" length="714240"/>
