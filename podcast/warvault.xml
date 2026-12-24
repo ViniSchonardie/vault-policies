@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Maduro Was Offered a Way Out Before the Raid</title>
+      <description>Venezuelan president Nicolás Maduro rejected a US offer of exile in Turkey, and after Delta Force captured him in Caracas in January 2026, his own vice president took power.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/maduro-replica-house-kentucky-20261224.mp3" type="audio/mpeg" length="696192"/>
+      <guid isPermaLink="false">warvault-maduro-replica-house-kentucky-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 17:51:54 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Real Dirty Dozen Weren't Who Hollywood Told You</title>
       <description>Jake McNiece and the Filthy Thirteen of the 101st Airborne wore mohawks and war paint into Normandy on D-Day, then spent decades living down a movie myth.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/filthy-thirteen-wet-plane-paint-20261224.mp3" type="audio/mpeg" length="700416"/>
