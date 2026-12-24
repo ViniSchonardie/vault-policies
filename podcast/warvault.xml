@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Real Dirty Dozen Weren't Who Hollywood Told You</title>
+      <description>Jake McNiece and the Filthy Thirteen of the 101st Airborne wore mohawks and war paint into Normandy on D-Day, then spent decades living down a movie myth.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/filthy-thirteen-wet-plane-paint-20261224.mp3" type="audio/mpeg" length="700416"/>
+      <guid isPermaLink="false">warvault-filthy-thirteen-wet-plane-paint-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 13:50:47 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Christmas Truce Sniper They Hoped to Kill Next Day</title>
       <description>In a letter to his wife from the Western Front in 1914, General Walter Congreve described British and German soldiers swapping cigars in no man's land, and the dark hope that followed.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/christmas-truce-sniper-cigar-20261224.mp3" type="audio/mpeg" length="685440"/>
