@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>What Clint Eastwood Didn't Know About His Plane Crash</title>
+      <description>Before Rawhide and Dirty Harry, a young Army private survived a Navy Skyraider ditching near Point Reyes, California, in 1951, remembered here after his death in December 2026.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/clint-eastwood-1951-pacific-crash-20261224.mp3" type="audio/mpeg" length="609024"/>
+      <guid isPermaLink="false">realstory-clint-eastwood-1951-pacific-crash-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 21:46:03 GMT</pubDate>
+      <itunes:duration>38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>How Saddam Hussein Got the Key to Detroit</title>
       <description>In 1980, Rev. Jacob Yasso of Chaldean Sacred Heart church traveled to Baghdad with a gift from Mayor Coleman Young, and the Iraqi president asked him about his church's debt.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/saddam-hussein-key-to-detroit-20261224.mp3" type="audio/mpeg" length="703104"/>
