@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Beagle 2 Vanished on Mars. Years Later, a Speck Appeared</title>
+      <description>Britain's lost Christmas Day 2003 lander was found on the surface of Mars in NASA orbiter images, and its unopened solar panels help explain the silence.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/beagle-2-christmas-lander-20261224.mp3" type="audio/mpeg" length="694656"/>
+      <guid isPermaLink="false">space-beagle-2-christmas-lander-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 13:28:04 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>NASA's InSight Felt Mars Shake. Then They Saw the Hole</title>
       <description>A magnitude 4 marsquake recorded by a NASA lander in 2021 was traced to a meteoroid impact that threw boulder-size blocks of buried ice onto the Martian surface.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/insight-christmas-eve-impact-20261224.mp3" type="audio/mpeg" length="742272"/>
