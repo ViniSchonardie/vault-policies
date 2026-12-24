@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Juliane Koepcke Fell 2 Miles. She Wasn't Alone.</title>
+      <description>How a 17-year-old survived the 1971 LANSA Flight 508 crash in the Peruvian Amazon, and how she later flew the route again for a Werner Herzog documentary.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/lansa-508-herzog-missed-flight-20261224.mp3" type="audio/mpeg" length="685440"/>
+      <guid isPermaLink="false">aviation-lansa-508-herzog-missed-flight-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 01:31:30 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>American Eagle Flight 4184: NTSB and BEA Disagreed on Why</title>
       <description>On October 31, 1994, an ATR 72 flew into severe icing and crashed, killing all 68 aboard. The NTSB and France's BEA agreed on how control was lost but disagreed on why. The aircraft photo shows an ATR 72-212 of the same type, not the accident aircraft.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/american-eagle-flight-4184-20261223.mp3" type="audio/mpeg" length="788352"/>
