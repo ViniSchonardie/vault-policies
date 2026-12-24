@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Agatha Christie Vanished Under Her Rival's Name</title>
+      <description>In December 1926, a huge search for the missing crime novelist ended at a Harrogate spa hotel, where she had checked in as Teresa Neele.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/agatha-christie-mistress-name-20261224.mp3" type="audio/mpeg" length="694272"/>
+      <guid isPermaLink="false">realstory-agatha-christie-mistress-name-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 14:46:38 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Why Gandhi Called Hitler His "Friend"</title>
       <description>In December 1940 Mahatma Gandhi wrote a second letter to Adolf Hitler urging peace with Britain, but colonial authorities reportedly never let it be sent.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/gandhi-christmas-eve-letter-hitler-20261224.mp3" type="audio/mpeg" length="713088"/>
