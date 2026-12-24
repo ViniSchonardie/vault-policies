@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>The Teenage T. rex That Was Never a T. rex</title>
+      <description>A tiny overlooked hyoid bone kept with the Cleveland skull helped scientists argue that Nanotyrannus was a real, fully grown dinosaur species.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/nanotyrannus-throat-bone-20261224.mp3" type="audio/mpeg" length="700800"/>
+      <guid isPermaLink="false">prehistoric-nanotyrannus-throat-bone-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 12:24:04 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Taung Child's Killer Left Marks in Its Eyes</title>
       <description>A fossil Australopithecus africanus skull found in South Africa in 1924 carries eye socket damage that scientists suspect was made by an eagle.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/taung-child-eagle-eye-sockets-20261224.mp3" type="audio/mpeg" length="708480"/>
