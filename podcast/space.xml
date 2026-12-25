@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Curiosity's Mars Selfie Took 57 Moves of an Aging Arm</title>
+      <description>NASA's Curiosity rover photographed itself in Gale Crater using a gentler robotic arm routine, just before becoming the longest-operating mission on the Martian surface.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/curiosity-record-selfie-worn-arm-20261225.mp3" type="audio/mpeg" length="714624"/>
+      <guid isPermaLink="false">space-curiosity-record-selfie-worn-arm-20261225</guid>
+      <pubDate>Fri, 25 Dec 2026 17:24:59 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>SpaceX's Tower Caught Starship Twice in Two Days</title>
       <description>On Flight 16 in December 2026, SpaceX's Starbase launch tower in Texas grabbed the Super Heavy booster and then the Ship 43 upper stage, the first full recovery of an orbital rocket.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/starship-flight-16-double-catch-20261225.mp3" type="audio/mpeg" length="676608"/>
