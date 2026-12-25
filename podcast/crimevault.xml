@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Tupac's Murder Was Unsolved Until Keffe D Wrote a Book</title>
+      <description>How Duane "Keffe D" Davis's own memoir and interviews helped lead to a guilty verdict nearly 30 years after the Las Vegas drive-by shooting.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/tupac-keffe-d-memoir-20261225.mp3" type="audio/mpeg" length="660480"/>
+      <guid isPermaLink="false">crime-tupac-keffe-d-memoir-20261225</guid>
+      <pubDate>Fri, 25 Dec 2026 18:08:17 GMT</pubDate>
+      <itunes:duration>41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Black Dahlia Package That Reeked of Gasoline</title>
       <description>In January 1947, someone mailed Elizabeth Short's belongings to the Los Angeles Examiner, and the partial fingerprints left on the envelope never got a proper analysis.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/black-dahlia-gasoline-package-20261225.mp3" type="audio/mpeg" length="791424"/>
