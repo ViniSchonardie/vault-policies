@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>The Olympic Sword That Scored Without Touching Anyone</title>
+      <description>Soviet pentathlete Boris Onishchenko was thrown out of the 1976 Montreal Olympics when officials found a hidden switch in his fencing épée.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/boris-onishchenko-rigged-epee-20261225.mp3" type="audio/mpeg" length="662016"/>
+      <guid isPermaLink="false">sportscrime-boris-onishchenko-rigged-epee-20261225</guid>
+      <pubDate>Fri, 25 Dec 2026 19:55:00 GMT</pubDate>
+      <itunes:duration>41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Why No Runner Saw Rosie Ruiz Win the Boston Marathon</title>
       <description>In 1980 an unknown runner was crowned women's champion in Boston, until two Harvard students and a New York subway ride unraveled her victory in eight days.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/rosie-ruiz-boston-marathon-20261225.mp3" type="audio/mpeg" length="720384"/>
