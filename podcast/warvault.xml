@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Cuban Missile Crisis Nuke the U.S. Navy Missed</title>
+      <description>How Vasily Arkhipov helped Captain Valentin Savitsky avoid a potentially catastrophic decision aboard Soviet submarine B-59 in October 1962.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/cuban-missile-crisis-stuck-signalman-20261225.mp3" type="audio/mpeg" length="745728"/>
+      <guid isPermaLink="false">warvault-cuban-missile-crisis-stuck-signalman-20261225</guid>
+      <pubDate>Fri, 25 Dec 2026 17:52:15 GMT</pubDate>
+      <itunes:duration>47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Luftwaffe Raid So Secret Its Own Side Opened Fire</title>
       <description>On New Year's Day 1945, Operation Bodenplatte sent German fighters against Allied airfields during the Battle of the Bulge, and friendly flak was only the start of what it cost.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/bodenplatte-luftwaffe-own-flak-20261225.mp3" type="audio/mpeg" length="731136"/>
