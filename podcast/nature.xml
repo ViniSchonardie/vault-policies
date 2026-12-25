@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Two Gorillas Beat an Electric Fence With One Weird Trick</title>
+      <description>Half-sisters Amelia and Lisha, western lowland gorillas at Israel's Ramat Gan Safari, formed a living ladder to reach a branch 15 feet up, in behavior documented by Tel Aviv University researchers.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/gorilla-living-ladder-electric-fence-20261225.mp3" type="audio/mpeg" length="705792"/>
+      <guid isPermaLink="false">nature-gorilla-living-ladder-electric-fence-20261225</guid>
+      <pubDate>Fri, 25 Dec 2026 01:18:07 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Wisdom the Albatross Is 75. She Just Got a New Mate</title>
       <description>The world's oldest known wild bird, a Laysan albatross banded Z333 in 1956, has returned to Midway Atoll and is nest-building with a different partner.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/wisdom-albatross-new-mate-at-75-20261224.mp3" type="audio/mpeg" length="716928"/>
