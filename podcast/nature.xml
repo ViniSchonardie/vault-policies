@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Punch the Monkey's Toy Was Never Just a Toy</title>
+      <description>A baby Japanese macaque abandoned at Ichikawa City Zoo learned to grip and find comfort with an IKEA orangutan before joining his troop.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/punch-macaque-plush-mother-20261225.mp3" type="audio/mpeg" length="664320"/>
+      <guid isPermaLink="false">nature-punch-macaque-plush-mother-20261225</guid>
+      <pubDate>Fri, 25 Dec 2026 17:16:23 GMT</pubDate>
+      <itunes:duration>42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>His Rescued House Cat Was an Unknown Wild Cat Species</title>
       <description>The tilcayo tiger cat (Leopardus tilcayo) of Bolivia's Yungas cloud forest was identified through DNA after a man raised a roadside kitten and handed it to a wildlife sanctuary.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/tilcayo-kitten-new-wildcat-species-20261225.mp3" type="audio/mpeg" length="630912"/>
