@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Andes Flight 571 Crashed 12 Miles From an Empty Hotel</title>
+      <description>How a co-pilot's mistaken position over the Andes in 1972 left a Uruguayan rugby team stranded on a glacier, and how two survivors climbed out to find help.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/andes-571-wrong-side-20261225.mp3" type="audio/mpeg" length="700032"/>
+      <guid isPermaLink="false">aviation-andes-571-wrong-side-20261225</guid>
+      <pubDate>Fri, 25 Dec 2026 01:30:39 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Jeju Air 2216: They Deleted the Concrete and Ran It Again</title>
       <description>A simulation commissioned by South Korean crash investigators and disclosed by a lawmaker shows what might have happened to the Boeing 737 at Muan International Airport without the mound beyond the runway.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/jeju-air-2216-wall-simulation-20261224.mp3" type="audio/mpeg" length="731136"/>
