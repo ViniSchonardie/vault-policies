@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Why Frankie Valli Had to Sing From Memory</title>
+      <description>The Four Seasons singer spent years losing his hearing to otosclerosis until surgeon Victor Goodhill used a UCLA bone bank to rebuild a bone in each ear.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/frankie-valli-singing-without-hearing-20261225.mp3" type="audio/mpeg" length="691200"/>
+      <guid isPermaLink="false">realstory-frankie-valli-singing-without-hearing-20261225</guid>
+      <pubDate>Fri, 25 Dec 2026 01:45:06 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>What Clint Eastwood Didn't Know About His Plane Crash</title>
       <description>Before Rawhide and Dirty Harry, a young Army private survived a Navy Skyraider ditching near Point Reyes, California, in 1951, remembered here after his death in December 2026.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/clint-eastwood-1951-pacific-crash-20261224.mp3" type="audio/mpeg" length="609024"/>
