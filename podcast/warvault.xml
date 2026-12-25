@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Luftwaffe Raid So Secret Its Own Side Opened Fire</title>
+      <description>On New Year's Day 1945, Operation Bodenplatte sent German fighters against Allied airfields during the Battle of the Bulge, and friendly flak was only the start of what it cost.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/bodenplatte-luftwaffe-own-flak-20261225.mp3" type="audio/mpeg" length="731136"/>
+      <guid isPermaLink="false">warvault-bodenplatte-luftwaffe-own-flak-20261225</guid>
+      <pubDate>Fri, 25 Dec 2026 13:50:22 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Band of Brothers: Why Speirs Got Picked to Take Over at Foy</title>
       <description>In January 1945, Lieutenant Ronald Speirs took over Easy Company in the middle of a stalled attack on a Belgian village during the Battle of the Bulge.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/speirs-run-through-foy-20261225.mp3" type="audio/mpeg" length="684288"/>
