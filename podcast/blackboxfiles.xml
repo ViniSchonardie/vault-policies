@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Why Air France 447's Stall Alarm Went Silent Mid-Fall</title>
+      <description>The Airbus A330 lost over the Atlantic in 2009 had a stall warning that cut out when its airspeed readings became invalid, even though the jet was still stalled.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/air-france-447-silent-stall-warning-20261225.mp3" type="audio/mpeg" length="727296"/>
+      <guid isPermaLink="false">aviation-air-france-447-silent-stall-warning-20261225</guid>
+      <pubDate>Fri, 25 Dec 2026 18:31:11 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The MH370 Wing Part With a Missing ID Plate</title>
       <description>How French investigators used numbers inside a flaperon found on Réunion island to identify the first confirmed wreckage of the missing Malaysia Airlines Boeing 777.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/mh370-flaperon-beach-20261225.mp3" type="audio/mpeg" length="756096"/>
