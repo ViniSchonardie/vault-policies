@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Ted Bundy Escaped Jail and Nobody Noticed for Hours</title>
+      <description>In December 1977, serial killer Ted Bundy slipped out of the Garfield County Jail in Glenwood Springs, Colorado, days before his murder trial for the killing of Caryn Campbell.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/ted-bundy-ceiling-escape-20261225.mp3" type="audio/mpeg" length="723840"/>
+      <guid isPermaLink="false">crime-ted-bundy-ceiling-escape-20261225</guid>
+      <pubDate>Fri, 25 Dec 2026 01:09:09 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Pamela Smart: The Teen Intern Wearing a Wire: Pamela Smart Didn't Know Her Intern Wore a Wire</title>
       <description>How secret recordings by student intern Cecelia Pierce helped convict Pamela Smart of plotting the 1990 murder of her husband Gregg in Derry, New Hampshire.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/pamela-smart-intern-wire-20261224.mp3" type="audio/mpeg" length="674304"/>
