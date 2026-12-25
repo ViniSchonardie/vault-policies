@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Apollo 8 May Have Photographed a Hydrogen Bomb</title>
+      <description>Three NASA frames taken on the way home from the Moon in December 1968 show a fading flash that may match a Chinese nuclear test at Lop Nur.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/apollo-8-hydrogen-bomb-flash-20261225.mp3" type="audio/mpeg" length="711552"/>
+      <guid isPermaLink="false">space-apollo-8-hydrogen-bomb-flash-20261225</guid>
+      <pubDate>Fri, 25 Dec 2026 01:26:41 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Hera Found Something Strange in NASA's Asteroid Crater</title>
       <description>ESA's Hera spacecraft returns the first close-up images of Dimorphos since the 2022 DART impact, revealing a chaotic tumble, hundreds of boulders and an unexplained shape.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/hera-dart-crater-dimorphos-20261224.mp3" type="audio/mpeg" length="718080"/>
