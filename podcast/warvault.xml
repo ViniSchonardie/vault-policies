@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Band of Brothers: Why Speirs Got Picked to Take Over at Foy</title>
+      <description>In January 1945, Lieutenant Ronald Speirs took over Easy Company in the middle of a stalled attack on a Belgian village during the Battle of the Bulge.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/speirs-run-through-foy-20261225.mp3" type="audio/mpeg" length="684288"/>
+      <guid isPermaLink="false">warvault-speirs-run-through-foy-20261225</guid>
+      <pubDate>Fri, 25 Dec 2026 01:50:10 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Maduro Was Offered a Way Out Before the Raid</title>
       <description>Venezuelan president Nicolás Maduro rejected a US offer of exile in Turkey, and after Delta Force captured him in Caracas in January 2026, his own vice president took power.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/maduro-replica-house-kentucky-20261224.mp3" type="audio/mpeg" length="696192"/>
