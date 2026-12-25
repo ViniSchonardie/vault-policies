@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The MH370 Wing Part With a Missing ID Plate</title>
+      <description>How French investigators used numbers inside a flaperon found on Réunion island to identify the first confirmed wreckage of the missing Malaysia Airlines Boeing 777.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/mh370-flaperon-beach-20261225.mp3" type="audio/mpeg" length="756096"/>
+      <guid isPermaLink="false">aviation-mh370-flaperon-beach-20261225</guid>
+      <pubDate>Fri, 25 Dec 2026 14:29:59 GMT</pubDate>
+      <itunes:duration>47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Andes Flight 571 Crashed 12 Miles From an Empty Hotel</title>
       <description>How a co-pilot's mistaken position over the Andes in 1972 left a Uruguayan rugby team stranded on a glacier, and how two survivors climbed out to find help.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/andes-571-wrong-side-20261225.mp3" type="audio/mpeg" length="700032"/>
