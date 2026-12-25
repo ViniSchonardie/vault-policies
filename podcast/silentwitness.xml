@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>John Hinckley Shot Reagan. Why Was He Not Guilty?</title>
+      <description>How prosecutors had to prove the gunman obsessed with Jodie Foster was sane, and how the 1982 insanity verdict changed American law.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/hinckley-jury-watched-taxi-driver-20261225.mp3" type="audio/mpeg" length="716544"/>
+      <guid isPermaLink="false">trials-hinckley-jury-watched-taxi-driver-20261225</guid>
+      <pubDate>Fri, 25 Dec 2026 16:41:20 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Why Charles Manson Showed His Jury Nixon's Verdict</title>
       <description>During the Tate-LaBianca murder trial in Los Angeles, the cult leader flashed jurors a newspaper reporting that President Richard Nixon had declared him guilty, hoping to provoke a mistrial.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/manson-nixon-headline-courtroom-20261225.mp3" type="audio/mpeg" length="712320"/>
