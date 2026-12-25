@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>A Wolf Pup Swallowed a Woolly Rhino's Biggest Secret</title>
+      <description>A mummified Ice Age puppy from Tumat, Siberia, preserved the DNA of one of the last known woolly rhinos and reopened the debate over their extinction.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/woolly-rhino-wolf-pup-stomach-20261225.mp3" type="audio/mpeg" length="701568"/>
+      <guid isPermaLink="false">prehistoric-woolly-rhino-wolf-pup-stomach-20261225</guid>
+      <pubDate>Fri, 25 Dec 2026 12:23:23 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Scientists Ate This Ice Age Bison. They Weren't First</title>
       <description>Blue Babe, the mummified steppe bison found by gold miners near Fairbanks, Alaska, ended up on a dinner table and still carried the marks of the predator that killed it.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/blue-babe-bison-stew-20261225.mp3" type="audio/mpeg" length="686592"/>
