@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Why Elvis Showed Up at the White House Wanting a Badge</title>
+      <description>In December 1970, Elvis Presley hand-delivered a letter to President Nixon, brought him a Colt .45 pistol and went home with a narcotics bureau badge.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/elvis-presley-narcotics-badge-20261225.mp3" type="audio/mpeg" length="675456"/>
+      <guid isPermaLink="false">realstory-elvis-presley-narcotics-badge-20261225</guid>
+      <pubDate>Fri, 25 Dec 2026 18:45:27 GMT</pubDate>
+      <itunes:duration>42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Fake Rasputin Scene That Changed Movie Credits</title>
       <description>How a made-up scene in MGM's 1932 film about Grigori Rasputin led to an English libel case and the 'purely coincidental' disclaimer.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/rasputin-movie-disclaimer-20261225.mp3" type="audio/mpeg" length="733440"/>
