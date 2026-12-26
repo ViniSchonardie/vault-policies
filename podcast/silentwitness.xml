@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Attic Board That Doomed the Lindbergh Suspect</title>
+      <description>How wood expert Arthur Koehler linked the 1932 kidnap ladder to Bruno Hauptmann's home, in a murder case whose verdict is still debated.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/lindbergh-ladder-attic-board-20261226.mp3" type="audio/mpeg" length="664704"/>
+      <guid isPermaLink="false">trials-lindbergh-ladder-attic-board-20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 01:43:10 GMT</pubDate>
+      <itunes:duration>42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Betty Broderick Never Denied It. Her Jury Still Split</title>
       <description>How two holdout jurors forced a mistrial in the 1989 San Diego killings of Dan and Linda Broderick, and what a second jury decided.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/betty-broderick-juror-quote-20261225.mp3" type="audio/mpeg" length="751872"/>
