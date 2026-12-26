@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Why Astronauts Took a Crowbar to the Space Station</title>
+      <description>On a Christmas Eve spacewalk outside the ISS, NASA's Anil Menon and Canada's Joshua Kutryk fought a jammed ammonia connector while trying to free a failed coolant pump.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/iss-christmas-eve-spacewalk-stuck-ammonia-line-20261226.mp3" type="audio/mpeg" length="687744"/>
+      <guid isPermaLink="false">space-iss-christmas-eve-spacewalk-stuck-ammonia-line-20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 13:27:32 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Artemis II Astronauts Saw the Moon Getting Hit</title>
       <description>During a solar eclipse seen from behind the far side, NASA's Orion crew spotted meteorite impact flashes that could help scientists protect future lunar bases.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/artemis-ii-impact-flashes-20261226.mp3" type="audio/mpeg" length="743040"/>
