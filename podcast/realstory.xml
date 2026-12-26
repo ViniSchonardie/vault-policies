@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Why No One Rushed to Help Queen Elizabeth II</title>
+      <description>Michael Fagan’s second Buckingham Palace break-in exposed what happened when Queen Elizabeth II called her own switchboard for police.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/queen-elizabeth-bedroom-intruder-20261226.mp3" type="audio/mpeg" length="590592"/>
+      <guid isPermaLink="false">realstory-queen-elizabeth-bedroom-intruder-20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 01:45:01 GMT</pubDate>
+      <itunes:duration>37</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Why Elvis Showed Up at the White House Wanting a Badge</title>
       <description>In December 1970, Elvis Presley hand-delivered a letter to President Nixon, brought him a Colt .45 pistol and went home with a narcotics bureau badge.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/elvis-presley-narcotics-badge-20261225.mp3" type="audio/mpeg" length="675456"/>
