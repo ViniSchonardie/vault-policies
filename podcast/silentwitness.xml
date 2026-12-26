@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Emmett Till's Killers Sold Their Confession for $4,000</title>
+      <description>After an all-white Mississippi jury acquitted Roy Bryant and J.W. Milam in 1955, double jeopardy let them admit the murder in Look magazine.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/emmett-till-killers-sold-confession-20261226.mp3" type="audio/mpeg" length="729216"/>
+      <guid isPermaLink="false">trials-emmett-till-killers-sold-confession-20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 20:40:08 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The O.J. Simpson Outburst Ruled Out of His Trial</title>
       <description>A jail guard testified about words he said O.J. Simpson yelled to pastor Rosey Grier, but Judge Lance Ito ruled the evidence inadmissible under clergy privilege before Simpson was acquitted.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/oj-simpson-house-restaged-20261226.mp3" type="audio/mpeg" length="691200"/>
