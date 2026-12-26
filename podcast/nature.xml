@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>The Wood Frog That Should Have Frozen to Death</title>
+      <description>Alaska's wood frogs spend winter with no heartbeat, protected by sugar from their own liver, and five of them survived a cold that scientists thought was lethal.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/wood-frog-frozen-seven-months-20261226.mp3" type="audio/mpeg" length="708864"/>
+      <guid isPermaLink="false">nature-wood-frog-frozen-seven-months-20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 17:14:57 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>This Baikal Seal Caught 154 Animals in One Dive</title>
       <description>Cameras and motion sensors on the freshwater seals of Lake Baikal, Siberia, revealed how comb-like cheek teeth help them hunt tiny amphipods one at a time.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/baikal-seal-comb-teeth-20261226.mp3" type="audio/mpeg" length="652416"/>
