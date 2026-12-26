@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Norway's Ski Jumping Coach, Caught Through a Hotel Window</title>
+      <description>How a secret video of a sewing machine exposed illegal suits at the 2025 Nordic World Ski Championships in Trondheim and cost Marius Lindvik a medal.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/norway-ski-jump-suits-20261226.mp3" type="audio/mpeg" length="647808"/>
+      <guid isPermaLink="false">sportscrime-norway-ski-jump-suits-20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 01:55:40 GMT</pubDate>
+      <itunes:duration>40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Olympic Sword That Scored Without Touching Anyone</title>
       <description>Soviet pentathlete Boris Onishchenko was thrown out of the 1976 Montreal Olympics when officials found a hidden switch in his fencing épée.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/boris-onishchenko-rigged-epee-20261225.mp3" type="audio/mpeg" length="662016"/>
