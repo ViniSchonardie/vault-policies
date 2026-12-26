@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Pizza Crust That Cornered the Gilgo Beach Killer</title>
+      <description>How DNA from Rex Heuermann's discarded pizza crust in Manhattan was compared with a hair found on Megan Waterman, and how the Long Island serial killer case finally ended.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/gilgo-beach-pizza-crust-20261226.mp3" type="audio/mpeg" length="707712"/>
+      <guid isPermaLink="false">crime-gilgo-beach-pizza-crust-20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 13:12:05 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Missing Mom Who Was Gerald Stano's Nameless Victim</title>
       <description>DNA and genetic genealogy identified Clara Marrone, a New Jersey mother of five found stabbed in Altamonte Springs, Florida, in 1974, and brought her son Joseph Ireland an answer after 52 years.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/clara-marrone-wedding-rings-20261226.mp3" type="audio/mpeg" length="723072"/>
