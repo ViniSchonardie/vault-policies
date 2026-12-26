@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Why 100 DEA Agents Packed Caro Quintero's Courtroom</title>
+      <description>Rafael Caro Quintero was convicted in Mexico of killing DEA agent Kiki Camarena, freed over a jurisdiction ruling, and finally brought before a federal judge in Brooklyn.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/caro-quintero-camarena-handcuffs-20261226.mp3" type="audio/mpeg" length="684288"/>
+      <guid isPermaLink="false">drugempire-caro-quintero-camarena-handcuffs-20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 15:34:53 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>El Mayo Was Never Caught Until El Chapo's Son Set a Trap</title>
       <description>Joaquín Guzmán López's plea agreement in Chicago revealed how Sinaloa Cartel leader Ismael Zambada was ambushed at a Culiacán ranch, drugged and flown to the United States.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/el-mayo-missing-window-20261226.mp3" type="audio/mpeg" length="663168"/>
