@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The O.J. Simpson Outburst Ruled Out of His Trial</title>
+      <description>A jail guard testified about words he said O.J. Simpson yelled to pastor Rosey Grier, but Judge Lance Ito ruled the evidence inadmissible under clergy privilege before Simpson was acquitted.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/oj-simpson-house-restaged-20261226.mp3" type="audio/mpeg" length="691200"/>
+      <guid isPermaLink="false">trials-oj-simpson-house-restaged-20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 16:41:42 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Attic Board That Doomed the Lindbergh Suspect</title>
       <description>How wood expert Arthur Koehler linked the 1932 kidnap ladder to Bruno Hauptmann's home, in a murder case whose verdict is still debated.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/lindbergh-ladder-attic-board-20261226.mp3" type="audio/mpeg" length="664704"/>
