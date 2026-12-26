@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Austrian Airlines 111: Its Own Ice Shields Failed It</title>
+      <description>How a Fokker 70 flying from Vienna to Munich lost thrust in both engines, crash-landed in a snowy field in January 2004, and eventually returned to the sky.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/austrian-111-ice-shields-20261226.mp3" type="audio/mpeg" length="723840"/>
+      <guid isPermaLink="false">aviation-austrian-111-ice-shields-20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 18:30:11 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Air India Flight 171 Relit Both Engines. Why Did It Crash?</title>
       <description>India’s preliminary report on Air India Flight 171 traces the Boeing 787’s loss of thrust to two fuel switches that moved one second apart.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/air-india-171-one-second-apart-20261226.mp3" type="audio/mpeg" length="635904"/>
