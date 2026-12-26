@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Jimmy Stewart and the Smuggled Yeti Finger</title>
+      <description>How a relic from Nepal's Pangboche monastery was reportedly slipped past customs by a Hollywood couple, and what a DNA test revealed in 2011.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/jimmy-stewart-yeti-finger-20261226.mp3" type="audio/mpeg" length="585216"/>
+      <guid isPermaLink="false">realstory-jimmy-stewart-yeti-finger-20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 18:45:43 GMT</pubDate>
+      <itunes:duration>37</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Brother Michael Caine's Mother Never Mentioned</title>
       <description>After his mother Ellen died in 1989, actor Michael Caine learned from a reporter that he had an older half-brother, David Burchell, living in an institution.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/michael-caine-hidden-brother-20261226.mp3" type="audio/mpeg" length="729600"/>
