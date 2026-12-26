@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Missing Mom Who Was Gerald Stano's Nameless Victim</title>
+      <description>DNA and genetic genealogy identified Clara Marrone, a New Jersey mother of five found stabbed in Altamonte Springs, Florida, in 1974, and brought her son Joseph Ireland an answer after 52 years.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/clara-marrone-wedding-rings-20261226.mp3" type="audio/mpeg" length="723072"/>
+      <guid isPermaLink="false">crime-clara-marrone-wedding-rings-20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 01:08:22 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Tupac's Murder Was Unsolved Until Keffe D Wrote a Book</title>
       <description>How Duane "Keffe D" Davis's own memoir and interviews helped lead to a guilty verdict nearly 30 years after the Las Vegas drive-by shooting.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/tupac-keffe-d-memoir-20261225.mp3" type="audio/mpeg" length="660480"/>
