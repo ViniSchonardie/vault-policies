@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Geese That Hit Sully's Plane Weren't From New York</title>
+      <description>How Smithsonian scientists used DNA and hydrogen in feathers from US Airways Flight 1549's engines to trace the birds behind the Miracle on the Hudson.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/us-airways-1549-geese-feathers-20261226.mp3" type="audio/mpeg" length="761088"/>
+      <guid isPermaLink="false">aviation-us-airways-1549-geese-feathers-20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 01:30:36 GMT</pubDate>
+      <itunes:duration>48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Why Air France 447's Stall Alarm Went Silent Mid-Fall</title>
       <description>The Airbus A330 lost over the Atlantic in 2009 had a stall warning that cut out when its airspeed readings became invalid, even though the jet was still stalled.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/air-france-447-silent-stall-warning-20261225.mp3" type="audio/mpeg" length="727296"/>
