@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Artemis II Astronauts Saw the Moon Getting Hit</title>
+      <description>During a solar eclipse seen from behind the far side, NASA's Orion crew spotted meteorite impact flashes that could help scientists protect future lunar bases.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/artemis-ii-impact-flashes-20261226.mp3" type="audio/mpeg" length="743040"/>
+      <guid isPermaLink="false">space-artemis-ii-impact-flashes-20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 01:26:01 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Curiosity's Mars Selfie Took 57 Moves of an Aging Arm</title>
       <description>NASA's Curiosity rover photographed itself in Gale Crater using a gentler robotic arm routine, just before becoming the longest-operating mission on the Martian surface.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/curiosity-record-selfie-worn-arm-20261225.mp3" type="audio/mpeg" length="714624"/>
