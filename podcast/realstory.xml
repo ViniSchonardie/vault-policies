@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Brother Michael Caine's Mother Never Mentioned</title>
+      <description>After his mother Ellen died in 1989, actor Michael Caine learned from a reporter that he had an older half-brother, David Burchell, living in an institution.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/michael-caine-hidden-brother-20261226.mp3" type="audio/mpeg" length="729600"/>
+      <guid isPermaLink="false">realstory-michael-caine-hidden-brother-20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 14:47:00 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Why No One Rushed to Help Queen Elizabeth II</title>
       <description>Michael Fagan’s second Buckingham Palace break-in exposed what happened when Queen Elizabeth II called her own switchboard for police.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/queen-elizabeth-bedroom-intruder-20261226.mp3" type="audio/mpeg" length="590592"/>
