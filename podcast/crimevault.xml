@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Day Lizzie Borden Fainted at Her Own Murder Trial</title>
+      <description>In 1893, a Fall River woman accused of killing her father and stepmother with a hatchet saw their skulls shown in court, and a jury of twelve men acquitted her.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/lizzie-borden-fathers-skull-20261226.mp3" type="audio/mpeg" length="748416"/>
+      <guid isPermaLink="false">crime-lizzie-borden-fathers-skull-20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 18:07:25 GMT</pubDate>
+      <itunes:duration>47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Pizza Crust That Cornered the Gilgo Beach Killer</title>
       <description>How DNA from Rex Heuermann's discarded pizza crust in Manhattan was compared with a hair found on Megan Waterman, and how the Long Island serial killer case finally ended.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/gilgo-beach-pizza-crust-20261226.mp3" type="audio/mpeg" length="707712"/>
