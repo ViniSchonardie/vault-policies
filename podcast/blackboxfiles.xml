@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Air India Flight 171 Relit Both Engines. Why Did It Crash?</title>
+      <description>India’s preliminary report on Air India Flight 171 traces the Boeing 787’s loss of thrust to two fuel switches that moved one second apart.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/air-india-171-one-second-apart-20261226.mp3" type="audio/mpeg" length="635904"/>
+      <guid isPermaLink="false">aviation-air-india-171-one-second-apart-20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 14:28:55 GMT</pubDate>
+      <itunes:duration>40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Geese That Hit Sully's Plane Weren't From New York</title>
       <description>How Smithsonian scientists used DNA and hydrogen in feathers from US Airways Flight 1549's engines to trace the birds behind the Miracle on the Hudson.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/us-airways-1549-geese-feathers-20261226.mp3" type="audio/mpeg" length="761088"/>
