@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>The Piece of Ear Mike Tyson Left in the Ring</title>
+      <description>After the 1997 Bite Fight in Las Vegas, an MGM Grand employee found part of Evander Holyfield's ear, and the rivalry ended in a way nobody expected.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/tyson-holyfield-missing-ear-piece-20261227.mp3" type="audio/mpeg" length="680448"/>
+      <guid isPermaLink="false">sportscrime-tyson-holyfield-missing-ear-piece-20261227</guid>
+      <pubDate>Sun, 27 Dec 2026 01:56:12 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Why Gilbert Arenas Brought 4 Guns to an NBA Locker Room</title>
       <description>How a card game argument between Washington Wizards teammates Gilbert Arenas and Javaris Crittenton led to season-ending NBA suspensions.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/gilbert-arenas-pick-one-guns-20261226.mp3" type="audio/mpeg" length="702720"/>
