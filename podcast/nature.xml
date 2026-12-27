@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>The Komodo Dragon Who Was Both Mum and Dad</title>
+      <description>Flora, a female at Chester Zoo in England, hatched five young by parthenogenesis, and DNA paternity tests confirmed that no male was involved.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/komodo-dragon-flora-virgin-birth-20261227.mp3" type="audio/mpeg" length="654720"/>
+      <guid isPermaLink="false">nature-komodo-dragon-flora-virgin-birth-20261227</guid>
+      <pubDate>Sun, 27 Dec 2026 01:17:28 GMT</pubDate>
+      <itunes:duration>41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Wood Frog That Should Have Frozen to Death</title>
       <description>Alaska's wood frogs spend winter with no heartbeat, protected by sugar from their own liver, and five of them survived a cold that scientists thought was lethal.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/wood-frog-frozen-seven-months-20261226.mp3" type="audio/mpeg" length="708864"/>
