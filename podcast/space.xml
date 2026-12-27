@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Did Apollo 14 Bring Back a Piece of Earth?</title>
+      <description>Zircon crystals in Apollo 14’s Big Bertha sample sparked a debate over where a four-billion-year-old fragment formed.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/apollo-14-big-bertha-earth-rock-20261227.mp3" type="audio/mpeg" length="615936"/>
+      <guid isPermaLink="false">space-apollo-14-big-bertha-earth-rock-20261227</guid>
+      <pubDate>Sun, 27 Dec 2026 17:24:47 GMT</pubDate>
+      <itunes:duration>38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>What Spirit Rover's Stuck Wheel Dug Up on Mars</title>
       <description>In 2007, NASA's Mars rover Spirit exposed a patch of nearly pure silica near Home Plate in Gusev crater, a clue to ancient hot springs or volcanic steam vents.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/spirit-rover-broken-wheel-20261227.mp3" type="audio/mpeg" length="701184"/>
