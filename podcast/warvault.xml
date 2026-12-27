@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Hiroo Onoda Wouldn't Stop Until a Bookseller Told Him To</title>
+      <description>Japanese holdout Lieutenant Hiroo Onoda kept up a guerrilla war on Lubang Island in the Philippines until his former commander flew in to relieve him of duty in 1974.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/hiroo-onoda-bookseller-order-20261227.mp3" type="audio/mpeg" length="685824"/>
+      <guid isPermaLink="false">warvault-hiroo-onoda-bookseller-order-20261227</guid>
+      <pubDate>Sun, 27 Dec 2026 01:50:23 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Noriega Outlasted Van Halen, but Not the Pope's Envoy</title>
       <description>In the 1989 invasion of Panama, U.S. troops used deafening rock music against Manuel Noriega, while a Vatican diplomat quietly worked on his surrender.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/noriega-vatican-embassy-rock-music-20261226.mp3" type="audio/mpeg" length="746496"/>
