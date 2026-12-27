@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>What Stopped the Gimli Glider on a Racetrack?</title>
+      <description>Air Canada Flight 143 ran out of fuel after a pounds-to-kilograms mix-up and made an emergency landing at Gimli Motorsports Park.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/gimli-glider-wrong-unit-20261227.mp3" type="audio/mpeg" length="661632"/>
+      <guid isPermaLink="false">aviation-gimli-glider-wrong-unit-20261227</guid>
+      <pubDate>Sun, 27 Dec 2026 01:31:10 GMT</pubDate>
+      <itunes:duration>41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Austrian Airlines 111: Its Own Ice Shields Failed It</title>
       <description>How a Fokker 70 flying from Vienna to Munich lost thrust in both engines, crash-landed in a snowy field in January 2004, and eventually returned to the sky.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/austrian-111-ice-shields-20261226.mp3" type="audio/mpeg" length="723840"/>
