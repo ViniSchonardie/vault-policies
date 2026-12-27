@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>They Checked 3I/ATLAS for Aliens. Nine Signals Were Left</title>
+      <description>Breakthrough Listen pointed the Green Bank Telescope at the interstellar comet in December 2025 to hunt for radio transmitters, and this is what the search found.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/3i-atlas-phone-signal-test-20261227.mp3" type="audio/mpeg" length="782592"/>
+      <guid isPermaLink="false">space-3i-atlas-phone-signal-test-20261227</guid>
+      <pubDate>Sun, 27 Dec 2026 01:26:36 GMT</pubDate>
+      <itunes:duration>49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>NASA's Roman Telescope Has a Spy Twin. Where Is It?</title>
       <description>How two unused National Reconnaissance Office telescopes led to the Nancy Grace Roman Space Telescope, and what happened to the spare NASA didn't launch.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/roman-telescope-spy-mirror-20261226.mp3" type="audio/mpeg" length="694272"/>
