@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Question to Police That Caught the BTK Killer</title>
+      <description>How a floppy disk, a newspaper ad and a church computer in Wichita, Kansas led detectives to serial killer Dennis Rader.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/btk-floppy-disk-question-20261227.mp3" type="audio/mpeg" length="651648"/>
+      <guid isPermaLink="false">crime-btk-floppy-disk-question-20261227</guid>
+      <pubDate>Sun, 27 Dec 2026 18:07:29 GMT</pubDate>
+      <itunes:duration>41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Why Police Put Blood in Solo Cups in the Karen Read Case</title>
       <description>A retired Canton police lieutenant defends his unusual way of gathering evidence after Boston officer John O'Keefe was found in the snow.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/karen-read-solo-cups-20261227.mp3" type="audio/mpeg" length="720384"/>
