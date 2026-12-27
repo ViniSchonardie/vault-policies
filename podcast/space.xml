@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>What Spirit Rover's Stuck Wheel Dug Up on Mars</title>
+      <description>In 2007, NASA's Mars rover Spirit exposed a patch of nearly pure silica near Home Plate in Gusev crater, a clue to ancient hot springs or volcanic steam vents.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/spirit-rover-broken-wheel-20261227.mp3" type="audio/mpeg" length="701184"/>
+      <guid isPermaLink="false">space-spirit-rover-broken-wheel-20261227</guid>
+      <pubDate>Sun, 27 Dec 2026 13:27:17 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>They Checked 3I/ATLAS for Aliens. Nine Signals Were Left</title>
       <description>Breakthrough Listen pointed the Green Bank Telescope at the interstellar comet in December 2025 to hunt for radio transmitters, and this is what the search found.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/3i-atlas-phone-signal-test-20261227.mp3" type="audio/mpeg" length="782592"/>
