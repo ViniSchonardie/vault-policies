@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Why Police Put Blood in Solo Cups in the Karen Read Case</title>
+      <description>A retired Canton police lieutenant defends his unusual way of gathering evidence after Boston officer John O'Keefe was found in the snow.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/karen-read-solo-cups-20261227.mp3" type="audio/mpeg" length="720384"/>
+      <guid isPermaLink="false">crime-karen-read-solo-cups-20261227</guid>
+      <pubDate>Sun, 27 Dec 2026 13:11:06 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Scott Peterson’s Widower Story Had One Problem</title>
       <description>Amber Frey gave detectives a date that put Scott Peterson’s claim about losing his wife before Laci Peterson disappeared.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/laci-peterson-paris-call-20261227.mp3" type="audio/mpeg" length="665088"/>
