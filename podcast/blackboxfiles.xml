@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>British Airways 9 Lost All 4 Engines to an Invisible Cloud</title>
+      <description>In 1982, Captain Eric Moody's Boeing 747 glided powerless through the night near Java after flying into volcanic ash from Mount Galunggung that weather radar couldn't detect.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/british-airways-9-invisible-ash-20261227.mp3" type="audio/mpeg" length="743808"/>
+      <guid isPermaLink="false">aviation-british-airways-9-invisible-ash-20261227</guid>
+      <pubDate>Sun, 27 Dec 2026 14:29:25 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>What Stopped the Gimli Glider on a Racetrack?</title>
       <description>Air Canada Flight 143 ran out of fuel after a pounds-to-kilograms mix-up and made an emergency landing at Gimli Motorsports Park.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/gimli-glider-wrong-unit-20261227.mp3" type="audio/mpeg" length="661632"/>
