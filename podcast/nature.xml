@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Scientists Only Knew This Shark Dead. Then, YouTube.</title>
+      <description>A biologist looking for the rare smoothtooth blacktip shark spotted a living one in an angler's beach fishing video from Oman.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/smoothtooth-blacktip-shark-found-alive-on-youtube-20261227.mp3" type="audio/mpeg" length="670848"/>
+      <guid isPermaLink="false">nature-smoothtooth-blacktip-shark-found-alive-on-youtube-20261227</guid>
+      <pubDate>Sun, 27 Dec 2026 17:14:53 GMT</pubDate>
+      <itunes:duration>42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Why Crows Held a 17-Year Grudge Against One Mask</title>
       <description>A University of Washington experiment by John Marzluff tested whether campus crows could recognize a threatening human face and pass the warning on to other birds.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/crows-remember-the-mask-20261227.mp3" type="audio/mpeg" length="656256"/>
