@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>The Court Order That Made Barry Seal a Clay Pigeon</title>
+      <description>In Baton Rouge, a drug smuggler turned DEA informant who helped expose Pablo Escobar was sentenced to nights at a Salvation Army halfway house, with no gun and no armed guards.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/barry-seal-halfway-house-order-20261227.mp3" type="audio/mpeg" length="689664"/>
+      <guid isPermaLink="false">drugempire-barry-seal-halfway-house-order-20261227</guid>
+      <pubDate>Sun, 27 Dec 2026 19:38:13 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Why Ryan Wedding's Crew Allegedly Paid a Crime Blogger</title>
       <description>US prosecutors say a Canadian site called The Dirty News posted a federal witness's picture before he was shot dead in Medellín, Colombia.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/ryan-wedding-witness-photo-20261227.mp3" type="audio/mpeg" length="730368"/>
