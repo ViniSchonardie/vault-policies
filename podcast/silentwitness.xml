@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Amanda Knox's Jury Heard the Banned Interrogation</title>
+      <description>How a police interrogation ruled inadmissible in the Meredith Kercher murder trial in Perugia still reached the same jurors through a second, concurrent case.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/amanda-knox-false-hiv-test-20261227.mp3" type="audio/mpeg" length="729600"/>
+      <guid isPermaLink="false">trials-amanda-knox-false-hiv-test-20261227</guid>
+      <pubDate>Sun, 27 Dec 2026 01:43:14 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Emmett Till's Killers Sold Their Confession for $4,000</title>
       <description>After an all-white Mississippi jury acquitted Roy Bryant and J.W. Milam in 1955, double jeopardy let them admit the murder in Look magazine.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/emmett-till-killers-sold-confession-20261226.mp3" type="audio/mpeg" length="729216"/>
