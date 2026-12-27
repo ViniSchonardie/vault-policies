@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Scott Peterson's Juror Wrote to Him in Prison</title>
+      <description>Richelle Nice, Juror No. 7 in the Laci Peterson murder trial, left a restraining order off her jury questionnaire, and a California judge had to decide whether that tainted the verdict.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/scott-peterson-juror-letters-20261227.mp3" type="audio/mpeg" length="691200"/>
+      <guid isPermaLink="false">trials-scott-peterson-juror-letters-20261227</guid>
+      <pubDate>Sun, 27 Dec 2026 16:40:52 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Amanda Knox's Jury Heard the Banned Interrogation</title>
       <description>How a police interrogation ruled inadmissible in the Meredith Kercher murder trial in Perugia still reached the same jurors through a second, concurrent case.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/amanda-knox-false-hiv-test-20261227.mp3" type="audio/mpeg" length="729600"/>
