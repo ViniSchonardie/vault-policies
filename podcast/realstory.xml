@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Why David Bowie Lied About the Punch That Changed His Eye</title>
+      <description>How a schoolyard fight with George Underwood left David Bowie with a permanently dilated pupil, and why the two stayed friends.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/david-bowie-eye-punch-album-art-20261228.mp3" type="audio/mpeg" length="680064"/>
+      <guid isPermaLink="false">realstory-david-bowie-eye-punch-album-art-20261228</guid>
+      <pubDate>Mon, 28 Dec 2026 18:45:32 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Churchill's Doctor Found a Way Around Prohibition</title>
       <description>After a car struck Winston Churchill in New York in 1931, Dr. Otto Pickhardt signed a note saying his convalescence required alcoholic spirits, especially at meal times.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/winston-churchill-prohibition-note-20261228.mp3" type="audio/mpeg" length="728064"/>
