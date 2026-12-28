@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Why Apollo 12 Made the Moon Ring</title>
+      <description>Apollo 12’s seismometer recorded nearly an hour of lunar shaking after NASA deliberately crashed the empty ascent stage of Intrepid.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/apollo-12-moon-rang-20261228.mp3" type="audio/mpeg" length="614016"/>
+      <guid isPermaLink="false">space-apollo-12-moon-rang-20261228</guid>
+      <pubDate>Mon, 28 Dec 2026 01:26:25 GMT</pubDate>
+      <itunes:duration>38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Did Apollo 14 Bring Back a Piece of Earth?</title>
       <description>Zircon crystals in Apollo 14’s Big Bertha sample sparked a debate over where a four-billion-year-old fragment formed.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/apollo-14-big-bertha-earth-rock-20261227.mp3" type="audio/mpeg" length="615936"/>
