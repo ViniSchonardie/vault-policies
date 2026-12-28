@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Robert Durst Admitted the Saws and Beat the Murder Charge</title>
+      <description>How real estate heir Robert Durst was acquitted of murdering his Galveston neighbor Morris Black, then undone when a 1999 letter of his, uncovered during the filming of HBO's The Jinx, matched the misspelling on an anonymous envelope.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/robert-durst-20261228.mp3" type="audio/mpeg" length="722688"/>
+      <guid isPermaLink="false">trials-robert-durst-20261228</guid>
+      <pubDate>Mon, 28 Dec 2026 16:41:04 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Richard Jewell and the FBI's Fake Training Movie</title>
       <description>The security guard who found the 1996 Atlanta Olympics bomb became an FBI suspect, was never charged, and his estate later lost his libel case against the Atlanta Journal-Constitution.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/richard-jewell-20261228.mp3" type="audio/mpeg" length="767616"/>
