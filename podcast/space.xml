@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Why Philae Was So Hard to Find</title>
+      <description>Rosetta’s OSIRIS camera found the Philae lander on Comet 67P and showed why it struggled to stay in touch.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/philae-lost-in-comet-crack-20261228.mp3" type="audio/mpeg" length="635520"/>
+      <guid isPermaLink="false">space-philae-lost-in-comet-crack-20261228</guid>
+      <pubDate>Mon, 28 Dec 2026 17:25:04 GMT</pubDate>
+      <itunes:duration>40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Why NASA Risked an Explosion to Save Voyager 1</title>
       <description>Engineers revived roll thrusters that had been written off since 2004, using a risky command sent to a spacecraft in interstellar space.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/voyager-1-dead-thrusters-20261228.mp3" type="audio/mpeg" length="742272"/>
