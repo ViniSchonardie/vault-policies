@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The US Warship a Cruise Captain Named Off Cuba</title>
+      <description>Passengers aboard Holland America's Volendam filmed the USS Hershel "Woody" Williams near Playa Covarrubias on Christmas Eve 2026, as US-Cuba tensions grew.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/uss-woody-williams-cuba-cruise-passenger-video-20261228.mp3" type="audio/mpeg" length="763008"/>
+      <guid isPermaLink="false">warvault-uss-woody-williams-cuba-cruise-passenger-video-20261228</guid>
+      <pubDate>Mon, 28 Dec 2026 17:51:50 GMT</pubDate>
+      <itunes:duration>48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The CIA Lied About a Missing F-15 Colonel in Iran</title>
       <description>In April 2026, a downed F-15E weapon systems officer hid in the Zagros Mountains while a CIA deception campaign misled the Iranian forces hunting him.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/iran-f15e-airman-cia-rumour-20261228.mp3" type="audio/mpeg" length="690432"/>
