@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Robert Durst's Hot Mic Confession Wasn't What You Heard</title>
+      <description>The famous bathroom audio that ended HBO's The Jinx was rearranged in editing, and the murder case against the real estate heir had an even stranger ending.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/robert-durst-edited-confession-20261228.mp3" type="audio/mpeg" length="719616"/>
+      <guid isPermaLink="false">crime-robert-durst-edited-confession-20261228</guid>
+      <pubDate>Mon, 28 Dec 2026 01:09:13 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Question to Police That Caught the BTK Killer</title>
       <description>How a floppy disk, a newspaper ad and a church computer in Wichita, Kansas led detectives to serial killer Dennis Rader.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/btk-floppy-disk-question-20261227.mp3" type="audio/mpeg" length="651648"/>
