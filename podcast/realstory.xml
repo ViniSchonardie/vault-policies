@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Churchill's Doctor Found a Way Around Prohibition</title>
+      <description>After a car struck Winston Churchill in New York in 1931, Dr. Otto Pickhardt signed a note saying his convalescence required alcoholic spirits, especially at meal times.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/winston-churchill-prohibition-note-20261228.mp3" type="audio/mpeg" length="728064"/>
+      <guid isPermaLink="false">realstory-winston-churchill-prohibition-note-20261228</guid>
+      <pubDate>Mon, 28 Dec 2026 14:46:53 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Killer Behind Nike's 'Just Do It'</title>
       <description>How Gary Gilmore's final words before a Utah firing squad in 1977 inspired adman Dan Wieden to write one of advertising's best-known slogans.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/gary-gilmore-nike-slogan-20261228.mp3" type="audio/mpeg" length="688896"/>
