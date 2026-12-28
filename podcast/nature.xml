@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>The Sea Slug That Cuts Off Its Own Head and Crawls Away</title>
+      <description>Elysia marginata, a solar-powered sea slug studied in Japan, can shed its entire body, heart included, and regenerate a new one in about three weeks.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/sea-slug-severed-head-regrows-body-20261228.mp3" type="audio/mpeg" length="671232"/>
+      <guid isPermaLink="false">nature-sea-slug-severed-head-regrows-body-20261228</guid>
+      <pubDate>Mon, 28 Dec 2026 17:15:54 GMT</pubDate>
+      <itunes:duration>42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Happy the Elephant Found the X Only a Mirror Could Show</title>
       <description>An Asian elephant at the Bronx Zoo touched a painted mark she could see only in her reflection, a sign of self-awareness that later featured in a fight over animal rights.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/happy-elephant-mirror-x-20261228.mp3" type="audio/mpeg" length="660864"/>
