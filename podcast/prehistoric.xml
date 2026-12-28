@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Did a Neanderthal Really Drill This Rotten Tooth?</title>
+      <description>A Neanderthal molar from Chagyrskaya Cave in Siberia may be the oldest known evidence of dentistry, but some outside experts think a toothpick is more likely.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/neanderthal-dentist-drilled-tooth-20261228.mp3" type="audio/mpeg" length="712320"/>
+      <guid isPermaLink="false">prehistoric-neanderthal-dentist-drilled-tooth-20261228</guid>
+      <pubDate>Mon, 28 Dec 2026 01:21:10 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Piltdown Man Was Buried With a Cricket Bat?</title>
       <description>How a human skull, an orangutan jaw and a carved bone from a Sussex gravel pit fooled scientists for 41 years, and who was behind the fossil hoax.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/piltdown-cricket-bat-20261227.mp3" type="audio/mpeg" length="724608"/>
