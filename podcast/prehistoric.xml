@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>The 114-Foot Sea Serpent With a Basilosaurus Secret</title>
+      <description>In 1845 fossil hunter Albert Koch brought New York a giant skeleton called Hydrarchos, assembled mostly from the bones of prehistoric whales.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/basilosaurus-fake-sea-serpent-20261228.mp3" type="audio/mpeg" length="746112"/>
+      <guid isPermaLink="false">prehistoric-basilosaurus-fake-sea-serpent-20261228</guid>
+      <pubDate>Mon, 28 Dec 2026 12:26:54 GMT</pubDate>
+      <itunes:duration>47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Did a Neanderthal Really Drill This Rotten Tooth?</title>
       <description>A Neanderthal molar from Chagyrskaya Cave in Siberia may be the oldest known evidence of dentistry, but some outside experts think a toothpick is more likely.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/neanderthal-dentist-drilled-tooth-20261228.mp3" type="audio/mpeg" length="712320"/>
