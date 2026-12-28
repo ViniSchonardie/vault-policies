@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Boeing Knew This UPS Jet Part Could Break</title>
+      <description>NTSB investigators traced the 2025 Louisville MD-11 cargo plane crash to a cracked bearing in the left engine mount, a part that had failed on other aircraft years earlier.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/ups-2976-bearing-letter-20261228.mp3" type="audio/mpeg" length="749952"/>
+      <guid isPermaLink="false">aviation-ups-2976-bearing-letter-20261228</guid>
+      <pubDate>Mon, 28 Dec 2026 14:31:28 GMT</pubDate>
+      <itunes:duration>47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Helios 522 Kept Circling With Nobody Flying It</title>
       <description>How a cockpit warning horn with two meanings left a Helios Airways Boeing 737 on autopilot near Athens in 2005, and what changed on older 737s afterward.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/helios-522-one-horn-two-meanings-20261228.mp3" type="audio/mpeg" length="759168"/>
