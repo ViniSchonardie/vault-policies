@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Son of Sam Was Caught by a Parking Ticket</title>
+      <description>How a witness's tip about parked cars in Brooklyn led police to David Berkowitz, the .44 Caliber Killer who terrorized New York City in 1976 and 1977.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/son-of-sam-parking-ticket-20261228.mp3" type="audio/mpeg" length="694656"/>
+      <guid isPermaLink="false">crime-son-of-sam-parking-ticket-20261228</guid>
+      <pubDate>Mon, 28 Dec 2026 18:08:45 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The ID Check Police Skipped on Jeffrey Dahmer</title>
       <description>In 1991, Milwaukee officers returned a drugged 14-year-old to a serial killer's apartment despite the protests of three women.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/dahmer-police-returned-boy-20261228.mp3" type="audio/mpeg" length="716544"/>
