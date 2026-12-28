@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Why Jack Ruby's Murder Conviction Was Thrown Out</title>
+      <description>How a Texas appeals court reversed the death sentence of Lee Harvey Oswald's killer in 1966, and why he died before a second trial could begin.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/jack-ruby-soap-gun-jailbreak-20261228.mp3" type="audio/mpeg" length="766464"/>
+      <guid isPermaLink="false">trials-jack-ruby-soap-gun-jailbreak-20261228</guid>
+      <pubDate>Mon, 28 Dec 2026 20:39:50 GMT</pubDate>
+      <itunes:duration>48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Robert Durst Admitted the Saws and Beat the Murder Charge</title>
       <description>How real estate heir Robert Durst was acquitted of murdering his Galveston neighbor Morris Black, then undone when a 1999 letter of his, uncovered during the filming of HBO's The Jinx, matched the misspelling on an anonymous envelope.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/robert-durst-20261228.mp3" type="audio/mpeg" length="722688"/>
