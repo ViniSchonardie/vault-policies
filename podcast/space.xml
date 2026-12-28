@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Why NASA Risked an Explosion to Save Voyager 1</title>
+      <description>Engineers revived roll thrusters that had been written off since 2004, using a risky command sent to a spacecraft in interstellar space.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/voyager-1-dead-thrusters-20261228.mp3" type="audio/mpeg" length="742272"/>
+      <guid isPermaLink="false">space-voyager-1-dead-thrusters-20261228</guid>
+      <pubDate>Mon, 28 Dec 2026 13:29:36 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Why Apollo 12 Made the Moon Ring</title>
       <description>Apollo 12’s seismometer recorded nearly an hour of lunar shaking after NASA deliberately crashed the empty ascent stage of Intrepid.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/apollo-12-moon-rang-20261228.mp3" type="audio/mpeg" length="614016"/>
