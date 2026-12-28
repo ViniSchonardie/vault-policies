@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The CIA Lied About a Missing F-15 Colonel in Iran</title>
+      <description>In April 2026, a downed F-15E weapon systems officer hid in the Zagros Mountains while a CIA deception campaign misled the Iranian forces hunting him.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/iran-f15e-airman-cia-rumour-20261228.mp3" type="audio/mpeg" length="690432"/>
+      <guid isPermaLink="false">warvault-iran-f15e-airman-cia-rumour-20261228</guid>
+      <pubDate>Mon, 28 Dec 2026 13:51:16 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Ambassador Who Swam Near a Missing H-Bomb</title>
       <description>After a B-52 collided with its tanker over Palomares, Spain, in 1966, US ambassador Angier Biddle Duke went into the sea to calm fears of radiation.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/palomares-ambassador-h-bomb-swim-20261228.mp3" type="audio/mpeg" length="726912"/>
