@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The ID Check Police Skipped on Jeffrey Dahmer</title>
+      <description>In 1991, Milwaukee officers returned a drugged 14-year-old to a serial killer's apartment despite the protests of three women.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/dahmer-police-returned-boy-20261228.mp3" type="audio/mpeg" length="716544"/>
+      <guid isPermaLink="false">crime-dahmer-police-returned-boy-20261228</guid>
+      <pubDate>Mon, 28 Dec 2026 13:15:19 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Robert Durst's Hot Mic Confession Wasn't What You Heard</title>
       <description>The famous bathroom audio that ended HBO's The Jinx was rearranged in editing, and the murder case against the real estate heir had an even stranger ending.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/robert-durst-edited-confession-20261228.mp3" type="audio/mpeg" length="719616"/>
