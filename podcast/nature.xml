@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Veronika the Cow Flipped Her Broom on Purpose</title>
+      <description>A pet Swiss Brown cow in Austria uses the bristles of a deck brush on her back and the smooth handle on her sensitive lower body, the first documented tool use in cattle.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/veronika-cow-uses-both-ends-20261228.mp3" type="audio/mpeg" length="719232"/>
+      <guid isPermaLink="false">nature-veronika-cow-uses-both-ends-20261228</guid>
+      <pubDate>Mon, 28 Dec 2026 01:20:07 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Scientists Only Knew This Shark Dead. Then, YouTube.</title>
       <description>A biologist looking for the rare smoothtooth blacktip shark spotted a living one in an angler's beach fishing video from Oman.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/smoothtooth-blacktip-shark-found-alive-on-youtube-20261227.mp3" type="audio/mpeg" length="670848"/>
