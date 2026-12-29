@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>NASA Sent a Robot to Save Swift. The Robot Fell First</title>
+      <description>How Katalyst's three-armed LINK spacecraft tried to boost the falling Neil Gehrels Swift Observatory in 2026, and what went wrong in orbit.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/swift-telescope-robot-rescuer-fell-first-20261229.mp3" type="audio/mpeg" length="681984"/>
+      <guid isPermaLink="false">space-swift-telescope-robot-rescuer-fell-first-20261229</guid>
+      <pubDate>Tue, 29 Dec 2026 01:38:12 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Why Philae Was So Hard to Find</title>
       <description>Rosetta’s OSIRIS camera found the Philae lander on Comet 67P and showed why it struggled to stay in touch.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/philae-lost-in-comet-crack-20261228.mp3" type="audio/mpeg" length="635520"/>
