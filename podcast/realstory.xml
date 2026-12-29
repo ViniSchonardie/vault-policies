@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Why Einstein's Brain Ended Up Under a Beer Cooler</title>
+      <description>Pathologist Thomas Harvey removed the physicist's brain without permission in 1955, then carried it from Princeton to the Midwest for decades.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/einstein-brain-cider-box-20261229.mp3" type="audio/mpeg" length="710400"/>
+      <guid isPermaLink="false">realstory-einstein-brain-cider-box-20261229</guid>
+      <pubDate>Tue, 29 Dec 2026 18:45:54 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>LBJ Taped a Phone Call About His Pants</title>
       <description>In August 1964, President Lyndon B. Johnson called Joe Haggar Jr. of the Haggar clothing company with very graphic tailoring instructions, and his own recordings captured the exchange.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/lyndon-johnson-pants-call-20261229.mp3" type="audio/mpeg" length="689664"/>
