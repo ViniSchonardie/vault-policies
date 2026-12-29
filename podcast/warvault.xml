@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Why Stauffenberg's Second Bomb Never Reached Hitler</title>
+      <description>In the July 20, 1944 plot at the Wolf's Lair, a rushed officer armed only half his explosives and a heavy table leg got in the way.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/valkyrie-second-bomb-left-out-20261229.mp3" type="audio/mpeg" length="710016"/>
+      <guid isPermaLink="false">warvault-valkyrie-second-bomb-left-out-20261229</guid>
+      <pubDate>Tue, 29 Dec 2026 01:55:57 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The US Warship a Cruise Captain Named Off Cuba</title>
       <description>Passengers aboard Holland America's Volendam filmed the USS Hershel "Woody" Williams near Playa Covarrubias on Christmas Eve 2026, as US-Cuba tensions grew.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/uss-woody-williams-cuba-cruise-passenger-video-20261228.mp3" type="audio/mpeg" length="763008"/>
