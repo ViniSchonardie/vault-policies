@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Jimothy the Raccoon Might Not Be the Only One</title>
+      <description>Seattle's viral round raccoon probably has short spine syndrome, and claimed sightings from 2017 hint that another raccoon shared his strange shape.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/jimothy-short-spine-raccoon-20261229.mp3" type="audio/mpeg" length="676224"/>
+      <guid isPermaLink="false">nature-jimothy-short-spine-raccoon-20261229</guid>
+      <pubDate>Tue, 29 Dec 2026 12:21:51 GMT</pubDate>
+      <itunes:duration>42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Why Neil the Seal Picks Fights With Parked Cars</title>
       <description>A young southern elephant seal in Tasmania bends bollards, cuddles traffic cones and blocks roads, and with no other young males to spar with, he practises for dominance battles on cars.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/neil-the-seal-traffic-cones-20261229.mp3" type="audio/mpeg" length="668928"/>
