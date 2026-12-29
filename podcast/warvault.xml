@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Did F-35s Hit Havana Without Ever Entering Cuba?</title>
+      <description>US F-35A jets struck a naval shipyard in the Port of Havana in December 2026, and Washington and the Cuban government disagree about what was really there.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/havana-shipyard-strike-f35-glide-bombs-20261229.mp3" type="audio/mpeg" length="755328"/>
+      <guid isPermaLink="false">warvault-havana-shipyard-strike-f35-glide-bombs-20261229</guid>
+      <pubDate>Tue, 29 Dec 2026 13:51:32 GMT</pubDate>
+      <itunes:duration>47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Why Stauffenberg's Second Bomb Never Reached Hitler</title>
       <description>In the July 20, 1944 plot at the Wolf's Lair, a rushed officer armed only half his explosives and a heavy table leg got in the way.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/valkyrie-second-bomb-left-out-20261229.mp3" type="audio/mpeg" length="710016"/>
