@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Night Utah Raced to Execute Gary Gilmore</title>
+      <description>In January 1977 a federal judge halted a Utah firing squad hours before it was due, and state lawyers flew to Denver before dawn to appeal to the Tenth Circuit.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/gary-gilmore-overnight-flight-20261229.mp3" type="audio/mpeg" length="667776"/>
+      <guid isPermaLink="false">trials-gary-gilmore-overnight-flight-20261229</guid>
+      <pubDate>Tue, 29 Dec 2026 16:41:06 GMT</pubDate>
+      <itunes:duration>42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Rebecca Zahau Jury Verdict That Got Erased</title>
       <description>How a civil jury held Adam Shacknai responsible for a 2011 death at Coronado's Spreckels Mansion, and why a settlement later wiped out the $5.2 million judgment.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/rebecca-zahau-erased-verdict-20261229.mp3" type="audio/mpeg" length="716928"/>
