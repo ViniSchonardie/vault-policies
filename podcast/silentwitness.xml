@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Twinkie Defense Was Never Actually Argued</title>
+      <description>What Dan White's lawyers really told the jury about junk food and depression after the killings of Harvey Milk and San Francisco mayor George Moscone.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/dan-white-twinkie-defense-myth-20261229.mp3" type="audio/mpeg" length="705024"/>
+      <guid isPermaLink="false">trials-dan-white-twinkie-defense-myth-20261229</guid>
+      <pubDate>Tue, 29 Dec 2026 20:39:38 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Night Utah Raced to Execute Gary Gilmore</title>
       <description>In January 1977 a federal judge halted a Utah firing squad hours before it was due, and state lawyers flew to Denver before dawn to appeal to the Tenth Circuit.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/gary-gilmore-overnight-flight-20261229.mp3" type="audio/mpeg" length="667776"/>
