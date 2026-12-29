@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Sirocco the Kākāpō Loved Human Heads Too Much</title>
+      <description>How a hand-raised, flightless New Zealand parrot imprinted on people, and why a conservation vet turned a rugby helmet into a sperm collector to help save his species.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/sirocco-kakapo-helmet-20261229.mp3" type="audio/mpeg" length="635520"/>
+      <guid isPermaLink="false">nature-sirocco-kakapo-helmet-20261229</guid>
+      <pubDate>Tue, 29 Dec 2026 17:16:38 GMT</pubDate>
+      <itunes:duration>40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Jimothy the Raccoon Might Not Be the Only One</title>
       <description>Seattle's viral round raccoon probably has short spine syndrome, and claimed sightings from 2017 hint that another raccoon shared his strange shape.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/jimothy-short-spine-raccoon-20261229.mp3" type="audio/mpeg" length="676224"/>
