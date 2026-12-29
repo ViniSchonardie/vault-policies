@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Something Kept Biting This Spinosaurus in the Face</title>
+      <description>A fossil jawbone from Morocco carries healed bite wounds suggesting these giant sail-backed dinosaurs fought their own kind.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/spinosaurus-eleven-bite-wounds-20261229.mp3" type="audio/mpeg" length="674688"/>
+      <guid isPermaLink="false">prehistoric-spinosaurus-eleven-bite-wounds-20261229</guid>
+      <pubDate>Tue, 29 Dec 2026 12:24:33 GMT</pubDate>
+      <itunes:duration>42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Titanic's Would-Be Rescue Ship Sank With Dinosaurs Aboard</title>
       <description>In 1916 a German raider sank the SS Mount Temple in the Atlantic, taking 22 crates of Alberta fossils and what was likely the first known Parasaurolophus skeleton to the seabed.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/mount-temple-titanic-dinosaur-wreck-20261229.mp3" type="audio/mpeg" length="761088"/>
