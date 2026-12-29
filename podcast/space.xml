@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>NASA's Mars Radiation Detector Met Its Worst Enemy</title>
+      <description>The MARIE experiment aboard the 2001 Mars Odyssey orbiter was measuring the radiation risk for future astronauts when a large solar event hit in October 2003.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/mars-odyssey-radiation-detector-20261229.mp3" type="audio/mpeg" length="750720"/>
+      <guid isPermaLink="false">space-mars-odyssey-radiation-detector-20261229</guid>
+      <pubDate>Tue, 29 Dec 2026 13:28:27 GMT</pubDate>
+      <itunes:duration>47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>NASA Sent a Robot to Save Swift. The Robot Fell First</title>
       <description>How Katalyst's three-armed LINK spacecraft tried to boost the falling Neil Gehrels Swift Observatory in 2026, and what went wrong in orbit.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/swift-telescope-robot-rescuer-fell-first-20261229.mp3" type="audio/mpeg" length="681984"/>
