@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Luigi Mangione's Arrest and the 11 Missing Minutes</title>
+      <description>Altoona police turned off their body cameras after the McDonald's arrest in the UnitedHealthcare CEO killing, and a judge later had to decide which evidence jurors could see.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/luigi-mangione-eyebrows-note-20261229.mp3" type="audio/mpeg" length="722688"/>
+      <guid isPermaLink="false">crime-luigi-mangione-eyebrows-note-20261229</guid>
+      <pubDate>Tue, 29 Dec 2026 01:13:34 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Son of Sam Was Caught by a Parking Ticket</title>
       <description>How a witness's tip about parked cars in Brooklyn led police to David Berkowitz, the .44 Caliber Killer who terrorized New York City in 1976 and 1977.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/son-of-sam-parking-ticket-20261228.mp3" type="audio/mpeg" length="694656"/>
