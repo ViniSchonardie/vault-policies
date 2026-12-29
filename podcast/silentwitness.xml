@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Rebecca Zahau Jury Verdict That Got Erased</title>
+      <description>How a civil jury held Adam Shacknai responsible for a 2011 death at Coronado's Spreckels Mansion, and why a settlement later wiped out the $5.2 million judgment.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/rebecca-zahau-erased-verdict-20261229.mp3" type="audio/mpeg" length="716928"/>
+      <guid isPermaLink="false">trials-rebecca-zahau-erased-verdict-20261229</guid>
+      <pubDate>Tue, 29 Dec 2026 01:49:57 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Why Jack Ruby's Murder Conviction Was Thrown Out</title>
       <description>How a Texas appeals court reversed the death sentence of Lee Harvey Oswald's killer in 1966, and why he died before a second trial could begin.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/jack-ruby-soap-gun-jailbreak-20261228.mp3" type="audio/mpeg" length="766464"/>
