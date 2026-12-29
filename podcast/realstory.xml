@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Why Charlie Chaplin Had to Be Buried Twice</title>
+      <description>In 1978, grave robbers in Switzerland took the silent film legend's coffin from a village cemetery and demanded money from his widow, Oona.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/charlie-chaplin-stolen-coffin-20261229.mp3" type="audio/mpeg" length="721536"/>
+      <guid isPermaLink="false">realstory-charlie-chaplin-stolen-coffin-20261229</guid>
+      <pubDate>Tue, 29 Dec 2026 01:52:35 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Why David Bowie Lied About the Punch That Changed His Eye</title>
       <description>How a schoolyard fight with George Underwood left David Bowie with a permanently dilated pupil, and why the two stayed friends.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/david-bowie-eye-punch-album-art-20261228.mp3" type="audio/mpeg" length="680064"/>
