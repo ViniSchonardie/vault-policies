@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Why Japan's Moon Lander Is Standing on Its Nose</title>
+      <description>JAXA's SLIM spacecraft lost an engine nozzle just above the lunar surface in January 2024, and the tiny SORA-Q rover co-developed by toy company Tomy photographed the result.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/slim-upside-down-toy-robot-20261229.mp3" type="audio/mpeg" length="670464"/>
+      <guid isPermaLink="false">space-slim-upside-down-toy-robot-20261229</guid>
+      <pubDate>Tue, 29 Dec 2026 17:25:19 GMT</pubDate>
+      <itunes:duration>42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>NASA's Mars Radiation Detector Met Its Worst Enemy</title>
       <description>The MARIE experiment aboard the 2001 Mars Odyssey orbiter was measuring the radiation risk for future astronauts when a large solar event hit in October 2003.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/mars-odyssey-radiation-detector-20261229.mp3" type="audio/mpeg" length="750720"/>
