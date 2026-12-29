@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>The Finger That Blew Up Olympic Curling</title>
+      <description>Sweden accused Canada's Marc Kennedy of double-touching a curling stone at the 2026 Winter Olympics, and the fallout hit a different Canadian team.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/olympic-curling-double-touch-20261229.mp3" type="audio/mpeg" length="711168"/>
+      <guid isPermaLink="false">sportscrime-olympic-curling-double-touch-20261229</guid>
+      <pubDate>Tue, 29 Dec 2026 15:55:19 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>How 'Clicky Ponting' Fooled an Umpire With His Fingers</title>
       <description>Saltburn village cricketer Brian Devine was banned for two years after viral video caught him faking the sound of ball on bat at slip.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/clicky-ponting-finger-snap-20261229.mp3" type="audio/mpeg" length="685824"/>
