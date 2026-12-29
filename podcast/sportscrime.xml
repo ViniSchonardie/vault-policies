@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Southampton's Spy, One Coffee and a Lost Wembley Final</title>
+      <description>How an intern filming Middlesbrough's training at Rockliffe Park led to Southampton being expelled from the 2026 Championship play-offs.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/southampton-spy-intern-coffee-20261229.mp3" type="audio/mpeg" length="736896"/>
+      <guid isPermaLink="false">sportscrime-southampton-spy-intern-coffee-20261229</guid>
+      <pubDate>Tue, 29 Dec 2026 19:56:35 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Finger That Blew Up Olympic Curling</title>
       <description>Sweden accused Canada's Marc Kennedy of double-touching a curling stone at the 2026 Winter Olympics, and the fallout hit a different Canadian team.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/olympic-curling-double-touch-20261229.mp3" type="audio/mpeg" length="711168"/>
