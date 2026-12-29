@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>What Scientists Found Inside This Dinosaur Poop</title>
+      <description>A cherry-sized coprolite from Montana's Hell Creek Formation preserved feathers and bones from a diving bird, plus tiny fish scales, for 66 million years.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/tyrannosaur-poop-feather-20261229.mp3" type="audio/mpeg" length="691968"/>
+      <guid isPermaLink="false">prehistoric-tyrannosaur-poop-feather-20261229</guid>
+      <pubDate>Tue, 29 Dec 2026 17:20:22 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Something Kept Biting This Spinosaurus in the Face</title>
       <description>A fossil jawbone from Morocco carries healed bite wounds suggesting these giant sail-backed dinosaurs fought their own kind.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/spinosaurus-eleven-bite-wounds-20261229.mp3" type="audio/mpeg" length="674688"/>
