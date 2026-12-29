@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Fake Pilot's Airline Was Warned Years Earlier</title>
+      <description>Former Porter Airlines flight attendant Dallas Pokornik used a falsified ID to fly free on U.S. airlines, and emails obtained by CBC News show an acquaintance raised the alarm in 2021.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/fake-pilot-245-free-flights-20261229.mp3" type="audio/mpeg" length="737280"/>
+      <guid isPermaLink="false">aviation-fake-pilot-245-free-flights-20261229</guid>
+      <pubDate>Tue, 29 Dec 2026 14:33:23 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Lost Pan Am Plane Behind Your Safety Speech</title>
       <description>In 1952 a Pan Am DC-4 ditched in the Atlantic off San Juan, Puerto Rico, and the deaths that followed helped bring in preflight briefings on life vests and exits.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/pan-am-clipper-endeavor-safety-speech-20261229.mp3" type="audio/mpeg" length="704640"/>
