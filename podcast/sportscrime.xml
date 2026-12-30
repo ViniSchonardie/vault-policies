@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Albert Belle's Bat Was Stolen Through a Ceiling</title>
+      <description>In 1994, Cleveland reliever Jason Grimsley sneaked into the umpires' room at Comiskey Park to swap a teammate's confiscated corked bat.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/albert-belle-bat-heist-20261230.mp3" type="audio/mpeg" length="723456"/>
+      <guid isPermaLink="false">sportscrime-albert-belle-bat-heist-20261230</guid>
+      <pubDate>Wed, 30 Dec 2026 01:56:01 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Southampton's Spy, One Coffee and a Lost Wembley Final</title>
       <description>How an intern filming Middlesbrough's training at Rockliffe Park led to Southampton being expelled from the 2026 Championship play-offs.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/southampton-spy-intern-coffee-20261229.mp3" type="audio/mpeg" length="736896"/>
