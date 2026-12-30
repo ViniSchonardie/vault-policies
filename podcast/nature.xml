@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>This Shrew Shrinks Its Own Skull to Get Through Winter</title>
+      <description>Researchers near Lake Constance X-rayed wild common shrews across the seasons and saw their heads get smaller in the cold, then partly regrow in spring.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/shrew-shrinks-its-skull-20261230.mp3" type="audio/mpeg" length="683904"/>
+      <guid isPermaLink="false">nature-shrew-shrinks-its-skull-20261230</guid>
+      <pubDate>Wed, 30 Dec 2026 17:16:14 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>An Arctic Fox Walked From Norway to Canada in 76 Days</title>
       <description>Satellite tracking followed a young female blue fox from Svalbard over sea ice and Greenland's ice sheet to Ellesmere Island, at a record pace for her species.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/arctic-fox-svalbard-canada-20261230.mp3" type="audio/mpeg" length="695040"/>
