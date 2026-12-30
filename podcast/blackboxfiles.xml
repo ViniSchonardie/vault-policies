@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Atlantic Ditching Rescue Was Minutes From Turning Back</title>
+      <description>Bahamian pilot Ian Nixon ditched a Beechcraft King Air 300 off Florida, and an Air Force Reserve helicopter crew hoisted all 11 people to safety from life rafts.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/king-air-atlantic-ditching-five-minutes-of-fuel-20261230.mp3" type="audio/mpeg" length="677376"/>
+      <guid isPermaLink="false">aviation-king-air-atlantic-ditching-five-minutes-of-fuel-20261230</guid>
+      <pubDate>Wed, 30 Dec 2026 14:31:05 GMT</pubDate>
+      <itunes:duration>42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Alaska 261: The Screw Wrapped in Shredded Metal</title>
       <description>How a worn jackscrew nut in the tail of an MD-83 brought down an Alaska Airlines jet off California in 2000, and what NTSB investigators found on the recovered part.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/alaska-261-jackscrew-retest-20261230.mp3" type="audio/mpeg" length="707712"/>
