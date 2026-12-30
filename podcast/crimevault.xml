@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Fake Plates That Caught the Yorkshire Ripper</title>
+      <description>How a routine car check in Sheffield in January 1981 ended the five-year hunt for serial killer Peter Sutcliffe.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/yorkshire-ripper-toilet-break-hammer-20261230.mp3" type="audio/mpeg" length="658176"/>
+      <guid isPermaLink="false">crime-yorkshire-ripper-toilet-break-hammer-20261230</guid>
+      <pubDate>Wed, 30 Dec 2026 13:13:08 GMT</pubDate>
+      <itunes:duration>41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Menendez Brothers Are Hiding on an NBA Card</title>
       <description>Lyle and Erik Menendez can be seen sitting courtside in the background of a 1990 Mark Jackson New York Knicks basketball card, photographed after their parents' murders.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/menendez-basketball-card-20261230.mp3" type="audio/mpeg" length="741504"/>
