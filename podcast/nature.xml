@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Why Capuchin Monkeys Started Stealing Howler Babies</title>
+      <description>Camera traps on Panama's Jicarón Island recorded young male white-faced capuchins carrying infant howler monkeys for up to nine days, a behavior never before seen in wild primates.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/capuchins-carrying-howler-babies-20261230.mp3" type="audio/mpeg" length="727680"/>
+      <guid isPermaLink="false">nature-capuchins-carrying-howler-babies-20261230</guid>
+      <pubDate>Wed, 30 Dec 2026 01:17:59 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Sirocco the Kākāpō Loved Human Heads Too Much</title>
       <description>How a hand-raised, flightless New Zealand parrot imprinted on people, and why a conservation vet turned a rugby helmet into a sperm collector to help save his species.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/sirocco-kakapo-helmet-20261229.mp3" type="audio/mpeg" length="635520"/>
