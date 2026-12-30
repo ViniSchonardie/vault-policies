@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Menendez Brothers Are Hiding on an NBA Card</title>
+      <description>Lyle and Erik Menendez can be seen sitting courtside in the background of a 1990 Mark Jackson New York Knicks basketball card, photographed after their parents' murders.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/menendez-basketball-card-20261230.mp3" type="audio/mpeg" length="741504"/>
+      <guid isPermaLink="false">crime-menendez-basketball-card-20261230</guid>
+      <pubDate>Wed, 30 Dec 2026 01:08:46 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Why Did the First Lady Pose With John Wayne Gacy?</title>
       <description>In 1978, Rosalynn Carter was photographed at a Chicago reception beside a parade organizer later exposed as the Killer Clown, one of America's worst serial killers.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/gacy-first-lady-photo-20261229.mp3" type="audio/mpeg" length="683904"/>
