@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>He Beat the Goodfellas Heist Case. A Judge Used It Anyway</title>
+      <description>Vincent Asaro was acquitted in the 1978 Lufthansa robbery at Kennedy Airport, but it returned at his sentencing for a road-rage car arson in Queens.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/asaro-body-in-the-trunk-20261230.mp3" type="audio/mpeg" length="654720"/>
+      <guid isPermaLink="false">drugempire-asaro-body-in-the-trunk-20261230</guid>
+      <pubDate>Wed, 30 Dec 2026 19:44:27 GMT</pubDate>
+      <itunes:duration>41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Netflix's Fariña Drug Lord Got 17 Years but Stayed Free</title>
       <description>Galician trafficker Sito Miñanco was appealing a cocaine conviction when Spanish police arrested him again over a speedboat loaded with more than five tonnes of cocaine.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/sito-minanco-free-pending-appeal-20261230.mp3" type="audio/mpeg" length="786432"/>
