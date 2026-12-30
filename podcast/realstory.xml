@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Why He's Buried Face Down Above Marilyn Monroe</title>
+      <description>Richard Poncher's widow honored his strange burial wish at Westwood Village Memorial Park, then listed his crypt on eBay to pay off her mortgage.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/marilyn-monroe-crypt-above-20261230.mp3" type="audio/mpeg" length="680448"/>
+      <guid isPermaLink="false">realstory-marilyn-monroe-crypt-above-20261230</guid>
+      <pubDate>Wed, 30 Dec 2026 18:45:31 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Hank Williams' Driver Reached Back and Felt a Cold Hand</title>
       <description>Country legend Hank Williams died on the road to a New Year's Day 1953 concert in Canton, Ohio, and the waiting crowd thought the news was an excuse.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/hank-williams-last-ride-20261230.mp3" type="audio/mpeg" length="658176"/>
