@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Dating Game Winner She Refused to Meet Was a Killer</title>
+      <description>In 1978, bachelorette Cheryl Bradshaw turned down a date with contestant Rodney Alcala, who was later sentenced to death in California for five murders.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/rodney-alcala-dating-game-20261230.mp3" type="audio/mpeg" length="679296"/>
+      <guid isPermaLink="false">crime-rodney-alcala-dating-game-20261230</guid>
+      <pubDate>Wed, 30 Dec 2026 18:08:15 GMT</pubDate>
+      <itunes:duration>42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Fake Plates That Caught the Yorkshire Ripper</title>
       <description>How a routine car check in Sheffield in January 1981 ended the five-year hunt for serial killer Peter Sutcliffe.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/yorkshire-ripper-toilet-break-hammer-20261230.mp3" type="audio/mpeg" length="658176"/>
