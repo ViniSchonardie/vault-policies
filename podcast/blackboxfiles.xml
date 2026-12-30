@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>This Hawaiian Flight Left in 2018 and Landed in 2017</title>
+      <description>How a ten-minute delay in Auckland and the International Date Line gave passengers on Hawaiian Airlines Flight 446 to Honolulu a second New Year's Eve.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/hawaiian-446-landed-last-year-20261230.mp3" type="audio/mpeg" length="739584"/>
+      <guid isPermaLink="false">aviation-hawaiian-446-landed-last-year-20261230</guid>
+      <pubDate>Wed, 30 Dec 2026 18:33:31 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Atlantic Ditching Rescue Was Minutes From Turning Back</title>
       <description>Bahamian pilot Ian Nixon ditched a Beechcraft King Air 300 off Florida, and an Air Force Reserve helicopter crew hoisted all 11 people to safety from life rafts.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/king-air-atlantic-ditching-five-minutes-of-fuel-20261230.mp3" type="audio/mpeg" length="677376"/>
