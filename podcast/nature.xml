@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>An Arctic Fox Walked From Norway to Canada in 76 Days</title>
+      <description>Satellite tracking followed a young female blue fox from Svalbard over sea ice and Greenland's ice sheet to Ellesmere Island, at a record pace for her species.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/arctic-fox-svalbard-canada-20261230.mp3" type="audio/mpeg" length="695040"/>
+      <guid isPermaLink="false">nature-arctic-fox-svalbard-canada-20261230</guid>
+      <pubDate>Wed, 30 Dec 2026 12:22:23 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Why Capuchin Monkeys Started Stealing Howler Babies</title>
       <description>Camera traps on Panama's Jicarón Island recorded young male white-faced capuchins carrying infant howler monkeys for up to nine days, a behavior never before seen in wild primates.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/capuchins-carrying-howler-babies-20261230.mp3" type="audio/mpeg" length="727680"/>
