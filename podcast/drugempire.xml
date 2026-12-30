@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Why John DeLorean Walked Despite the FBI Tape</title>
+      <description>An unexplained 47-minute gap in the recordings became part of John DeLorean’s entrapment defense in his federal cocaine trial.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/john-delorean-better-than-gold-20261230.mp3" type="audio/mpeg" length="619392"/>
+      <guid isPermaLink="false">drugempire-john-delorean-better-than-gold-20261230</guid>
+      <pubDate>Wed, 30 Dec 2026 01:33:20 GMT</pubDate>
+      <itunes:duration>39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Christy Kinahan's Google Reviews Gave Him Away</title>
       <description>How open source researchers linked a Google account full of restaurant and hotel reviews to the alleged head of Ireland's Kinahan cartel.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/christy-kinahan-google-reviews-20261229.mp3" type="audio/mpeg" length="731136"/>
