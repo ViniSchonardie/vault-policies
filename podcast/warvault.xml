@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Iran Really Did Buy Kamikaze Dolphins</title>
+      <description>How Soviet navy attack dolphins went from a struggling Crimean dolphinarium to the Persian Gulf in 2000, and why trainer Boris Zhurid let them go.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/iran-soviet-war-dolphins-20261230.mp3" type="audio/mpeg" length="726912"/>
+      <guid isPermaLink="false">warvault-iran-soviet-war-dolphins-20261230</guid>
+      <pubDate>Wed, 30 Dec 2026 01:49:27 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Rudolf Hess Landed in Scotland. A Farmer's Mum Made Tea</title>
       <description>In May 1941, Hitler's deputy flew solo across the North Sea on a doomed peace mission to the Duke of Hamilton and parachuted into a Scottish farmer's life.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/rudolf-hess-farmhouse-tea-20261229.mp3" type="audio/mpeg" length="650112"/>
