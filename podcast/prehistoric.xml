@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>The Cemented Fossil That Fooled National Geographic</title>
+      <description>Archaeoraptor was a Chinese fossil assembled from an ancient bird, a Microraptor tail and unidentified legs, until palaeontologist Xu Xing found the tail's matching half.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/archaeoraptor-glued-missing-link-20261230.mp3" type="audio/mpeg" length="712320"/>
+      <guid isPermaLink="false">prehistoric-archaeoraptor-glued-missing-link-20261230</guid>
+      <pubDate>Wed, 30 Dec 2026 01:20:09 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>What Scientists Found Inside This Dinosaur Poop</title>
       <description>A cherry-sized coprolite from Montana's Hell Creek Formation preserved feathers and bones from a diving bird, plus tiny fish scales, for 66 million years.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/tyrannosaur-poop-feather-20261229.mp3" type="audio/mpeg" length="691968"/>
