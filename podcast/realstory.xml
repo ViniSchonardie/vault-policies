@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Hank Williams' Driver Reached Back and Felt a Cold Hand</title>
+      <description>Country legend Hank Williams died on the road to a New Year's Day 1953 concert in Canton, Ohio, and the waiting crowd thought the news was an excuse.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/hank-williams-last-ride-20261230.mp3" type="audio/mpeg" length="658176"/>
+      <guid isPermaLink="false">realstory-hank-williams-last-ride-20261230</guid>
+      <pubDate>Wed, 30 Dec 2026 14:46:46 GMT</pubDate>
+      <itunes:duration>41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>They Dug Up Salvador Dalí and Found His Moustache Intact</title>
       <description>A tarot card reader's paternity claim led to the exhumation of the surrealist painter in Figueres, Spain, so experts could take DNA samples.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/dali-exhumed-moustache-20261230.mp3" type="audio/mpeg" length="658560"/>
