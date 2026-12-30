@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Jog That Exposed France's Aircraft Carrier on Strava</title>
+      <description>In March 2026, a French sailor's public fitness app post revealed where the Charles de Gaulle was sailing in the Mediterranean during the Iran war.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/charles-de-gaulle-strava-run-20261230.mp3" type="audio/mpeg" length="711552"/>
+      <guid isPermaLink="false">warvault-charles-de-gaulle-strava-run-20261230</guid>
+      <pubDate>Wed, 30 Dec 2026 13:51:35 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Iran Really Did Buy Kamikaze Dolphins</title>
       <description>How Soviet navy attack dolphins went from a struggling Crimean dolphinarium to the Persian Gulf in 2000, and why trainer Boris Zhurid let them go.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/iran-soviet-war-dolphins-20261230.mp3" type="audio/mpeg" length="726912"/>
