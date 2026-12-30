@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Why Parkes Telescope Heard Strange Signals at Lunchtime</title>
+      <description>How astronomers in Australia traced perytons, puzzling radio bursts that mimicked fast radio bursts, to microwave ovens at their own observatory.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/parkes-microwave-perytons-20261230.mp3" type="audio/mpeg" length="704640"/>
+      <guid isPermaLink="false">space-parkes-microwave-perytons-20261230</guid>
+      <pubDate>Wed, 30 Dec 2026 13:28:06 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Big Bang Clue They Blamed on Pigeon Poop</title>
       <description>How Arno Penzias and Robert Wilson chased a strange noise in the Holmdel Horn Antenna and found the cosmic microwave background.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/big-bang-pigeon-trap-20261230.mp3" type="audio/mpeg" length="698496"/>
