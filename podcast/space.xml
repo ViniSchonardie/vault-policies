@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>NASA's Space Snowman Was a Pancake. Then They Looked Again</title>
+      <description>New Horizons photographed Arrokoth, a small red world beyond Pluto, and the stars it blocked on the way out changed what scientists thought about its shape.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/arrokoth-new-years-snowman-pancake-20261230.mp3" type="audio/mpeg" length="746496"/>
+      <guid isPermaLink="false">space-arrokoth-new-years-snowman-pancake-20261230</guid>
+      <pubDate>Wed, 30 Dec 2026 17:25:34 GMT</pubDate>
+      <itunes:duration>47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Why Parkes Telescope Heard Strange Signals at Lunchtime</title>
       <description>How astronomers in Australia traced perytons, puzzling radio bursts that mimicked fast radio bursts, to microwave ovens at their own observatory.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/parkes-microwave-perytons-20261230.mp3" type="audio/mpeg" length="704640"/>
