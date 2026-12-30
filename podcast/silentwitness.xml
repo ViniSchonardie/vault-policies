@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Elon Musk's Insult Became a Trophy. The Judge Refused It.</title>
+      <description>On the last day of testimony in Musk v. Altman, OpenAI's lawyer handed Judge Yvonne Gonzalez Rogers a golden donkey honoring Joshua Achiam's stand on AI safety.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/musk-v-altman-jackass-trophy-20261230.mp3" type="audio/mpeg" length="689280"/>
+      <guid isPermaLink="false">trials-musk-v-altman-jackass-trophy-20261230</guid>
+      <pubDate>Wed, 30 Dec 2026 16:40:52 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The £2 Lie That Helped Hang Lord Haw-Haw</title>
       <description>William Joyce, the Brooklyn-born Nazi radio propagandist, was convicted of high treason in Britain in 1945 even though he had never been a British subject.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/lord-haw-haw-passport-lie-20261230.mp3" type="audio/mpeg" length="693888"/>
