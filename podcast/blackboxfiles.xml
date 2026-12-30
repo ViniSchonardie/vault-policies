@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Alaska 261: The Screw Wrapped in Shredded Metal</title>
+      <description>How a worn jackscrew nut in the tail of an MD-83 brought down an Alaska Airlines jet off California in 2000, and what NTSB investigators found on the recovered part.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/alaska-261-jackscrew-retest-20261230.mp3" type="audio/mpeg" length="707712"/>
+      <guid isPermaLink="false">aviation-alaska-261-jackscrew-retest-20261230</guid>
+      <pubDate>Wed, 30 Dec 2026 01:31:15 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Azerbaijan Airlines 8243 Was Never Hit by a Bird</title>
       <description>How cockpit recordings, a tail riddled with holes and a reported missile fragment explained the Embraer E190 crash near Aktau, Kazakhstan, on Christmas Day 2024.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/azerbaijan-8243-steel-fragments-20261229.mp3" type="audio/mpeg" length="698880"/>
