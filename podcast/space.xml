@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>The Big Bang Clue They Blamed on Pigeon Poop</title>
+      <description>How Arno Penzias and Robert Wilson chased a strange noise in the Holmdel Horn Antenna and found the cosmic microwave background.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/big-bang-pigeon-trap-20261230.mp3" type="audio/mpeg" length="698496"/>
+      <guid isPermaLink="false">space-big-bang-pigeon-trap-20261230</guid>
+      <pubDate>Wed, 30 Dec 2026 01:26:54 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Why Japan's Moon Lander Is Standing on Its Nose</title>
       <description>JAXA's SLIM spacecraft lost an engine nozzle just above the lunar surface in January 2024, and the tiny SORA-Q rover co-developed by toy company Tomy photographed the result.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/slim-upside-down-toy-robot-20261229.mp3" type="audio/mpeg" length="670464"/>
