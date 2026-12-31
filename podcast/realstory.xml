@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Kidnappers Turned Down Frank Sinatra's $1 Million</title>
+      <description>In 1963, Frank Sinatra Jr. was abducted from Lake Tahoe, and the pay phone ransom calls left his father carrying ten dimes for the rest of his life.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/frank-sinatra-ten-dimes-20261231.mp3" type="audio/mpeg" length="647424"/>
+      <guid isPermaLink="false">realstory-frank-sinatra-ten-dimes-20261231</guid>
+      <pubDate>Thu, 31 Dec 2026 01:45:24 GMT</pubDate>
+      <itunes:duration>40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Why He's Buried Face Down Above Marilyn Monroe</title>
       <description>Richard Poncher's widow honored his strange burial wish at Westwood Village Memorial Park, then listed his crypt on eBay to pay off her mortgage.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/marilyn-monroe-crypt-above-20261230.mp3" type="audio/mpeg" length="680448"/>
