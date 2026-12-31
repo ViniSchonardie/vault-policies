@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Elephant Seals Fall Asleep Mid-Dive and Just Sink</title>
+      <description>Brainwave recordings from wild northern elephant seals reveal how they nap on deep Pacific dives, spiraling down in REM sleep while holding their breath.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/elephant-seal-sleep-spiral-20261231.mp3" type="audio/mpeg" length="694272"/>
+      <guid isPermaLink="false">nature-elephant-seal-sleep-spiral-20261231</guid>
+      <pubDate>Thu, 31 Dec 2026 01:17:39 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>This Shrew Shrinks Its Own Skull to Get Through Winter</title>
       <description>Researchers near Lake Constance X-rayed wild common shrews across the seasons and saw their heads get smaller in the cold, then partly regrow in spring.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/shrew-shrinks-its-skull-20261230.mp3" type="audio/mpeg" length="683904"/>
