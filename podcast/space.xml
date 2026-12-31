@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Columbia Broke Apart. Something Inside Was Still Alive</title>
+      <description>Tiny C. elegans roundworms from a NASA science experiment were found living in the debris of the STS-107 space shuttle disaster in Texas in 2003.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/columbia-worms-survived-20261231.mp3" type="audio/mpeg" length="786048"/>
+      <guid isPermaLink="false">space-columbia-worms-survived-20261231</guid>
+      <pubDate>Thu, 31 Dec 2026 13:27:51 GMT</pubDate>
+      <itunes:duration>49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>They Found Planet Ceres on New Year's Day, Then Lost It</title>
       <description>How Giuseppe Piazzi's mysterious moving dot slipped into the Sun's glare in 1801, and how young mathematician Carl Friedrich Gauss worked out where to look for it.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/ceres-new-years-day-lost-planet-20261231.mp3" type="audio/mpeg" length="730752"/>
