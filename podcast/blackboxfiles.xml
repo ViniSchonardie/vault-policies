@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Why Were Taiwan's F-16s Burning in Arizona?</title>
+      <description>Two F-16 fighter jets collided on a taxiway at Tucson International Airport and caught fire, and both belonged to an air force from across the Pacific.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/tucson-f16-taxi-collision-taiwan-jets-20261231.mp3" type="audio/mpeg" length="738048"/>
+      <guid isPermaLink="false">aviation-tucson-f16-taxi-collision-taiwan-jets-20261231</guid>
+      <pubDate>Thu, 31 Dec 2026 01:31:42 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>This Hawaiian Flight Left in 2018 and Landed in 2017</title>
       <description>How a ten-minute delay in Auckland and the International Date Line gave passengers on Hawaiian Airlines Flight 446 to Honolulu a second New Year's Eve.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/hawaiian-446-landed-last-year-20261230.mp3" type="audio/mpeg" length="739584"/>
