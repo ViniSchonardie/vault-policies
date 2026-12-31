@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>This Young Tyrannosaur Died With Extra Legs Inside</title>
+      <description>A young Gorgosaurus fossil from Dinosaur Provincial Park, Alberta, preserves the hind legs of two baby Citipes dinosaurs in its stomach, revealing how tyrannosaur diets changed with age.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/gorgosaurus-two-pairs-of-drumsticks-20261231.mp3" type="audio/mpeg" length="742272"/>
+      <guid isPermaLink="false">prehistoric-gorgosaurus-two-pairs-of-drumsticks-20261231</guid>
+      <pubDate>Thu, 31 Dec 2026 17:19:50 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>This 18,000-Year-Old Puppy Fooled the DNA Test</title>
       <description>Dogor, a two-month-old pup found in Siberian permafrost with his fur and whiskers intact, left scientists unsure whether he was an early dog or an Ice Age wolf.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/dogor-puppy-dog-or-wolf-20261231.mp3" type="audio/mpeg" length="681600"/>
