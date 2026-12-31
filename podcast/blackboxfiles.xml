@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Why Letting Go Could Have Saved Aeroflot 593</title>
+      <description>A relief captain let his teenage son sit at the controls of an Airbus A310 bound for Hong Kong in 1994, and a silent autopilot warning light apparently went unseen.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/aeroflot-593-son-at-controls-20261231.mp3" type="audio/mpeg" length="674688"/>
+      <guid isPermaLink="false">aviation-aeroflot-593-son-at-controls-20261231</guid>
+      <pubDate>Thu, 31 Dec 2026 18:31:52 GMT</pubDate>
+      <itunes:duration>42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Why United 232's Captain Laughed Before Landing</title>
       <description>In 1989 a United Airlines DC-10 lost all hydraulic control over Iowa, and its crew used only engine throttles to reach Sioux City's airport.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/united-232-cornfield-reward-20261231.mp3" type="audio/mpeg" length="690048"/>
