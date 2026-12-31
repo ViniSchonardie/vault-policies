@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Tokyo Rose Fed American POWs. Then Came the Treason Trial</title>
+      <description>Iva Toguri D'Aquino was convicted in San Francisco in 1949 over one alleged Radio Tokyo remark, before key witnesses recanted and Gerald Ford pardoned her.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/tokyo-rose-coached-witnesses-20261231.mp3" type="audio/mpeg" length="756096"/>
+      <guid isPermaLink="false">trials-tokyo-rose-coached-witnesses-20261231</guid>
+      <pubDate>Thu, 31 Dec 2026 01:43:38 GMT</pubDate>
+      <itunes:duration>47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Afroman Said Cops Stole $400. The Bodycam Disagreed</title>
       <description>After Ohio sheriff's deputies raided rapper Joseph Foreman's home, seven officers sued over his Lemon Pound Cake videos and posts, and a jury sided with him.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/afroman-lemon-pound-cake-trial-20261230.mp3" type="audio/mpeg" length="769920"/>
