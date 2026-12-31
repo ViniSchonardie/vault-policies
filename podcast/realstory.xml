@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Why Dolly Parton Wanted to Dig Up Her Own Secret Song</title>
+      <description>Dolly Parton sealed an unreleased recording called My Place in History inside a Dream Box at Dollywood's DreamMore Resort in Tennessee, then admitted how much it bothered her.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/dolly-parton-sealed-song-20261231.mp3" type="audio/mpeg" length="642816"/>
+      <guid isPermaLink="false">realstory-dolly-parton-sealed-song-20261231</guid>
+      <pubDate>Thu, 31 Dec 2026 18:45:15 GMT</pubDate>
+      <itunes:duration>40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>What Clark Gable Never Revealed About His Wife's Last Note</title>
       <description>Before the 1942 plane crash that killed her, Carole Lombard left Clark Gable a stack of daily messages, and he read the final one on the evening of her funeral.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/carole-lombard-coin-toss-20261231.mp3" type="audio/mpeg" length="632832"/>
