@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Why United 232's Captain Laughed Before Landing</title>
+      <description>In 1989 a United Airlines DC-10 lost all hydraulic control over Iowa, and its crew used only engine throttles to reach Sioux City's airport.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/united-232-cornfield-reward-20261231.mp3" type="audio/mpeg" length="690048"/>
+      <guid isPermaLink="false">aviation-united-232-cornfield-reward-20261231</guid>
+      <pubDate>Thu, 31 Dec 2026 14:30:09 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Why Were Taiwan's F-16s Burning in Arizona?</title>
       <description>Two F-16 fighter jets collided on a taxiway at Tucson International Airport and caught fire, and both belonged to an air force from across the Pacific.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/tucson-f16-taxi-collision-taiwan-jets-20261231.mp3" type="audio/mpeg" length="738048"/>
