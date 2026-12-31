@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Why America Sent B-52 Bombers to Cut Down One Tree</title>
+      <description>After the 1976 Panmunjom axe murders in the Korean DMZ, US and South Korean forces launched Operation Paul Bunyan to finish off a poplar near the Bridge of No Return.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/operation-paul-bunyan-dmz-tree-20261231.mp3" type="audio/mpeg" length="730368"/>
+      <guid isPermaLink="false">warvault-operation-paul-bunyan-dmz-tree-20261231</guid>
+      <pubDate>Thu, 31 Dec 2026 13:51:42 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Lie That Hid How America Found Yamamoto</title>
       <description>In April 1943, P-38 pilots flew from Guadalcanal to intercept Admiral Isoroku Yamamoto near Bougainville, while a coastwatcher cover story shielded the U.S. Navy's codebreakers.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/yamamoto-coastwatcher-cover-story-20261231.mp3" type="audio/mpeg" length="756480"/>
