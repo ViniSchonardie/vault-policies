@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Lie That Hid How America Found Yamamoto</title>
+      <description>In April 1943, P-38 pilots flew from Guadalcanal to intercept Admiral Isoroku Yamamoto near Bougainville, while a coastwatcher cover story shielded the U.S. Navy's codebreakers.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/yamamoto-coastwatcher-cover-story-20261231.mp3" type="audio/mpeg" length="756480"/>
+      <guid isPermaLink="false">warvault-yamamoto-coastwatcher-cover-story-20261231</guid>
+      <pubDate>Thu, 31 Dec 2026 01:49:45 GMT</pubDate>
+      <itunes:duration>47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Robin Olds Hid Fighter Jets as Bombers to Trap MiG-21s</title>
       <description>How F-4 Phantoms mimicked F-105 strike planes in Operation Bolo, the 1967 Vietnam War ambush that drew North Vietnam's best interceptors into a dogfight.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/operation-bolo-fake-bombers-20261230.mp3" type="audio/mpeg" length="696960"/>
