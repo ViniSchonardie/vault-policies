@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Ghost Army Tank Four Soldiers Could Lift</title>
+      <description>How the US Army's secret 23rd Headquarters Special Troops used inflatable Shermans and fake radio traffic to mislead German forces in WWII, from Normandy to the Rhine crossing.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/ghost-army-lifted-sherman-20261231.mp3" type="audio/mpeg" length="738048"/>
+      <guid isPermaLink="false">warvault-ghost-army-lifted-sherman-20261231</guid>
+      <pubDate>Thu, 31 Dec 2026 17:51:40 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Why America Sent B-52 Bombers to Cut Down One Tree</title>
       <description>After the 1976 Panmunjom axe murders in the Korean DMZ, US and South Korean forces launched Operation Paul Bunyan to finish off a poplar near the Bridge of No Return.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/operation-paul-bunyan-dmz-tree-20261231.mp3" type="audio/mpeg" length="730368"/>
