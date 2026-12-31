@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Gus the Emperor Penguin Tried to Slide on Sand</title>
+      <description>A malnourished emperor penguin came ashore in Western Australia in 2024, the first of his species recorded there, and was nursed for 20 days before release at sea.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/gus-emperor-penguin-sand-slide-20261231.mp3" type="audio/mpeg" length="639744"/>
+      <guid isPermaLink="false">nature-gus-emperor-penguin-sand-slide-20261231</guid>
+      <pubDate>Thu, 31 Dec 2026 17:16:21 GMT</pubDate>
+      <itunes:duration>40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The 'Spy Whale' Who Gave Back a Dropped Phone</title>
       <description>Hvaldimir the beluga, found off northern Norway in a mysterious camera harness, amazed onlookers in Hammerfest harbour by bringing a woman's dropped phone back to her.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/hvaldimir-beluga-returned-phone-20261231.mp3" type="audio/mpeg" length="620928"/>
