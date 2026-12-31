@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Why Police Let Dorothea Puente Walk Away</title>
+      <description>In 1988, Sacramento boarding house landlady Dorothea Puente left while detectives were still digging in her yard, setting off a manhunt that ended in a Los Angeles bar.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/dorothea-puente-coffee-20261231.mp3" type="audio/mpeg" length="691968"/>
+      <guid isPermaLink="false">crime-dorothea-puente-coffee-20261231</guid>
+      <pubDate>Thu, 31 Dec 2026 01:08:56 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Dating Game Winner She Refused to Meet Was a Killer</title>
       <description>In 1978, bachelorette Cheryl Bradshaw turned down a date with contestant Rodney Alcala, who was later sentenced to death in California for five murders.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/rodney-alcala-dating-game-20261230.mp3" type="audio/mpeg" length="679296"/>
