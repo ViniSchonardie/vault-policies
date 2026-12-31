@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Ted Bundy Got Married in the Middle of His Murder Trial</title>
+      <description>In a 1980 Orlando courtroom, a convicted killer used a Florida marriage law to wed Carole Ann Boone while she was testifying for him.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/ted-bundy-witness-stand-wedding-20261231.mp3" type="audio/mpeg" length="696192"/>
+      <guid isPermaLink="false">trials-ted-bundy-witness-stand-wedding-20261231</guid>
+      <pubDate>Thu, 31 Dec 2026 20:39:52 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Lindy Chamberlain Was Freed by a Stranger's Fatal Fall</title>
       <description>How a tourist's death at Uluru led police to the missing baby's jacket and reopened Australia's most notorious dingo murder case.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/lindy-chamberlain-jacket-fallen-climber-20261231.mp3" type="audio/mpeg" length="733440"/>
