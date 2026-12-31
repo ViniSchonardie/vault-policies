@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>What Six Men Found After Cosmos 954 Fell on Canada</title>
+      <description>In January 1978, men wintering near Warden's Grove on the Thelon River came across wreckage from a nuclear-powered Soviet spy satellite, the target of the search called Operation Morning Light.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/cosmos-954-nuclear-satellite-cabin-20261231.mp3" type="audio/mpeg" length="688512"/>
+      <guid isPermaLink="false">space-cosmos-954-nuclear-satellite-cabin-20261231</guid>
+      <pubDate>Thu, 31 Dec 2026 17:24:56 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Columbia Broke Apart. Something Inside Was Still Alive</title>
       <description>Tiny C. elegans roundworms from a NASA science experiment were found living in the debris of the STS-107 space shuttle disaster in Texas in 2003.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/columbia-worms-survived-20261231.mp3" type="audio/mpeg" length="786048"/>
