@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Velociraptor's Feather Proof Was the Wrong Dinosaur</title>
+      <description>A fossil forearm from Mongolia's Gobi Desert with six quill knobs, long filed as Velociraptor, now belongs to a newly named feathered dinosaur called Pterolestes fenex.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/velociraptor-feather-proof-was-pterolestes-20261231.mp3" type="audio/mpeg" length="748416"/>
+      <guid isPermaLink="false">prehistoric-velociraptor-feather-proof-was-pterolestes-20261231</guid>
+      <pubDate>Thu, 31 Dec 2026 01:26:26 GMT</pubDate>
+      <itunes:duration>47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Sabertooth Cub That Still Has Its Face and Fur</title>
       <description>A frozen Homotherium latidens kitten from the permafrost of Yakutia, Siberia, let scientists study the fur, muzzle and paws of a saber-toothed cat for the first time.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/sabertooth-cub-frozen-with-whiskers-20261230.mp3" type="audio/mpeg" length="673920"/>
