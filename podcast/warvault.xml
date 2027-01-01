@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Extra Passenger Who Nearly Killed Mussolini</title>
+      <description>In September 1943, SS officer Otto Skorzeny forced his way onto the tiny Storch plane flying Benito Mussolini off Gran Sasso, then took the credit for the raid.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/mussolini-rescue-overloaded-plane-20270101.mp3" type="audio/mpeg" length="726912"/>
+      <guid isPermaLink="false">warvault-mussolini-rescue-overloaded-plane-20270101</guid>
+      <pubDate>Fri, 01 Jan 2027 17:51:01 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Why the Air Force Stopped Digging for Goldsboro’s H-Bomb</title>
       <description>After a B-52 broke apart over North Carolina in 1961, Air Force crews dug 42 feet into a muddy field without reaching a key piece of the Goldsboro hydrogen bomb.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/goldsboro-buried-h-bomb-20270101.mp3" type="audio/mpeg" length="611328"/>
