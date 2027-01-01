@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Why Chuck Norris Had a Woman's Voice in Romania</title>
+      <description>In communist Romania, neighbors gathered in secret to watch smuggled Hollywood action movies on VHS, all covertly dubbed by translator Irina Margareta Nistor.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/chuck-norris-smuggled-tapes-romania-20270101.mp3" type="audio/mpeg" length="776448"/>
+      <guid isPermaLink="false">realstory-chuck-norris-smuggled-tapes-romania-20270101</guid>
+      <pubDate>Fri, 01 Jan 2027 01:45:37 GMT</pubDate>
+      <itunes:duration>49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Why Dolly Parton Wanted to Dig Up Her Own Secret Song</title>
       <description>Dolly Parton sealed an unreleased recording called My Place in History inside a Dream Box at Dollywood's DreamMore Resort in Tennessee, then admitted how much it bothered her.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/dolly-parton-sealed-song-20261231.mp3" type="audio/mpeg" length="642816"/>
