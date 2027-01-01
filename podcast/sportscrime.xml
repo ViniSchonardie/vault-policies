@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>George Brett's Pine Tar Homer Vanished for 4 Days</title>
+      <description>How too much pine tar on a Kansas City Royals bat cost them a win at Yankee Stadium in 1983, and why the American League made both teams come back to finish the ninth inning.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/george-brett-pine-tar-bat-20270101.mp3" type="audio/mpeg" length="685824"/>
+      <guid isPermaLink="false">sportscrime-george-brett-pine-tar-bat-20270101</guid>
+      <pubDate>Fri, 01 Jan 2027 15:54:10 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Sun Yang's Blood Test Ended With a Hammer</title>
       <description>How a 2018 home doping control cost Chinese Olympic swimming champion Sun Yang the Tokyo Games, even though a first ruling had cleared him.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/sun-yang-hammer-blood-sample-20270101.mp3" type="audio/mpeg" length="729216"/>
