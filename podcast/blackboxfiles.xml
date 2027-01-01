@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>She Saw the Crack in Aloha Flight 243 Before Takeoff</title>
+      <description>A passenger boarding a Boeing 737 in Hilo, Hawaii in 1988 noticed fuselage damage that the airline's maintenance program had failed to detect.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/aloha-243-passenger-saw-crack-20270101.mp3" type="audio/mpeg" length="731136"/>
+      <guid isPermaLink="false">aviation-aloha-243-passenger-saw-crack-20270101</guid>
+      <pubDate>Fri, 01 Jan 2027 14:29:36 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Air Florida 90: Why He Gave Away the Rescue Rope</title>
       <description>After a Boeing 737 crashed into the icy Potomac River in Washington in January 1982, passenger Arland D. Williams Jr. passed helicopter lifelines to other survivors before he drowned.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/air-florida-90-man-in-the-water-20270101.mp3" type="audio/mpeg" length="645120"/>
