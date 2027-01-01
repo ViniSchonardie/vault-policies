@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Why the Air Force Stopped Digging for Goldsboro’s H-Bomb</title>
+      <description>After a B-52 broke apart over North Carolina in 1961, Air Force crews dug 42 feet into a muddy field without reaching a key piece of the Goldsboro hydrogen bomb.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/goldsboro-buried-h-bomb-20270101.mp3" type="audio/mpeg" length="611328"/>
+      <guid isPermaLink="false">warvault-goldsboro-buried-h-bomb-20270101</guid>
+      <pubDate>Fri, 01 Jan 2027 13:50:52 GMT</pubDate>
+      <itunes:duration>38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Bismarck Hunters Who Attacked Their Own Ship</title>
       <description>In May 1941, Swordfish crews from HMS Ark Royal mistook HMS Sheffield for the enemy, and their faulty torpedoes changed how they armed for the next strike.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/bismarck-sheffield-wrong-ship-20270101.mp3" type="audio/mpeg" length="737280"/>
