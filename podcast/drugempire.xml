@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Nicky Barnes Posed. Then the President Saw It</title>
+      <description>How a 1977 New York Times Magazine cover of Harlem heroin boss Leroy "Nicky" Barnes reportedly drew Jimmy Carter's attention before his federal drug trial.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/nicky-barnes-magazine-cover-20270101.mp3" type="audio/mpeg" length="691200"/>
+      <guid isPermaLink="false">drugempire-nicky-barnes-magazine-cover-20270101</guid>
+      <pubDate>Fri, 01 Jan 2027 15:33:55 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Narco-Sub Crew Whose Rescue Was Also Their Arrest</title>
       <description>Three Ecuadorians said they drifted for about 20 days in a disabled semi-submersible before Suriname's coast guard found them with 6.3 tonnes of suspected cocaine.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/drugempire-audio/suriname-narco-sub-adrift-20270101.mp3" type="audio/mpeg" length="692736"/>
