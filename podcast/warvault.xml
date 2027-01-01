@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Bismarck Hunters Who Attacked Their Own Ship</title>
+      <description>In May 1941, Swordfish crews from HMS Ark Royal mistook HMS Sheffield for the enemy, and their faulty torpedoes changed how they armed for the next strike.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/bismarck-sheffield-wrong-ship-20270101.mp3" type="audio/mpeg" length="737280"/>
+      <guid isPermaLink="false">warvault-bismarck-sheffield-wrong-ship-20270101</guid>
+      <pubDate>Fri, 01 Jan 2027 01:50:28 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Ghost Army Tank Four Soldiers Could Lift</title>
       <description>How the US Army's secret 23rd Headquarters Special Troops used inflatable Shermans and fake radio traffic to mislead German forces in WWII, from Normandy to the Rhine crossing.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/ghost-army-lifted-sherman-20261231.mp3" type="audio/mpeg" length="738048"/>
