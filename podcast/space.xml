@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Skylab Fell on Australia and NASA Got a Littering Ticket</title>
+      <description>When America's first space station broke up over Western Australia in 1979, the Shire of Esperance fined NASA $400, and a California radio host settled it 30 years later.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/skylab-littering-fine-20270101.mp3" type="audio/mpeg" length="712320"/>
+      <guid isPermaLink="false">space-skylab-littering-fine-20270101</guid>
+      <pubDate>Fri, 01 Jan 2027 17:24:31 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>NASA's Mars Jellyfish Wasn't There 13 Seconds Earlier</title>
       <description>A Curiosity rover photo of a strange dark shape above a Martian hill went viral, and the frames taken just before it point to a possible cosmic ray strike on the camera.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/mars-jellyfish-curiosity-photo-20270101.mp3" type="audio/mpeg" length="724608"/>
