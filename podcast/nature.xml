@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Why This Lyrebird Screams Like a Human Baby</title>
+      <description>Echo, a superb lyrebird at Sydney's Taronga Zoo, mimics a crying infant, a power drill, a fire alarm and an evacuation announcement with startling accuracy.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/lyrebird-echo-crying-baby-20270101.mp3" type="audio/mpeg" length="698880"/>
+      <guid isPermaLink="false">nature-lyrebird-echo-crying-baby-20270101</guid>
+      <pubDate>Fri, 01 Jan 2027 12:22:24 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Rounder the Sperm Whale Gave Birth. Look Who Showed Up</title>
       <description>Drone footage from Dominica shows related and unrelated sperm whales taking turns lifting a newborn calf to the surface so it can breathe.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/rounder-sperm-whale-birth-lift-20270101.mp3" type="audio/mpeg" length="703872"/>
