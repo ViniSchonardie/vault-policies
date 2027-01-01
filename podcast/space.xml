@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>NASA's Mars Jellyfish Wasn't There 13 Seconds Earlier</title>
+      <description>A Curiosity rover photo of a strange dark shape above a Martian hill went viral, and the frames taken just before it point to a possible cosmic ray strike on the camera.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/mars-jellyfish-curiosity-photo-20270101.mp3" type="audio/mpeg" length="724608"/>
+      <guid isPermaLink="false">space-mars-jellyfish-curiosity-photo-20270101</guid>
+      <pubDate>Fri, 01 Jan 2027 13:27:15 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>SpaceX's Rocket Hit the Moon. Danuri Got Lucky First</title>
       <description>How South Korea's lunar orbiter avoided a possible close encounter with a drifting Falcon 9 upper stage, then photographed the fresh crater it left near Einstein Crater.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/rocket-hit-moon-danuri-dodge-20270101.mp3" type="audio/mpeg" length="731520"/>
