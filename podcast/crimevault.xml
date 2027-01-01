@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Sherri Rasmussen Found an LAPD Cop in Her Living Room</title>
+      <description>How cold case detectives matched Stephanie Lazarus's DNA to a bite mark more than two decades after a Van Nuys nursing director was murdered.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/sherri-rasmussen-bite-swab-20270101.mp3" type="audio/mpeg" length="716160"/>
+      <guid isPermaLink="false">crime-sherri-rasmussen-bite-swab-20270101</guid>
+      <pubDate>Fri, 01 Jan 2027 18:08:23 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Q-Tip That Caught Bryan Kohberger Wasn't His</title>
       <description>How FBI agents used garbage from a Pennsylvania home to link the University of Idaho murders suspect to DNA on a knife sheath.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/kohberger-fathers-q-tip-20270101.mp3" type="audio/mpeg" length="680064"/>
