@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Air Florida 90: Why He Gave Away the Rescue Rope</title>
+      <description>After a Boeing 737 crashed into the icy Potomac River in Washington in January 1982, passenger Arland D. Williams Jr. passed helicopter lifelines to other survivors before he drowned.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/air-florida-90-man-in-the-water-20270101.mp3" type="audio/mpeg" length="645120"/>
+      <guid isPermaLink="false">aviation-air-florida-90-man-in-the-water-20270101</guid>
+      <pubDate>Fri, 01 Jan 2027 01:31:18 GMT</pubDate>
+      <itunes:duration>40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Why Letting Go Could Have Saved Aeroflot 593</title>
       <description>A relief captain let his teenage son sit at the controls of an Airbus A310 bound for Hong Kong in 1994, and a silent autopilot warning light apparently went unseen.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/aeroflot-593-son-at-controls-20261231.mp3" type="audio/mpeg" length="674688"/>
