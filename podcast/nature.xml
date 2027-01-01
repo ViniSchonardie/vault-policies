@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>This Bowhead Whale Outlived the Bomb Built to Kill It</title>
+      <description>Hunters in Alaska found a 19th-century bomb lance fragment while carving up a giant of the Arctic, a clue to how long bowhead whales can live.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/bowhead-whale-victorian-harpoon-20270101.mp3" type="audio/mpeg" length="663552"/>
+      <guid isPermaLink="false">nature-bowhead-whale-victorian-harpoon-20270101</guid>
+      <pubDate>Fri, 01 Jan 2027 17:14:50 GMT</pubDate>
+      <itunes:duration>41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Why This Lyrebird Screams Like a Human Baby</title>
       <description>Echo, a superb lyrebird at Sydney's Taronga Zoo, mimics a crying infant, a power drill, a fire alarm and an evacuation announcement with startling accuracy.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/lyrebird-echo-crying-baby-20270101.mp3" type="audio/mpeg" length="698880"/>
