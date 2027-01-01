@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>This Ichthyosaur Swallowed a Reptile Almost Its Own Size</title>
+      <description>A Triassic marine fossil from Guizhou, China, preserves a thalattosaur's torso inside the stomach of the Guizhouichthyosaurus that ate it about 240 million years ago.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/ichthyosaur-swallowed-almost-its-own-size-20270101.mp3" type="audio/mpeg" length="647808"/>
+      <guid isPermaLink="false">prehistoric-ichthyosaur-swallowed-almost-its-own-size-20270101</guid>
+      <pubDate>Fri, 01 Jan 2027 12:23:19 GMT</pubDate>
+      <itunes:duration>40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Dead Mammoth Cells Stirred Inside Mouse Eggs</title>
       <description>Scientists in Japan placed nuclei from Yuka, a woolly mammoth frozen in Siberian permafrost for about 39,000 years, into living mouse eggs, and later RNA and DNA tests overturned what researchers believed about the animal.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/yuka-mammoth-cells-woke-up-20270101.mp3" type="audio/mpeg" length="737664"/>
