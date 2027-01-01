@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Jury Note That Didn’t End Lindsay Clancy’s Case</title>
+      <description>Two jury notes about reasonable doubt put Judge William Sullivan’s decision to declare a mistrial in Lindsay Clancy’s murder case under scrutiny.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/lindsay-clancy-holdout-juror-note-20270101.mp3" type="audio/mpeg" length="717312"/>
+      <guid isPermaLink="false">trials-lindsay-clancy-holdout-juror-note-20270101</guid>
+      <pubDate>Fri, 01 Jan 2027 16:40:21 GMT</pubDate>
+      <itunes:duration>45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Lyle Menendez's Toupee and the Secret It Exposed</title>
       <description>Lyle and Erik Menendez's defense tied a family fight over a hairpiece to the abuse allegations at the center of their Beverly Hills murder trial.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/menendez-toupee-testimony-20270101.mp3" type="audio/mpeg" length="684288"/>
