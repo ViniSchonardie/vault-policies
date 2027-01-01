@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Fleetwood Mac Guitarist Who Vanished Into a Cult</title>
+      <description>Slide guitarist Jeremy Spencer walked out of a Los Angeles hotel in the middle of a 1971 US tour and joined the Children of God.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/fleetwood-mac-vanishing-guitarist-20270101.mp3" type="audio/mpeg" length="710400"/>
+      <guid isPermaLink="false">realstory-fleetwood-mac-vanishing-guitarist-20270101</guid>
+      <pubDate>Fri, 01 Jan 2027 14:46:46 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Why Chuck Norris Had a Woman's Voice in Romania</title>
       <description>In communist Romania, neighbors gathered in secret to watch smuggled Hollywood action movies on VHS, all covertly dubbed by translator Irina Margareta Nistor.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/chuck-norris-smuggled-tapes-romania-20270101.mp3" type="audio/mpeg" length="776448"/>
