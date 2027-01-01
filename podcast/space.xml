@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>SpaceX's Rocket Hit the Moon. Danuri Got Lucky First</title>
+      <description>How South Korea's lunar orbiter avoided a possible close encounter with a drifting Falcon 9 upper stage, then photographed the fresh crater it left near Einstein Crater.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/rocket-hit-moon-danuri-dodge-20270101.mp3" type="audio/mpeg" length="731520"/>
+      <guid isPermaLink="false">space-rocket-hit-moon-danuri-dodge-20270101</guid>
+      <pubDate>Fri, 01 Jan 2027 01:27:15 GMT</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>What Six Men Found After Cosmos 954 Fell on Canada</title>
       <description>In January 1978, men wintering near Warden's Grove on the Thelon River came across wreckage from a nuclear-powered Soviet spy satellite, the target of the search called Operation Morning Light.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/cosmos-954-nuclear-satellite-cabin-20261231.mp3" type="audio/mpeg" length="688512"/>
