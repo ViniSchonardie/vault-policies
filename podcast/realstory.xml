@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Kim Jong Il Kidnapped a Movie Star. She Taped Him.</title>
+      <description>South Korean actress Choi Eun-hee and director Shin Sang-ok were abducted to North Korea, secretly recorded its future leader, and escaped to the US embassy in Vienna in 1986.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/kim-jong-il-secret-tape-20270101.mp3" type="audio/mpeg" length="696576"/>
+      <guid isPermaLink="false">realstory-kim-jong-il-secret-tape-20270101</guid>
+      <pubDate>Fri, 01 Jan 2027 18:45:04 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Fleetwood Mac Guitarist Who Vanished Into a Cult</title>
       <description>Slide guitarist Jeremy Spencer walked out of a Los Angeles hotel in the middle of a 1971 US tour and joined the Children of God.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/fleetwood-mac-vanishing-guitarist-20270101.mp3" type="audio/mpeg" length="710400"/>
