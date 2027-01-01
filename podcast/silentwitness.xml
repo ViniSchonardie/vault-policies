@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>How Ruth Snyder’s Execution Was Caught on Camera</title>
+      <description>Chicago Tribune photographer Tom Howard took the 1928 photograph of Ruth Snyder’s execution at Sing Sing for the New York Daily News using a camera strapped to his ankle.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/ruth-snyder-ankle-camera-20270101.mp3" type="audio/mpeg" length="632448"/>
+      <guid isPermaLink="false">trials-ruth-snyder-ankle-camera-20270101</guid>
+      <pubDate>Fri, 01 Jan 2027 20:39:38 GMT</pubDate>
+      <itunes:duration>40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Jury Note That Didn’t End Lindsay Clancy’s Case</title>
       <description>Two jury notes about reasonable doubt put Judge William Sullivan’s decision to declare a mistrial in Lindsay Clancy’s murder case under scrutiny.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/lindsay-clancy-holdout-juror-note-20270101.mp3" type="audio/mpeg" length="717312"/>
