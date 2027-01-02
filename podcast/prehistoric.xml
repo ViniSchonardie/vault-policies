@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Why Did Predators Leave Tanystropheus's Head Behind?</title>
+      <description>Two Triassic reptile fossils from over 240 million years ago preserve severed necks with real tooth marks, evidence that predators decapitated these long-necked animals.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/tanystropheus-head-bitten-off-20270102.mp3" type="audio/mpeg" length="662784"/>
+      <guid isPermaLink="false">prehistoric-tanystropheus-head-bitten-off-20270102</guid>
+      <pubDate>Sat, 02 Jan 2027 12:21:33 GMT</pubDate>
+      <itunes:duration>41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Harvard's Kronosaurus Has a Fake Bone Problem</title>
       <description>How a giant marine reptile blasted out of a Queensland horse paddock became the museum skeleton nicknamed Plasterosaurus, and why it may be metres too long.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/kronosaurus-harvard-plasterosaurus-20270102.mp3" type="audio/mpeg" length="767232"/>
