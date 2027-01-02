@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Why Hans Niemann Was Offered $1 Million to Play Naked</title>
+      <description>After his shock win over Magnus Carlsen at the 2022 Sinquefield Cup, grandmaster Hans Niemann faced an unproven cheating rumor, a bizarre webcam offer and a legal fight that ended in a settlement.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/hans-niemann-naked-chess-offer-20270102.mp3" type="audio/mpeg" length="756864"/>
+      <guid isPermaLink="false">sportscrime-hans-niemann-naked-chess-offer-20270102</guid>
+      <pubDate>Sat, 02 Jan 2027 02:13:38 GMT</pubDate>
+      <itunes:duration>47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Why Folarin Balogun Was Cleared After a World Cup Red Card</title>
       <description>FIFA used Article 27 to suspend USMNT striker Folarin Balogun’s one-match ban subject to a one-year probationary period, clearing him to face Belgium at the 2026 World Cup.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/sportscrime-audio/balogun-red-card-reprieve-20270101.mp3" type="audio/mpeg" length="635136"/>
