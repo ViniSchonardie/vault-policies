@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Harvard's Kronosaurus Has a Fake Bone Problem</title>
+      <description>How a giant marine reptile blasted out of a Queensland horse paddock became the museum skeleton nicknamed Plasterosaurus, and why it may be metres too long.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/kronosaurus-harvard-plasterosaurus-20270102.mp3" type="audio/mpeg" length="767232"/>
+      <guid isPermaLink="false">prehistoric-kronosaurus-harvard-plasterosaurus-20270102</guid>
+      <pubDate>Sat, 02 Jan 2027 01:19:37 GMT</pubDate>
+      <itunes:duration>48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Was Dragon Man's Skull Really Hidden Down a Well?</title>
       <description>The Harbin cranium, a fossil at least 146,000 years old from northeast China, was linked to the mysterious Denisovans through ancient proteins and DNA in its dental plaque, though one expert disputes the result.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/prehistoric-audio/dragon-man-skull-hidden-in-well-20270101.mp3" type="audio/mpeg" length="708864"/>
