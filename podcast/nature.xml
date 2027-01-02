@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Why You Couldn't Rescue the Nihilist Penguin</title>
+      <description>A lone Adélie penguin filmed by Werner Herzog in Encounters at the End of the World headed inland toward Antarctica's mountains instead of the sea, and became a viral meme in 2026.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/nihilist-penguin-turns-back-20270102.mp3" type="audio/mpeg" length="677376"/>
+      <guid isPermaLink="false">nature-nihilist-penguin-turns-back-20270102</guid>
+      <pubDate>Sat, 02 Jan 2027 12:19:47 GMT</pubDate>
+      <itunes:duration>42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Wombats Poop Cubes. A Balloon Helped Show How</title>
       <description>Scientists inflated a wombat's intestine to learn how a soft, tube-like gut can shape droppings with flat sides and sharp corners.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/wombat-cube-poop-balloon-20270102.mp3" type="audio/mpeg" length="688128"/>
