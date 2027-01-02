@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Buzz Aldrin Needed a Pen to Get Off the Moon</title>
+      <description>How Apollo 11 astronauts Buzz Aldrin and Neil Armstrong used a felt-tip marker to replace a snapped engine-arm circuit breaker switch inside the lunar module Eagle.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/apollo-11-felt-tip-pen-20270102.mp3" type="audio/mpeg" length="682368"/>
+      <guid isPermaLink="false">space-apollo-11-felt-tip-pen-20270102</guid>
+      <pubDate>Sat, 02 Jan 2027 01:43:32 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Skylab Fell on Australia and NASA Got a Littering Ticket</title>
       <description>When America's first space station broke up over Western Australia in 1979, the Shire of Esperance fined NASA $400, and a California radio host settled it 30 years later.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/space-audio/skylab-littering-fine-20270101.mp3" type="audio/mpeg" length="712320"/>
