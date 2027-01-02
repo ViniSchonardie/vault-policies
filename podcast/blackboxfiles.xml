@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Tenerife and the Two Calls the KLM Crew Missed</title>
+      <description>At Tenerife’s Los Rodeos Airport, overlapping radio calls masked two warnings as a KLM Boeing 747 began its takeoff roll.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/tenerife-radio-overlap-20270102.mp3" type="audio/mpeg" length="520320"/>
+      <guid isPermaLink="false">aviation-tenerife-radio-overlap-20270102</guid>
+      <pubDate>Sat, 02 Jan 2027 01:30:42 GMT</pubDate>
+      <itunes:duration>33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>PIA 8303 Landed on Its Engines, Then Took Off Again</title>
       <description>Investigators traced the 2020 Karachi Airbus A320 crash to landing gear that was lowered, then raised again on approach without a word to the captain.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/pia-8303-landed-on-engines-20270101.mp3" type="audio/mpeg" length="719232"/>
