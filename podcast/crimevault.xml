@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The Unabomber Was Exposed by a Relative He'd Never Met</title>
+      <description>How Linda Patrik's suspicion, David Kaczynski's memory of an odd phrase and an FBI comparison of family letters led to Ted Kaczynski's Montana cabin.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/unabomber-cake-proverb-20270102.mp3" type="audio/mpeg" length="711936"/>
+      <guid isPermaLink="false">crime-unabomber-cake-proverb-20270102</guid>
+      <pubDate>Sat, 02 Jan 2027 13:11:58 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Travis Alexander: Jodi Arias Said She Wasn't There. The Camera Knew</title>
       <description>Deleted photos recovered from a damaged digital camera in Travis Alexander's Mesa, Arizona home contradicted his ex-girlfriend's first account of the day he was murdered.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/crimevault-audio/travis-alexander-camera-in-washer-20270102.mp3" type="audio/mpeg" length="754176"/>
