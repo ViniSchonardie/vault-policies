@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The US Navy Fired a Live Torpedo at FDR's Battleship</title>
+      <description>In November 1943, a drill by the destroyer USS William D. Porter went wrong and sent a live weapon toward USS Iowa while President Franklin D. Roosevelt was aboard.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/fdr-torpedo-uss-iowa-20270102.mp3" type="audio/mpeg" length="705408"/>
+      <guid isPermaLink="false">warvault-fdr-torpedo-uss-iowa-20270102</guid>
+      <pubDate>Sat, 02 Jan 2027 13:51:14 GMT</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Woman Who Carried Hitler's Teeth in a Jewelry Box</title>
       <description>In May 1945, Soviet interpreter Elena Rzhevskaya guarded the dental remains that proved Adolf Hitler died in Berlin, while Stalin kept the confirmation secret.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/warvault-audio/hitler-teeth-jewelry-box-20270102.mp3" type="audio/mpeg" length="713088"/>
