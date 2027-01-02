@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>The FedEx Pilot Who Couldn't Easily Tell Red From White</title>
+      <description>How a color vision deficiency, crew fatigue and missed runway warning lights led a Boeing 727 cargo jet into the trees near Tallahassee, Florida, in 2002.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/fedex-1478-red-lights-white-20270102.mp3" type="audio/mpeg" length="686208"/>
+      <guid isPermaLink="false">aviation-fedex-1478-red-lights-white-20270102</guid>
+      <pubDate>Sat, 02 Jan 2027 14:29:11 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Tenerife and the Two Calls the KLM Crew Missed</title>
       <description>At Tenerife’s Los Rodeos Airport, overlapping radio calls masked two warnings as a KLM Boeing 747 began its takeoff roll.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/blackboxfiles-audio/tenerife-radio-overlap-20270102.mp3" type="audio/mpeg" length="520320"/>
