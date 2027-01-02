@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Paul McCartney Turned Down a Private Wash in Jail</title>
+      <description>During his 1980 marijuana detention in Tokyo, the former Beatle shared a communal bath with fellow prisoners and sang Yesterday at their request.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/paul-mccartney-tokyo-jail-bath-singalong-20270102.mp3" type="audio/mpeg" length="655104"/>
+      <guid isPermaLink="false">realstory-paul-mccartney-tokyo-jail-bath-singalong-20270102</guid>
+      <pubDate>Sat, 02 Jan 2027 01:44:37 GMT</pubDate>
+      <itunes:duration>41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Kim Jong Il Kidnapped a Movie Star. She Taped Him.</title>
       <description>South Korean actress Choi Eun-hee and director Shin Sang-ok were abducted to North Korea, secretly recorded its future leader, and escaped to the US embassy in Vienna in 1986.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/kim-jong-il-secret-tape-20270101.mp3" type="audio/mpeg" length="696576"/>
