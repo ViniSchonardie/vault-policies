@@ -17,6 +17,15 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Wombats Poop Cubes. A Balloon Helped Show How</title>
+      <description>Scientists inflated a wombat's intestine to learn how a soft, tube-like gut can shape droppings with flat sides and sharp corners.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/wombat-cube-poop-balloon-20270102.mp3" type="audio/mpeg" length="688128"/>
+      <guid isPermaLink="false">nature-wombat-cube-poop-balloon-20270102</guid>
+      <pubDate>Sat, 02 Jan 2027 01:16:54 GMT</pubDate>
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>This Bowhead Whale Outlived the Bomb Built to Kill It</title>
       <description>Hunters in Alaska found a 19th-century bomb lance fragment while carving up a giant of the Arctic, a clue to how long bowhead whales can live.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/nature-audio/bowhead-whale-victorian-harpoon-20270101.mp3" type="audio/mpeg" length="663552"/>
