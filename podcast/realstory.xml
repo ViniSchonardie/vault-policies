@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Johnny Cash Swung at an Ostrich. It Swung Back.</title>
+      <description>In 1981 the Man in Black was nearly killed on his own Tennessee farm by Waldo, an angry bird from his private collection of exotic animals.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/johnny-cash-ostrich-belt-buckle-20270102.mp3" type="audio/mpeg" length="630144"/>
+      <guid isPermaLink="false">realstory-johnny-cash-ostrich-belt-buckle-20270102</guid>
+      <pubDate>Sat, 02 Jan 2027 14:46:28 GMT</pubDate>
+      <itunes:duration>39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Paul McCartney Turned Down a Private Wash in Jail</title>
       <description>During his 1980 marijuana detention in Tokyo, the former Beatle shared a communal bath with fellow prisoners and sang Yesterday at their request.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/realstory-audio/paul-mccartney-tokyo-jail-bath-singalong-20270102.mp3" type="audio/mpeg" length="655104"/>
