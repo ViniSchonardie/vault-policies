@@ -17,6 +17,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Larry Nassar’s Letter Backfired in Court</title>
+      <description>At Larry Nassar’s Michigan sentencing, Judge Rosemarie Aquilina let women give impact statements even if their reports weren’t among the seven counts he admitted to.</description>
+      <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/larry-nassar-the-letter-the-judge-tossed-20270102.mp3" type="audio/mpeg" length="645888"/>
+      <guid isPermaLink="false">trials-larry-nassar-the-letter-the-judge-tossed-20270102</guid>
+      <pubDate>Sat, 02 Jan 2027 01:41:51 GMT</pubDate>
+      <itunes:duration>40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>How Ruth Snyder’s Execution Was Caught on Camera</title>
       <description>Chicago Tribune photographer Tom Howard took the 1928 photograph of Ruth Snyder’s execution at Sing Sing for the New York Daily News using a camera strapped to his ankle.</description>
       <enclosure url="https://github.com/ViniSchonardie/vault-policies/releases/download/silentwitness-audio/ruth-snyder-ankle-camera-20270101.mp3" type="audio/mpeg" length="632448"/>
